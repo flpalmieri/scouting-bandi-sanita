@@ -1155,6 +1155,12 @@ portali_rss:
       timeout_connessione: 20
       tentativi: 1
     - nome: IZS Puglia e Basilicata
+      # SPENTO il 28/11/2026 (decisione di Flavio del 27/11). Da GitHub il feed risponde 415 "Unsupported
+      # Media Type" con corpo vuoto (run del 27/11 e run automatico 46152038066 del 28/11), mentre dal box
+      # la stessa richiesta (python-requests, HTTP/1.1, stesse intestazioni) da' 200: il rifiuto dipende
+      # dalla provenienza. Nessun aggiramento. Controllo manuale mensile di https://portale.izspb.it/
+      # (sezione bandi e avvisi). Per riprovarlo: togliere la riga qui sotto e lanciare "Run workflow".
+      abilitato: false
       # Basilicata (25/11/2026). L'Istituto Zooprofilattico Sperimentale della Puglia e della Basilicata
       # (sede a Foggia, sezioni a Potenza e Matera) non pubblica su EmPULIA ne' su TED: le sue procedure
       # stanno sul sito WordPress portale.izspb.it (plugin "avcp"), le gare si svolgono su MePA (RdO) o con
@@ -1673,6 +1679,13 @@ portali_html:
     # "?CurrentPage=N" (la scheda si apre senza, verificato dall'utente). Le schede non si leggono (gli
     # allegati hanno i nomi dei componenti delle commissioni). Host mai provato da GitHub.
     - nome: SISGAP Regione Calabria
+      # SPENTO il 28/11/2026 (decisione di Flavio del 27/11). ConnectTimeout da GitHub al primo lancio
+      # (27/11, run 45989691286) e al run automatico 46152038066 del 28/11; dal box 200 in meno di 3 s.
+      # Nessun aggiramento. Controllo manuale mensile di
+      # https://sisgap.regione.calabria.it/sisgap_estensione/Announcement/Bandi (circa una procedura al mese,
+      # soprattutto AOU Dulbecco e SUA; il sopra soglia arriva anche da TED). Il blocco resta pronto: per
+      # riprovarlo, togliere la riga qui sotto e lanciare "Run workflow".
+      abilitato: false
       nome_fonte: SISGAP Calabria
       sigla: sisgap
       ente: Regione Calabria (SISGAP)
