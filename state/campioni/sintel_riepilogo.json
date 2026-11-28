@@ -3,7 +3,7 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 286
+  "righe_lette": 287
  },
  "lombardia_ambito_4": {
   "righe_prima_pagina": 75,
@@ -42,7 +42,7 @@
   "righe_lette": 24
  },
  "lombardia": {
-  "righe_lette": 551,
+  "righe_lette": 552,
   "enti_sanitari": {
    "AZIENDA REGIONALE PER L'INNOVAZIONE E GLI ACQUISTI S.P.A.": 14,
    "ASST DI BERGAMO OVEST": 10,
@@ -82,7 +82,7 @@
    "ASST NORD MILANO": 1,
    "ATS DELLA MONTAGNA": 1
   },
-  "procedure_altri_enti": 374,
+  "procedure_altri_enti": 375,
   "altri_enti": {
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 23,
    "COMUNE DI MILANO": 20,
@@ -168,6 +168,7 @@
    "COMUNE DI BESANA IN BRIANZA": 1,
    "COMUNE DI BINASCO": 1,
    "COMUNE DI BLEVIO": 1,
+   "COMUNE DI BONATE SOTTO": 1,
    "COMUNE DI BORMIO": 1,
    "COMUNE DI BORNO": 1,
    "COMUNE DI CANONICA D'ADDA": 1,
