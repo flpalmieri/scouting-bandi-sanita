@@ -18,10 +18,10 @@
   "righe_lette": 34
  },
  "lombardia_ambito_7": {
-  "righe_prima_pagina": 82,
+  "righe_prima_pagina": 83,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 82
+  "righe_lette": 83
  },
  "lombardia_ambito_8": {
   "righe_prima_pagina": 21,
@@ -36,13 +36,13 @@
   "righe_lette": 29
  },
  "lombardia_ambito_11": {
-  "righe_prima_pagina": 24,
+  "righe_prima_pagina": 25,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 24
+  "righe_lette": 25
  },
  "lombardia": {
-  "righe_lette": 552,
+  "righe_lette": 554,
   "enti_sanitari": {
    "AZIENDA REGIONALE PER L'INNOVAZIONE E GLI ACQUISTI S.P.A.": 14,
    "ASST DI BERGAMO OVEST": 10,
@@ -82,7 +82,7 @@
    "ASST NORD MILANO": 1,
    "ATS DELLA MONTAGNA": 1
   },
-  "procedure_altri_enti": 375,
+  "procedure_altri_enti": 377,
   "altri_enti": {
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 23,
    "COMUNE DI MILANO": 20,
@@ -115,10 +115,12 @@
    "COMUNE DI LEGNANO": 3,
    "COMUNE DI SARONNO": 3,
    "COMUNE DI SETTIMO MILANESE": 3,
+   "COMUNE DI VIGEVANO": 3,
    "MILANO RISTORAZIONE S.P.A.": 3,
    "PROVINCIA DI SONDRIO": 3,
    "CITTÀ DI SESTO SAN GIOVANNI": 2,
    "COMUNE DI AGRATE BRIANZA": 2,
+   "COMUNE DI AROSIO": 2,
    "COMUNE DI BORGO VIRGILIO": 2,
    "COMUNE DI BUSSERO": 2,
    "COMUNE DI CANT¿": 2,
@@ -144,7 +146,6 @@
    "COMUNE DI TORLINO VIMERCATI": 2,
    "COMUNE DI VALDIDENTRO": 2,
    "COMUNE DI VIADANA": 2,
-   "COMUNE DI VIGEVANO": 2,
    "COMUNITÀ MONTANA DEL PIAMBELLO": 2,
    "COMUNITÀ MONTANA VALTELLINA DI TIRANO": 2,
    "CONSORZIO DEI COMUNI DEL BACINO IMBRIFERO MONTANO DELL'ADDA": 2,
@@ -161,7 +162,6 @@
    "COMUNE DI ABBADIA LARIANA": 1,
    "COMUNE DI ARCENE": 1,
    "COMUNE DI ARESE": 1,
-   "COMUNE DI AROSIO": 1,
    "COMUNE DI BARASSO": 1,
    "COMUNE DI BARZANA": 1,
    "COMUNE DI BERBENNO DI VALTELLINA": 1,
@@ -340,10 +340,10 @@
   ]
  },
  "piemonte": {
-  "righe_prima_pagina": 148,
+  "righe_prima_pagina": 147,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 148,
+  "righe_lette": 147,
   "enti_sanitari": {
    "A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO": 47,
    "A.O. ORDINE MAURIZIANO TORINO": 8,
@@ -367,12 +367,12 @@
    "AZIENDA OSPEDALIERO-UNIVERSITARIA SAN LUIGI GONZAGA": 1,
    "AZIENDA SANITARIA ZERO": 1
   },
-  "procedure_altri_enti": 40,
+  "procedure_altri_enti": 39,
   "altri_enti": {
    "GIUNTA REGIONALE DEL PIEMONTE": 9,
    "COMUNE DI ALESSANDRIA": 8,
-   "COMUNE DI BIELLA": 4,
    "PROVINCIA DI BIELLA": 4,
+   "COMUNE DI BIELLA": 3,
    "PROVINCIA DEL VERBANO CUSIO OSSOLA": 3,
    "CITTÀ METROPOLITANA DI TORINO": 2,
    "CORDAR S.P.A. BIELLA SERVIZI": 2,
