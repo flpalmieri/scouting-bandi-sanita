@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 8,
+ "totale_dichiarato": 15,
  "voci": [
   {
    "ente": "U.O.C. Provveditorato",
@@ -33,6 +33,83 @@
    "codice": "A00516",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00516"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di elettrocateteri bipolari 4 Fr per stimolazione cardiaca temporanea, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00521",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00521"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 120 (centoventi) pezzi annui presunti di cateteri angiografici diagnostici 3 Fr di varie tipologie, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00519",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00519"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 50 (cinquanta) pezzi annui presunti di guide angiografiche 0,021, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00522",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00522"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di cateteri a palloncino per atriosettostomia sec. Rashkind, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00520",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00520"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 5 (cinque) pezzi annui presunti di stent vascolari ricoperti (covered stent) premontati per uso periferico, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00523",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00523"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 30 (trenta) pezzi annui presunti di cateteri di Swan-Ganz per termodiluizione nei calibri 4 Fr, 5 Fr e 6 Fr, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00524",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00524"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 30 (trenta) pezzi annui presunti di introduttori vascolari valvolati 3 Fr per accesso venoso e arterioso, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00518",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00518"
   },
   {
    "ente": "U.O.C. Provveditorato",

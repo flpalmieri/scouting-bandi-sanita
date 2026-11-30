@@ -1,6 +1,17 @@
 {
- "totale_dichiarato": 1,
+ "totale_dichiarato": 2,
  "voci": [
+  {
+   "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO finalizzato alla verifica di esclusività/infungibilità commerciale e tecnica ai sensi dell'art. 77 e dell'Allegato II.5 del D.Lgs. n. 36/2023 - PRODOTTO STERITALC PF3",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "15/12/2026",
+   "codice": "A00003",
+   "stato": "In corso",
+   "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00003"
+  },
   {
    "ente": "A.R.N.A.S Garibaldi Catania - Servizio Legale e Contenzioso",
    "tipologia": "Elenco operatori economici",

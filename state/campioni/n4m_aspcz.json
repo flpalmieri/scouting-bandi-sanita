@@ -2,6 +2,14 @@
  "totale_dichiarato": 4,
  "gare": [
   {
+   "id": 1015,
+   "riferimento": null,
+   "titolo": "PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DEL SERVIZIO DI ELISOCCORSO PER LA REGIONE CALABRIA",
+   "scadenza": "2027-01-18",
+   "pubblicazione": "2026-11-30",
+   "nota": null
+  },
+  {
    "id": 1029,
    "riferimento": "LVT-CPM02/2026",
    "titolo": "Consultazione preliminare di mercato per l'affidamento di dispositivi per protesi fonatorie per pazienti tracheostomizzati",
@@ -15,14 +23,6 @@
    "titolo": "Indagine di mercato per la fornitura del farmaco estero D-PENICILLAMINA 50MG CPR E D-PENICILLAMINA 250MG per le farmacie territoriali dell’Asp di Catanzaro.",
    "scadenza": "2026-12-07",
    "pubblicazione": "2026-11-25",
-   "nota": null
-  },
-  {
-   "id": 1024,
-   "riferimento": "GS_IM_1_2026",
-   "titolo": "Indagine di mercato per l’acquisto di Video Check-Up contactless",
-   "scadenza": "2026-11-30",
-   "pubblicazione": "2026-11-19",
    "nota": null
   },
   {

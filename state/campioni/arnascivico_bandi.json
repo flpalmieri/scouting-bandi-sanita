@@ -1,4 +1,16 @@
 {
- "totale_dichiarato": 0,
- "voci": []
+ "totale_dichiarato": 1,
+ "voci": [
+  {
+   "ente": "U.O.C. Provveditorato",
+   "titolo": "Procedura aperta finalizzata allacquisizione della fornitura diete enterali per lU.O.C. Farmacia dellARNAS Civico Di Cristina Benfratelli",
+   "tipologia": "Forniture",
+   "importo": "262.296,45 €",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "22/12/2026 entro le 10:00",
+   "codice": "G03123",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G03123"
+  }
+ ]
 }

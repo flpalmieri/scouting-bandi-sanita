@@ -1,32 +1,14 @@
 {
- "totale_dichiarato": 72,
+ "totale_dichiarato": 70,
  "righe": [
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNE DI MONFALCONE",
-   "protocollo": "",
-   "titolo": "A.Q. con unico operatore per servizi bibliotecari, museali e altri servizi culturali",
-   "tipologia": "Servizi",
-   "scadenza": "30/11/2026 10:00",
-   "id": "26022"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "Servizio somministrazione lavoro EE.LL. - 6^ ed. [Codice iniziativa: 26PGR275]",
-   "tipologia": "Servizi",
-   "scadenza": "30/11/2026 12:00",
-   "id": "26121"
-  },
-  {
-   "procedura": "Affidamento diretto",
+   "procedura": "Procedura aziendale",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
-   "titolo": "FORNITURA DI ALIMENTO DIETETICO LIQUIDO A BASSO CONTENUTO DI FENILALANINA NUTRIZIONALMENTE INCOMPLETO, PER 24 MESI.",
+   "titolo": "Fornitura di aspiratore di mucosità e lavaggio broncoalveolare, per 48 mesi",
    "tipologia": "Forniture",
-   "scadenza": "30/11/2026 12:00",
-   "id": "26330"
+   "scadenza": "01/12/2026 12:00",
+   "id": "26332"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -36,15 +18,6 @@
    "tipologia": "Forniture",
    "scadenza": "01/12/2026 12:00",
    "id": "26302"
-  },
-  {
-   "procedura": "Procedura aziendale",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Fornitura di aspiratore di mucosità e lavaggio broncoalveolare, per 48 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "01/12/2026 12:00",
-   "id": "26332"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -74,6 +47,15 @@
    "id": "25765"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
+   "tipologia": "Forniture",
+   "scadenza": "03/12/2026 12:00",
+   "id": "26182"
+  },
+  {
    "procedura": "Manifestazione di Interesse",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -81,15 +63,6 @@
    "tipologia": "Forniture",
    "scadenza": "03/12/2026 12:00",
    "id": "26337"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26175"
   },
   {
    "procedura": "Affidamento diretto",
@@ -104,10 +77,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
-   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
+   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
    "tipologia": "Forniture",
    "scadenza": "03/12/2026 12:00",
-   "id": "26182"
+   "id": "26175"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -128,15 +101,6 @@
    "id": "26122"
   },
   {
-   "procedura": "Altro",
-   "ente": "COMUNE DI VISCO",
-   "protocollo": "",
-   "titolo": "Servizio di project management relativo al progetto sovracomunale di rigenerazione urbana denominato “Museo diffuso della resistenza del Friuli Venezia Giulia” tra i Comuni di Gonars, Palmanova e Visco",
-   "tipologia": "Servizi",
-   "scadenza": "04/12/2026 12:00",
-   "id": "26375"
-  },
-  {
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -146,13 +110,13 @@
    "id": "26348"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI SOCCHIEVE",
+   "procedura": "Altro",
+   "ente": "COMUNE DI VISCO",
    "protocollo": "",
-   "titolo": "SERVIZIO DI MANUTENZIONE, GESTIONE E CONTROLLO DELLA CENTRALE IDROELETTRICA DI PROPRIETÀ DEL COMUNE DI SOCCHIEVE DENOMINATA “RIO GRASIA” IN LOCALITÀ CAPRIZZI IN COMUNE DI SOCCHIEVE",
+   "titolo": "Servizio di project management relativo al progetto sovracomunale di rigenerazione urbana denominato “Museo diffuso della resistenza del Friuli Venezia Giulia” tra i Comuni di Gonars, Palmanova e Visco",
    "tipologia": "Servizi",
-   "scadenza": "07/12/2026 12:00",
-   "id": "26351"
+   "scadenza": "04/12/2026 12:00",
+   "id": "26375"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -164,6 +128,15 @@
    "id": "26347"
   },
   {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI SOCCHIEVE",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI MANUTENZIONE, GESTIONE E CONTROLLO DELLA CENTRALE IDROELETTRICA DI PROPRIETÀ DEL COMUNE DI SOCCHIEVE DENOMINATA “RIO GRASIA” IN LOCALITÀ CAPRIZZI IN COMUNE DI SOCCHIEVE",
+   "tipologia": "Servizi",
+   "scadenza": "07/12/2026 12:00",
+   "id": "26351"
+  },
+  {
    "procedura": "Affidamento diretto",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
@@ -171,6 +144,33 @@
    "tipologia": "Servizi",
    "scadenza": "09/12/2026 10:00",
    "id": "26386"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
+   "protocollo": "",
+   "titolo": "2026_Servizio call center",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26159"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNITA' RIVIERA FRIULANA",
+   "protocollo": "",
+   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26241"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
+   "protocollo": "",
+   "titolo": "FC26SER033 | Co-progettazione per la messa a disposizione di autoemoteche e la gestione integrata delle attività connesse, favorendo la promozione del dono, l'accoglienza dei donatori ed il potenziamento delle raccolte di sangue",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26290"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -191,33 +191,6 @@
    "id": "26060"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNITA' RIVIERA FRIULANA",
-   "protocollo": "",
-   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26241"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
-   "protocollo": "",
-   "titolo": "2026_Servizio call center",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26159"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
-   "protocollo": "",
-   "titolo": "FC26SER033 | Co-progettazione per la messa a disposizione di autoemoteche e la gestione integrata delle attività connesse, favorendo la promozione del dono, l'accoglienza dei donatori ed il potenziamento delle raccolte di sangue",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26290"
-  },
-  {
    "procedura": "Procedura non europea",
    "ente": "COMUNE DI RONCHI DEI LEGIONARI",
    "protocollo": "",
@@ -228,12 +201,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
-   "tipologia": "Forniture",
+   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
+   "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "26254"
+   "id": "26237"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -246,12 +219,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
-   "tipologia": "Servizi",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "tipologia": "Forniture",
    "scadenza": "10/12/2026 12:00",
-   "id": "26237"
+   "id": "26254"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -261,15 +234,6 @@
    "tipologia": "Servizi",
    "scadenza": "11/12/2026 12:00",
    "id": "26380"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -288,6 +252,15 @@
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
    "id": "26280"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -327,21 +300,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "Servizio di fornitura pasti a domicilio a favore degli Ambiti territoriali per la gestione associata del Servizio Sociale dei Comuni (SSC) [Codice iniziativa: 26PGR309]",
-   "tipologia": "Servizi",
-   "scadenza": "18/12/2026 12:00",
-   "id": "26248"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Comune di San Vito al Tagliamento",
    "protocollo": "",
    "titolo": "Gestione asilo nido 2027/2031",
    "tipologia": "Servizi",
    "scadenza": "18/12/2026 12:00",
    "id": "26314"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "Servizio di fornitura pasti a domicilio a favore degli Ambiti territoriali per la gestione associata del Servizio Sociale dei Comuni (SSC) [Codice iniziativa: 26PGR309]",
+   "tipologia": "Servizi",
+   "scadenza": "18/12/2026 12:00",
+   "id": "26248"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -360,6 +333,15 @@
    "tipologia": "Servizi",
    "scadenza": "21/12/2026 12:00",
    "id": "26263"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "Comune di Gorizia",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26402"
   },
   {
    "procedura": "UE - Procedura Aperta",
