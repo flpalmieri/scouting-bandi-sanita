@@ -4,28 +4,6 @@
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",
-   "titolo": "Avviso con manifestazione di interesse per la fornitura di n. 2 Holter Pressori da destinare alla U.O.C. Pediatria ad indirizzo Nefrologico e Dialisi dell'ARNAS Civico",
-   "avviso_per": "Forniture",
-   "pubblicazione": "23/11/2026",
-   "scadenza": "30/11/2026",
-   "codice": "A00513",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00513"
-  },
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
-   "titolo": "Avviso con manifestazione di interesse per la fornitura di n. 1 SFIGMOMANOMETRO da destinare alla UOC Pediatria ad Indirizzo Nefrologico e Dialisi dell' ARNAS Civico Palermo.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "20/11/2026",
-   "scadenza": "30/11/2026",
-   "codice": "A00512",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00512"
-  },
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
    "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER L'ACQUISTO DI DISPOSITIVI SPECIALISTICI PER LITOTRISSIA INTRAVASCOLARE",
    "avviso_per": "Forniture",
    "pubblicazione": "25/11/2026",
@@ -37,13 +15,13 @@
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",
-   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di elettrocateteri bipolari 4 Fr per stimolazione cardiaca temporanea, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 30 (trenta) pezzi annui presunti di cateteri di Swan-Ganz per termodiluizione nei calibri 4 Fr, 5 Fr e 6 Fr, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
    "avviso_per": "Forniture",
    "pubblicazione": "30/11/2026",
    "scadenza": "07/12/2026",
-   "codice": "A00521",
+   "codice": "A00524",
    "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00521"
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00524"
   },
   {
    "ente": "U.O.C. Provveditorato",
@@ -55,6 +33,17 @@
    "codice": "A00519",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00519"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di elettrocateteri bipolari 4 Fr per stimolazione cardiaca temporanea, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00521",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00521"
   },
   {
    "ente": "U.O.C. Provveditorato",
@@ -88,17 +77,6 @@
    "codice": "A00523",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00523"
-  },
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
-   "titolo": "Consultazione di mercato per la Fornitura di n. 30 (trenta) pezzi annui presunti di cateteri di Swan-Ganz per termodiluizione nei calibri 4 Fr, 5 Fr e 6 Fr, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "30/11/2026",
-   "scadenza": "07/12/2026",
-   "codice": "A00524",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00524"
   },
   {
    "ente": "U.O.C. Provveditorato",
@@ -143,6 +121,28 @@
    "codice": "A00514",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione preliminare di mercato,ai sensi dell'art. 77 del D. Lgs.n.36/23 per la fornitura di sistemi per il riscaldamento attivo del paziente con prevenzione delle lesioni da pressione, composti da unità di controllo(in comodato d'uso o in noleggio operativo full risk) e materassini dedicati, monouso o pluriuso sterilizzabili, destinati alle UU.OO. chirurgiche dell'A.R.N.A.S. Civico. Fabbisogno annuo presunto: 470 materassini. Durata contrattuale stimata:36 mesi",
+   "avviso_per": "Forniture",
+   "pubblicazione": "01/12/2026",
+   "scadenza": "15/12/2026",
+   "codice": "A00525",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00525"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione preliminare di mercato, ai sensi dell'art. 77 del D. Lgs. n. 36/23 per la fornitura di un sistema di recupero intraoperatorio del sangue (autotrasfusione), comprensivo di apparecchiatura in comodato d'uso o in noleggio operativo full risk,accessori, materiale di consumo dedicato e formazione del personale, destinato alla U.O.C. Chirurgia Vascolare dell'A.R.N.A.S. Civico. Fabbisogno presunto: 50 procedure/anno. Durata contrattuale stimata: 36 mesi",
+   "avviso_per": "Forniture",
+   "pubblicazione": "01/12/2026",
+   "scadenza": "15/12/2026",
+   "codice": "A00526",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00526"
   },
   {
    "ente": "U.O.C. Provveditorato",

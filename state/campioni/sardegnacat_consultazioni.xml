@@ -5,43 +5,8 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>17</afs:totRecord>
+<afs:totRecord>19</afs:totRecord>
 <item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=898276&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-01T23:59:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>14/09/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Comune di Milis - Affidamento in concessione della gestione del complesso ristorativo e del giardino storico presso la &quot;Villa Pernis-Vacca&quot;.&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Comune di Milis - Affidamento in concessione della gestione del complesso ristorativo e del giardino storico presso la "Villa Pernis-Vacca".]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI MILIS]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[898276]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-12T10:55:45.730]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-09-14T10:05:43]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1094808&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-02T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -73,7 +38,7 @@ Consultazione preliminare di mercato per la fornitura di succhiotti per neonati,
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-24T11:23:26.313]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T09:35:00.723]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T11:23:26]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -145,12 +110,12 @@ Servizio di gestione del Cantiere Comunale relativo al “Programma Integrato Pl
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-25T15:17:09.740]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T18:04:53.563]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-16T11:17:33]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1079894&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1079894&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>19/11/2026</pubDate>
 	
@@ -172,7 +137,7 @@ CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura di consumabili per il sist
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -256,7 +221,7 @@ INDAGINE DI MERCATO PER L&#39;ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE, TRAMI
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T12:10:54.263]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T15:56:52.477]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T18:15:08]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -291,7 +256,7 @@ Manifestazione di interesse propedeutica all&#39;espletamento della procedura di
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T13:58:29.253]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T19:12:12.137]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T13:58:29]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -361,8 +326,43 @@ Manifestazione di interesse per l’espletamento di procedura negoziata (articol
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T10:59:14.090]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T12:24:22.327]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T18:57:09]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1115005&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-10T18:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>30/11/2026</pubDate>
+	
+	<description>
+Servizio di cattura, prelievo e trasporto dei cani vaganti e randagi, di recupero degli animali d’affezione feriti o traumatizzati e di prelievo e trasporto dei gatti per sterilizzazione o motivi sanitari nell’ambito territoriale della ASL n. 5 di Oristano.&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Servizio di cattura, prelievo e trasporto dei cani vaganti e randagi, di recupero degli animali d’affezione feriti o traumatizzati e di prelievo e trasporto dei gatti per sterilizzazione o motivi sanitari nell’ambito territoriale della ASL n. 5 di Oristano.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA SOCIO SANITARIA LOCALE N. 5 DI ORISTANO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T18:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1115005]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Manifestazione di interesse per il servizio di cattura (e altro) di cani vaganti.]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-30T18:49:47.657]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T18:49:47]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -401,14 +401,10 @@ Avviso di consultazione preliminare di mercato per l’acquisizione della fornit
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1089815&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1119628&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-11T23:59:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>27/11/2026</pubDate>
+	<pubDate>01/12/2026</pubDate>
 	
 	<description>
-CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura di mascherine protettive per occhi durante le procedure chirurgiche per l’Azienda Ospedaliero Universitaria di Cagliari&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura di mascherine protettive per occhi durante le procedure chirurgiche per l’Azienda Ospedaliero Universitaria di Cagliari]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA OSPEDALIERO-UNIVERSITARIA DI CAGLIARI]]></afs:Denomina
+Art. 11, comma 2, L.R. 12 agosto 2026, n. 20 D.G.R. n. 51/30 del 21/10/2026. Potenziamento della rete regionale dei facilitatori digitali in coerenza con gli obiettivi della misura 1.7.2 della missione 1, componente 1 del Piano Nazionale di Ripresa e Resilienza (PNRR)
+Individuazione di operatori economici interessati all’eventuale affidamento diretto ai sensi dell’art. 50 comma 1

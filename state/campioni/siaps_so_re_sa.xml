@@ -5,235 +5,29 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>69</afs:totRecord>
+<afs:totRecord>65</afs:totRecord>
 <item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4697088&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-11-30T18:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>18/09/2026</pubDate>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4850846&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-02T11:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>20/11/2026</pubDate>
 	
 	<description>
-&lt;strong&gt;Procedura Ripristinata - &lt;/strong&gt; Riapertura termini - PROCEDURA APERTA PER L’ AFFIDAMENTO DELLA FORNITURA DI AGHI, SIRINGHE, AGHI CANNULA E AGHI PER ANESTESIA PER LE ESIGENZE DELLE AA.SS.RR. DELLA REGIONE CAMPANIA&lt;strong&gt;Scadenza : 30/11/2026&lt;/strong&gt;
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; ACQUISTO DISPOSITIVI MEDICI IN TNT&lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[<strong>Procedura Ripristinata - </strong> Riapertura termini - PROCEDURA APERTA PER L’ AFFIDAMENTO DELLA FORNITURA DI AGHI, SIRINGHE, AGHI CANNULA E AGHI PER ANESTESIA PER LE ESIGENZE DELLE AA.SS.RR. DELLA REGIONE CAMPANIA]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[SoReSa SPA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[69.678.349,97]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-11-30T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4697088]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Farmaci e Disp. Medici]]></afs:ambito>
-	<afs:CPV><![CDATA[33141320-9 - Aghi per uso medico]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-09-18T08:11:18]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4853781&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>24/11/2026</pubDate>
-	
-	<description>
-AFFIDAMENTO AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 FORNITURA DEL FARMACO TIBSOVO PER LE ESIGENZE DELL’A.O.U. FEDERICO II&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[AFFIDAMENTO AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 FORNITURA DEL FARMACO TIBSOVO PER LE ESIGENZE DELL’A.O.U. FEDERICO II]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[33.939,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4853781]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Farmaci e Disp. Medici]]></afs:ambito>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T12:19:52]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4818175&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>28/10/2026</pubDate>
-	
-	<description>
-Procedura aperta ai sensi dell’art. 71 del D. Lgs n. 36/2023 e ss.m.ii. per la fornitura in Accordo Quadro biennale, eventualmente prorogabile per ulteriori 12 mesi, di MEDICAZIONI AVANZATE, occorrente agli aventi diritto dell’Asl Napoli 1 centro, con aggiudicazione ai sensi dell’art. 108 comma 1 del D.lgs 36/2023&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Procedura aperta ai sensi dell’art. 71 del D. Lgs n. 36/2023 e ss.m.ii. per la fornitura in Accordo Quadro biennale, eventualmente prorogabile per ulteriori 12 mesi, di MEDICAZIONI AVANZATE, occorrente agli aventi diritto dell’Asl Napoli 1 centro, con aggiudicazione ai sensi dell’art. 108 comma 1 del D.lgs 36/2023]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 1 CENTRO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[2.463.340,12]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4818175]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Farmaci e Disp. Medici]]></afs:ambito>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-10-28T12:17:55]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4818755&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>29/10/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; PROCEDURA DI GARA APERTA “PONTE” PER LA FORNITURA DI SISTEMI A PRESSIONE NEGATIVA PER IL TRATTAMENTO DI LESIONI E FERITE CHIRURGICHE DESTINATI ALL&#39;A.O.R.N. S. G. MOSCATI&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> PROCEDURA DI GARA APERTA “PONTE” PER LA FORNITURA DI SISTEMI A PRESSIONE NEGATIVA PER IL TRATTAMENTO DI LESIONI E FERITE CHIRURGICHE DESTINATI ALL'A.O.R.N. S. G. MOSCATI]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> ACQUISTO DISPOSITIVI MEDICI IN TNT]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
 	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[776.100,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4818755]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Ingegneria Clinica]]></afs:ambito>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-10-29T11:56:22]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4838823&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>17/11/2026</pubDate>
-	
-	<description>
-Procedura Negoziata indetta ai sensi dell’art. art. 50, co. 1, lett. e), del d.lgs. 36/2023, per l’affidamento dei servizi tecnologici avanzati per la gestione di “Big Data” per le esigenze del progetto “UBUNTU”&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Procedura Negoziata indetta ai sensi dell’art. art. 50, co. 1, lett. e), del d.lgs. 36/2023, per l’affidamento dei servizi tecnologici avanzati per la gestione di “Big Data” per le esigenze del progetto “UBUNTU”]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[215.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4838823]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Servizi Sanitari e Non Sanitari]]></afs:ambito>
-	<afs:CPV><![CDATA[72300000-8 - Servizi di elaborazione dati]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T08:21:35]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4857131&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>26/11/2026</pubDate>
-	
-	<description>
- Affidamento ai sensi dell’art. 50, co. 1, lett. b), del D.Lgs. 36/2023 per l’erogazione di n.. 6 edizioni del corso PHTC –PRE HOSPITAL TRAUMA CARE &lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[ Affidamento ai sensi dell’art. 50, co. 1, lett. b), del D.Lgs. 36/2023 per l’erogazione di n.. 6 edizioni del corso PHTC –PRE HOSPITAL TRAUMA CARE ]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[6.550,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4857131]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
-	<afs:CPV><![CDATA[80560000-7 - Servizi di formazione sanitaria e pronto soccorso]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T16:50:24]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4847302&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T14:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>18/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; INDAGINE ESPLORATIVA DI MERCATO  PER L’INDIVIDUAZIONE DELL’O.E. A CUI  AFFIDARE, AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA DI N.15 CULLE NEONATALI PER  UOC TIN PO C/MARE
-&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> INDAGINE ESPLORATIVA DI MERCATO  PER L’INDIVIDUAZIONE DELL’O.E. A CUI  AFFIDARE, AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA DI N.15 CULLE NEONATALI PER  UOC TIN PO C/MARE
-]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
 	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T14:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T11:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4847302]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[4850846]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -244,41 +38,7 @@ Procedura Negoziata indetta ai sensi dell’art. art. 50, co. 1, lett. e), del d
 	<afs:ambito><![CDATA[]]></afs:ambito>
 	<afs:CPV><![CDATA[]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T13:19:57]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4839811&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-01T15:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>16/11/2026</pubDate>
-	
-	<description>
-indagine di mercato per la fornitura triennale di kit diagnostici determinazione micofelonato (reagenti, controlli, calibratori) per le esigenze della UOC Farmacologia&lt;strong&gt;Scadenza : 01/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[indagine di mercato per la fornitura triennale di kit diagnostici determinazione micofelonato (reagenti, controlli, calibratori) per le esigenze della UOC Farmacologia]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-01T15:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4839811]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[]]></afs:ambito>
-	<afs:CPV><![CDATA[]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-16T12:42:17]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T16:39:03]]></afs:DtPubblicazioneTecnical>
 
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -313,40 +73,6 @@ indagine di mercato per la fornitura triennale di kit diagnostici determinazione
 	<afs:CPV><![CDATA[]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T14:54:52]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4850846&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-02T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>20/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando in Rettifica - &lt;/strong&gt; ACQUISTO DISPOSITIVI MEDICI IN TNT&lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando in Rettifica - </strong> ACQUISTO DISPOSITIVI MEDICI IN TNT]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4850846]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[]]></afs:ambito>
-	<afs:CPV><![CDATA[]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T16:39:03]]></afs:DtPubblicazioneTecnical>
 
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -418,26 +144,26 @@ Indagine conoscitiva di mercato per la fornitura in acquisto di n. 1 software ne
 
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4853693&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-03T12:00:00]]></link>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4846846&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-03T14:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>24/11/2026</pubDate>
+	<pubDate>18/11/2026</pubDate>
 	
 	<description>
-AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI CONSUMABILI PER INIETTORI TAC DA DESTINARE  ALL’ U.O.C. NEURORADIOLOGIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO &lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Avviso di consultazione preliminare di mercato propedeutica all’espletamento di una procedura negoziata senza previa  pubblicazione di bando di gara per la fornitura di materiale di consumo compatibile con ventilatori polmonari in uso&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI CONSUMABILI PER INIETTORI TAC DA DESTINARE  ALL’ U.O.C. NEURORADIOLOGIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO ]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Avviso di consultazione preliminare di mercato propedeutica all’espletamento di una procedura negoziata senza previa  pubblicazione di bando di gara per la fornitura di materiale di consumo compatibile con ventilatori polmonari in uso]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[A.O. DEI COLLI]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O. DEI COLLI]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
 	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T14:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4853693]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[4846846]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -448,8 +174,256 @@ AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZ
 	<afs:ambito><![CDATA[]]></afs:ambito>
 	<afs:CPV><![CDATA[]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T10:57:40]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T12:11:36]]></afs:DtPubblicazioneTecnical>
 
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4853763&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-03T16:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>24/11/2026</pubDate>
+	
+	<description>
+FORNITURA DEL SERVIZIO DI DOSIMETRIA PER IL FUNZIONAMENTO DEI PRESIDI OSPEDALIERI E DEI DISTRETTI SANITARI DELLA ASL NAPOLI 3 SUD&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[FORNITURA DEL SERVIZIO DI DOSIMETRIA PER IL FUNZIONAMENTO DEI PRESIDI OSPEDALIERI E DEI DISTRETTI SANITARI DELLA ASL NAPOLI 3 SUD]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T16:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4853763]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T13:00:51]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4845291&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-03T18:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>18/11/2026</pubDate>
+	
+	<description>
+CONSULTAZIONE PRELIMINARE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DI MATERIALE DI CONSUMO PER BRONCOSCOPI MARCA OLYMPUS DA DESTINARE AI PRESIDI OSPEDALIERI DELL’ASL SALERNO, PROPEDEUTICO ALL’ESPLETAMENTO DI UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO DI GARA EX ART. 76 COMMA 2 LETTERA B) PUNTO 2) DEL D.LGS. 36/2023.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DI MATERIALE DI CONSUMO PER BRONCOSCOPI MARCA OLYMPUS DA DESTINARE AI PRESIDI OSPEDALIERI DELL’ASL SALERNO, PROPEDEUTICO ALL’ESPLETAMENTO DI UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO DI GARA EX ART. 76 COMMA 2 LETTERA B) PUNTO 2) DEL D.LGS. 36/2023.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.S.L. SALERNO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[213.333,61]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T18:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4845291]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T09:30:40]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4848512&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>19/11/2026</pubDate>
+	
+	<description>
+INDAGINE ESPLORATIVA DI MERCATO PER L’INDIVIDUAZIONE DELL’O.E. A CUI AFFIDARE, AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA TRIENNALE DI MATRICE BIOLOGICA DI PURO COLLAGENE 
+PER LE ESIGENZE DELL’A.O.U. FEDERICO II (PRATICA M/331)
+&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[INDAGINE ESPLORATIVA DI MERCATO PER L’INDIVIDUAZIONE DELL’O.E. A CUI AFFIDARE, AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA TRIENNALE DI MATRICE BIOLOGICA DI PURO COLLAGENE 
+PER LE ESIGENZE DELL’A.O.U. FEDERICO II (PRATICA M/331)
+]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4848512]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T13:01:58]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4848599&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-04T11:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>19/11/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; INDAGINE ESPLORATIVA DI MERCATO PER L’INDIVIDUAZIONE DELL’O.E. A CUI AFFIDARE AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA BIENNAL IN SERVICE GRATUITO DI N. 3 APPARECCHIATURE PER TERAPIA ISOTERMICA E RELATIVO MATERIALE DI CONSUMO M 329/2026 PER LE ESIGENZE DELL’A.O.U. FEDERICO II&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> INDAGINE ESPLORATIVA DI MERCATO PER L’INDIVIDUAZIONE DELL’O.E. A CUI AFFIDARE AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA BIENNAL IN SERVICE GRATUITO DI N. 3 APPARECCHIATURE PER TERAPIA ISOTERMICA E RELATIVO MATERIALE DI CONSUMO M 329/2026 PER LE ESIGENZE DELL’A.O.U. FEDERICO II]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4848599]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T13:33:07]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4843151&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>17/11/2026</pubDate>
+	
+	<description>
+INDAGINE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA FULL RISK DI DURATA ANNUALE (INCLUSO TUBO E SORGENTE PER I CONTROLLI DI QUALIT&#192;) DELLA PET/CT MARCA GE MODELLO DISCOVERY 600 S.N. B5140608 E RELATIVI ACCESSORI (WORKSTATION N. SISTEMA B5140630 E UPS) IN USO PRESSO LA SC MEDICINA NUCLEARE E TERAPIA METABOLICA DELL’ISTITUTO “G. PASCALE”&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA FULL RISK DI DURATA ANNUALE (INCLUSO TUBO E SORGENTE PER I CONTROLLI DI QUALITÀ) DELLA PET/CT MARCA GE MODELLO DISCOVERY 600 S.N. B5140608 E RELATIVI ACCESSORI (WORKSTATION N. SISTEMA B5140630 E UPS) IN USO PRESSO LA SC MEDICINA NUCLEARE E TERAPIA METABOLICA DELL’ISTITUTO “G. PASCALE”]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[IRCCS FONDAZIONE PASCALE]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[IRCCS FONDAZIONE PASCALE]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4843151]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T14:56:55]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4844535&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>17/11/2026</pubDate>
+	
+	<description>
+AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA SIAPS, AI SENSI DELL’ART. 50, COMMA 1, LETT b) DEL D.LGS 36/2023, PREVIA VALUTAZIONE DI PREVENTIVI DI SPESA, IL SERVIZIO DI MANUTENZIONE FULL RISK DI DURATA TRIENNALE DI N.3 CAMERE FREDDE DI SEGUTO DETTAGLIATE:
+-Camera fredda, inventario n. 6803, in uso presso la S.C. Anatomia Patologica;
+-Camera fredda, inventario n. 11179, in uso presso la S.C. Farmacia;
+-Camera fredda, inventario n. 6823, in uso presso la S.C. Medicina di Laboratorio&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA SIAPS, AI SENSI DELL’ART. 50, COMMA 1, LETT b) DEL D.LGS 36/2023, PREVIA VALUTAZIONE DI PREVENTIVI DI SPESA, IL SERVIZIO DI MANUTENZIONE FULL RISK DI DURATA TRIENNALE DI N.3 CAMERE FREDDE DI SEGUTO DETTAGLIATE:
+-Camera fredda, inventario n. 6803, in uso presso la S.C. Anatomia Patologica;
+-Camera fredda, inventario n. 11179, in uso presso la S.C. Farmacia;
+-Camera fredda, inventario n. 6823, in uso presso la S.C. Medicina di Laboratorio]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[IRCCS FONDAZIONE PASCALE]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[IRCCS FONDAZIONE PASCALE]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4844535]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T15:11:44]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4847535&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>19/11/2026</pubDate>
+	
+	<description>
+Procedura negoziata senza pubblicazione di un bando, ai sensi dell’art 76, comma 2, lettera b), punto 2, del D. Lgs 36/2023, tramite il sistema informatico per le procedure telematiche di acquisto di So.Re.Sa. “SIAPS Sistema Informativo Appalti Pubblici Sanit&#224;”, per la fornitura biennale di licenze software a servizio della piattaforma di telemedicina della rete stroke dell’Asl Salerno.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Procedura negoziata senza pubblicazione di un bando, ai sensi dell’art 76, comma 2, lettera b), punto 2, del D. Lgs 36/2023, tramite il sistema informatico per le procedure telematiche di acquisto di So.Re.Sa. “SIAPS Sistema Informativo Appalti Pubblici Sanità”, per la fornitura biennale di licenze software a servizio della piattaforma di telemedicina della rete stroke dell’Asl Salerno.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.S.L. SALERNO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[197.160,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4847535]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[Servizi Sanitari e Non Sanitari]]></afs:ambito>
+	<afs:CPV><![CDATA[72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T16:27:08]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4853671&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoD

@@ -1,4 +1,16 @@
 {
- "totale_dichiarato": 0,
- "voci": []
+ "totale_dichiarato": 1,
+ "voci": [
+  {
+   "ente": "Azienda Sanitaria Provinciale di Messina - Ufficio Provveditorato",
+   "titolo": "PROCEDURA APERTA TELEMATICA TRAMITE PIATTAFORMA AZIENDALE (E-PROCUREMENT), DIVISA IN 9 LOTTI, PER L'AFFIDAMENTO DEL SERVIZIO DI RACCOLTA, TRASPORTO E SMALTIMENTO DEI RIFIUTI NON SANITARI PRODOTTI DALLE AZIENDE SANITARIE E DAGLI ENTI DEL SERVIZIO SANITARIO DELLA REGIONE SICILIANA.",
+   "tipologia": "Servizi",
+   "importo": "10.385.522,96 €",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "08/01/2027 entro le 10:00",
+   "codice": "G13696",
+   "stato": "In corso",
+   "link": "https://aspmessina-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G13696"
+  }
+ ]
 }

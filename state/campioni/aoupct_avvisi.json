@@ -1,17 +1,6 @@
 {
- "totale_dichiarato": 14,
+ "totale_dichiarato": 13,
  "voci": [
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Altro",
-   "titolo": "Avviso di indagine di mercato per la fornitura in somministrazione triennale con eventuale proroga tecnica semestrale, di carta termosensibile occorrente all'attività diagnostica delle UU.OO. dell'Azienda.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "19/11/2026",
-   "scadenza": "01/12/2026",
-   "codice": "A00503",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00503"
-  },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
    "tipologia": "Altro",
@@ -26,17 +15,6 @@
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
    "tipologia": "Altro",
-   "titolo": "Manifestazione di interesse per la fornitura urgente semestrale di materiale odontoiatrico e ortodontico occorrente alla U.O.C. di Clinica Odontoiatrica del P.O. G.Rodolico",
-   "avviso_per": "Forniture",
-   "pubblicazione": "24/11/2026",
-   "scadenza": "03/12/2026",
-   "codice": "A00507",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00507"
-  },
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Altro",
    "titolo": "Manifestazione di interesse per la fornitura in somministrazione annuale di drenaggi toracici a due camere, occorrenti alla U.O.C. Anestesia e Rianimazione dellAzienda",
    "avviso_per": "Forniture",
    "pubblicazione": "24/11/2026",
@@ -44,6 +22,17 @@
    "codice": "A00506",
    "stato": "In corso",
    "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00506"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Altro",
+   "titolo": "Manifestazione di interesse per la fornitura urgente semestrale di materiale odontoiatrico e ortodontico occorrente alla U.O.C. di Clinica Odontoiatrica del P.O. G.Rodolico",
+   "avviso_per": "Forniture",
+   "pubblicazione": "24/11/2026",
+   "scadenza": "03/12/2026",
+   "codice": "A00507",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00507"
   },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",

@@ -1,23 +1,14 @@
 {
- "totale_dichiarato": 70,
+ "totale_dichiarato": 72,
  "righe": [
   {
-   "procedura": "Procedura aziendale",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Fornitura di aspiratore di mucosità e lavaggio broncoalveolare, per 48 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "01/12/2026 12:00",
-   "id": "26332"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
-   "ente": "PromoTurismoFVG",
+   "ente": "COMUNE DI UDINE",
    "protocollo": "",
-   "titolo": "ACCORDO QUADRO FORNITURA COMPONENTI MECCANICHE E IDRAULICHE PER I POLI MONTANI FVG",
-   "tipologia": "Forniture",
-   "scadenza": "01/12/2026 12:00",
-   "id": "26302"
+   "titolo": "Servizio di distribuzione del mangime antifecondativo per piccioni (2027-2029)",
+   "tipologia": "Servizi",
+   "scadenza": "02/12/2026 12:00",
+   "id": "26326"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -32,28 +23,10 @@
    "procedura": "Manifestazione di Interesse",
    "ente": "COMUNE DI UDINE",
    "protocollo": "",
-   "titolo": "Servizio di distribuzione del mangime antifecondativo per piccioni (2027-2029)",
-   "tipologia": "Servizi",
-   "scadenza": "02/12/2026 12:00",
-   "id": "26326"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI UDINE",
-   "protocollo": "",
    "titolo": "INDIZIONE INDAGINE DI MERCATO FINALIZZATA ALL'AFFIDAMENTO DIRETTO. PR FESR 2021 – 2027. Procedura n. 69. Progetto “Exploring, Sharing, Belonging. Progettazione di percorsi digitali inclusivi e sviluppo di contenuti divulgativi",
    "tipologia": "Servizi",
    "scadenza": "02/12/2026 13:00",
    "id": "25765"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26182"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -72,6 +45,15 @@
    "tipologia": "Forniture",
    "scadenza": "03/12/2026 12:00",
    "id": "26319"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
+   "tipologia": "Forniture",
+   "scadenza": "03/12/2026 12:00",
+   "id": "26182"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -191,13 +173,13 @@
    "id": "26060"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
    "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
+   "titolo": "SERVIZIO DI ACCOMPAGNAMENTO E DI TRASPORTO CON AUTOMEZZI ATTREZZATI ED OMOLOGATI PER IL TRASPORTO DEI PAZIENTI NEFROPATICI SOTTOPOSTI A TRATTAMENTO DIALITICO PER ASUGI",
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "26269"
+   "id": "25989"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -209,13 +191,22 @@
    "id": "26237"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
    "protocollo": "",
-   "titolo": "SERVIZIO DI ACCOMPAGNAMENTO E DI TRASPORTO CON AUTOMEZZI ATTREZZATI ED OMOLOGATI PER IL TRASPORTO DEI PAZIENTI NEFROPATICI SOTTOPOSTI A TRATTAMENTO DIALITICO PER ASUGI",
+   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "25989"
+   "id": "26269"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "24FAR001.84.CUC- Farmaci esclusivi ALYFTREK",
+   "tipologia": "Forniture",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26408"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -239,15 +230,6 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26282"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
    "titolo": "24PRE002.1 - Materiale per neurochirurgia",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
@@ -257,10 +239,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26281"
+   "id": "26282"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -284,10 +266,37 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26281"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
    "titolo": "25SER001 SERVIZIO DI NUTRIZIONE PARENTERALE DOMICILIARE",
    "tipologia": "Servizi",
    "scadenza": "14/12/2026 13:00",
    "id": "26239"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI UDINE",
+   "protocollo": "",
+   "titolo": "Servizio di raccolta, trasporto e smaltimento spoglie animali d'affezione 2027-2029",
+   "tipologia": "Servizi",
+   "scadenza": "15/12/2026 12:00",
+   "id": "26404"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8593 - Servizi di formazione specialistica in ambito Artificial Intelligence per analisti IT e sistemi documentali",
+   "tipologia": "Servizi",
+   "scadenza": "16/12/2026 12:00",
+   "id": "26403"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -327,6 +336,15 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
+   "protocollo": "",
+   "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26260"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
    "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
    "protocollo": "",
    "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
@@ -342,15 +360,6 @@
    "tipologia": "Servizi",
    "scadenza": "21/12/2026 12:00",
    "id": "26402"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
-   "protocollo": "",
-   "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26260"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -378,6 +387,15 @@
    "tipologia": "Servizi",
    "scadenza": "24/12/2026 09:00",
    "id": "26185"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Comunità Sile",
+   "protocollo": "",
+   "titolo": "Ristorazione Mensa Scolastica Comune Budoia 2",
+   "tipologia": "Servizi",
+   "scadenza": "29/12/2026 10:00",
+   "id": "26406"
   },
   {
    "procedura": "UE - Procedura Aperta",

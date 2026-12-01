@@ -5,8 +5,47 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>31</afs:totRecord>
+<afs:totRecord>32</afs:totRecord>
 <item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=123931&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T15:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>01/12/2026</pubDate>
+	
+	<description>
+AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO SERVIZIO DI RISTORAZIONE A RIDOTTO IMPATTO AMBIENTALE PER LE AZIENDE SANITARIE DELLA REGIONE UMBRIA
+&lt;strong&gt;Scadenza : 05/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI022657-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE001217]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO SERVIZIO DI RISTORAZIONE A RIDOTTO IMPATTO AMBIENTALE PER LE AZIENDE SANITARIE DELLA REGIONE UMBRIA
+]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[PuntoZero s.c.a.r.l.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-05T15:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[123931]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO SERVIZIO DI RISTORAZIONE A RIDOTTO IMPATTO AMBIENTALE PER LE AZIENDE SANITARIE DELLA REGIONE UMBRIA]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T14:43:17.110]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T14:43:17]]></afs:DtPubblicazioneTecnical>
+</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=121295&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-11T16:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -378,38 +417,4 @@ CONSULTAZIONE PRELIMINARE DI MERCATO &quot;SERVIZIO DI LAVANOLEGGIO E RICONDIZIO
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-09-04T10:42:44.970]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-08-07T12:53:32]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=107116&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-08-17T16:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>24/07/2026</pubDate>
-	
-	<description>
-AVVISO DI INDAGINE DI MERCATO AI SENSI DELL’ART. 2 DELL’ALLEGATO II.1 DEL D.LGS. N. 36/2023, PER L’INDIVIDUAZIONE DEGLI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL’ART. 50, COMMA 1, LETT. E) DEL D.LGS. N. 36/2023, PER L’AFFIDAMENTO DEL SERVIZIO ANTI-DDOS PER LA DURATA DI 36 MESI&lt;strong&gt;Scadenza : 17/08/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI012909-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE001063]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[AVVISO DI INDAGINE DI MERCATO AI SENSI DELL’ART. 2 DELL’ALLEGATO II.1 DEL D.LGS. N. 36/2023, PER L’INDIVIDUAZIONE DEGLI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL’ART. 50, COMMA 1, LETT. E) DEL D.LGS. N. 36/2023, PER L’AFFIDAMENTO DEL SERVIZIO ANTI-DDOS PER LA DURATA DI 36 MESI]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[PuntoZero s.c.a.r.l.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-08-17T16:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[107116]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:Visual
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocu
