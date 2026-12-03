@@ -183,7 +183,7 @@ AVVISO ESPLORATIVO DI MERCATO per l’affidamento della fornitura di Contenitori
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=626501&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-07T13:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=626501&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-07T13:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>20/11/2026</pubDate>
 	
@@ -205,7 +205,7 @@ CPM PER Procedura negoziata senza bando ai sensi dell’Art. 76 c. 2 lett. b) pu
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -424,4 +424,4 @@ Cannule tracheostomiche  in PVC o altro materiale idoneo, extralong per collo ta
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-11-26T17:42:48.860]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CD
+	<afs:DtPubblicazioneTecnical><![CDAT

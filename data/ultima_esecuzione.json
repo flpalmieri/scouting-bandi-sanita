@@ -1,13 +1,13 @@
 {
-  "eseguito_il": "2026-12-01T23:29:33+00:00",
+  "eseguito_il": "2026-12-03T04:39:06+00:00",
   "fonti": {
     "ted": {
       "esito": "ok",
-      "pertinenti": 6
+      "pertinenti": 8
     },
     "portali_rss": {
       "esito": "ok",
-      "pertinenti": 25
+      "pertinenti": 24
     },
     "portali_html": {
       "esito": "ok",
@@ -19,15 +19,15 @@
     },
     "sintel": {
       "esito": "ok",
-      "pertinenti": 23
+      "pertinenti": 27
     },
     "plone": {
       "esito": "ok",
-      "pertinenti": 5
+      "pertinenti": 6
     },
     "centrale_acquisti": {
       "esito": "ok",
-      "pertinenti": 6
+      "pertinenti": 7
     },
     "jaggaer": {
       "esito": "ok",
@@ -53,6 +53,6 @@
   "errori": [
     "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))"
   ],
-  "nuove_opportunita": 5,
-  "totale": 148
+  "nuove_opportunita": 12,
+  "totale": 159
 }

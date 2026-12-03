@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>69</afs:totRecord>
+<afs:totRecord>71</afs:totRecord>
 <item>
 	<title><![CDATA[Invito ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=1608646&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=]]></link>
@@ -152,150 +152,6 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3021410&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-02T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>17/11/2026</pubDate>
-	<description>Lettera di invito per il servizio di manutenzione ordinaria degli impianti elettrici dei Poli scolastici del comune di Predaia dal 01.01.2027 al 31.12.2029. &lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Lettera di invito per il servizio di manutenzione ordinaria degli impianti elettrici dei Poli scolastici del comune di Predaia dal 01.01.2027 al 31.12.2029. ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Predaia]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Predaia]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[45.150,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDD99795F3]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3021410]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[MANUT. IMPIANTI ELETTRICI POLI SCOLASTICI]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T17:03:00]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[50710000-5 - Servizi di riparazione e manutenzione di impianti elettrici e meccanici di edifici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T16:37:11]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3035440&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-02T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/11/2026</pubDate>
-	<description>INCARICO PROFESSIONALE REDAZIONE DPF E PFTE IN OPZIONE - RIQUALIFICAZIONE PAVIMENTAZIONE E SOTTO-SERVIZI DEL CENTRO STORICO DI MAL&#201;. &lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[INCARICO PROFESSIONALE REDAZIONE DPF E PFTE IN OPZIONE - RIQUALIFICAZIONE PAVIMENTAZIONE E SOTTO-SERVIZI DEL CENTRO STORICO DI MALÉ. ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Male']]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Male']]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[51.930,14]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDF010F351]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3035440]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T12:31:44]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71250000-5 - Servizi architettonici, di ingegneria e misurazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T17:29:59]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3010101&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-02T17:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>13/11/2026</pubDate>
-	<description>COMUNE DI CALLIANO - FORNITURA DI GENERI ALIMENTARI DA  DESTINARE ALLA SCUOLA PROVINCIALE DELL’INFANZIA DI CALLIANO, SOGGETTO AI CRITERI AMBIENTALI MINIMI DI CUI AL D.M. n. 54 dd. 10/03/2020&lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[COMUNE DI CALLIANO - FORNITURA DI GENERI ALIMENTARI DA  DESTINARE ALLA SCUOLA PROVINCIALE DELL’INFANZIA DI CALLIANO, SOGGETTO AI CRITERI AMBIENTALI MINIMI DI CUI AL D.M. n. 54 dd. 10/03/2020]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Calliano]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Consorzio Dei Comuni Trentini Societa' Cooperativa]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[130.623,98]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T17:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3010101]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[NG-MR CALLIANO GENERI ALIMENTARI_ed2]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T10:47:02]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[15800000-6 - Prodotti alimentari vari]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-13T17:27:54]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3033649&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-02T17:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/11/2026</pubDate>
-	<description>Lettera d’invito alla procedura negoziata mediante gara telematica per l’affidamento del servizio in concessione di installazione e gestione dei distributori automatici di bevande calde, fredde ed alimenti preconfezionati presso gli immobili comunali, conforme ai Criteri Ambientali Minimi del Ministero dell’Ambiente (D.M. 6 novembre 2023), per il periodo gennaio 2027 – dicembre 2031&lt;strong&gt;Scadenza : 02/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Lettera d’invito alla procedura negoziata mediante gara telematica per l’affidamento del servizio in concessione di installazione e gestione dei distributori automatici di bevande calde, fredde ed alimenti preconfezionati presso gli immobili comunali, conforme ai Criteri Ambientali Minimi del Ministero dell’Ambiente (D.M. 6 novembre 2023), per il periodo gennaio 2027 – dicembre 2031]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Avio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Avio]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[850,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-02T17:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDED6BD6D0]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3033649]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizio in concessione di installazione e gestione dei distributori automatici]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-23T12:22:02]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[42933000-5 - Distributori automatici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T12:22:02]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2923282&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T12:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>02/11/2026</pubDate>
@@ -326,7 +182,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T08:54:37]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-02T16:11:34]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45261210-9 - Lavori di copertura di tetti]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-02T12:56:53]]></afs:DtPubblicazioneTecnical>
@@ -336,7 +192,7 @@
 	<category>Bando</category>
 	<pubDate>30/10/2026</pubDate>
 	<description>AT2675-26 &quot;AFFIDAMENTO  DEL PFTE, DELLA PE E DEL CSP DELL&#39;UNITA UF1 ED OPZIONE PER AFFIDAMENTO DEL PFTE, DELLA PE E DEL CSP DELL&#39;UNITA UF2 - RELATIVI ALL’INTERVENTO DI “SISTEMAZIONE DELLA VIABILITA’ LUNGO LA S.S. 50 DEL PASSO ROLLE E PER LA RIQUALIFICAZIONE DELLA ZONA CENTRALE DI SAN MARTINO DI CASTROZZA (TN) – OPERA S-992”.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AT2675-26 "AFFIDAMENTO  DEL PFTE, DELLA PE E DEL CSP DELL'UNITA UF1 ED OPZIONE PER AFFIDAMENTO DEL PFTE, DELLA PE E DEL CSP DELL'UNITA UF2 - RELATIVI ALL’INTERVENTO DI “SISTEMAZIONE DELLA VIABILITA’ LUNGO LA S.S. 50 DEL PASSO ROLLE E PER LA RIQUALIFICAZIONE DELLA ZONA CENTRALE DI SAN MARTINO DI CASTROZZA (TN) – OPERA S-992”.]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-02%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=2953467" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[AT2675-26 "AFFIDAMENTO  DEL PFTE, DELLA PE E DEL CSP DELL'UNITA UF1 ED OPZIONE PER AFFIDAMENTO DEL PFTE, DELLA PE E DEL CSP DELL'UNITA UF2 - RELATIVI ALL’INTERVENTO DI “SISTEMAZIONE DELLA VIABILITA’ LUNGO LA S.S. 50 DEL PASSO ROLLE E PER LA RIQUALIFICAZIONE DELLA ZONA CENTRALE DI SAN MARTINO DI CASTROZZA (TN) – OPERA S-992”.]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-03%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=2953467" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[Provincia Autonoma di Trento]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Provincia Autonoma di Trento]]></afs:DenominazioneEnte>
@@ -362,7 +218,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T16:51:37]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-02T19:23:55]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-10-30T07:58:10]]></afs:DtPubblicazioneTecnical>
@@ -404,4 +260,148 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T10:49:41]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=ye
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3011002&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>16/11/2026</pubDate>
+	<description>Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.P.S.P. Residenza Molino]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[A.P.S.P. Residenza Molino]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[5.100,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDD28F8E9A]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3011002]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-27T12:53:54]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[66600000-6 - Servizi di tesoreria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-16T14:19:23]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3027932&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>20/11/2026</pubDate>
+	<description>Affidamento incarico medico competente e  sorveglianza sanitaria&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento incarico medico competente e  sorveglianza sanitaria]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-03%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3027932" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[16.880,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDE54D63EC]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3027932]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Affidamento incarico medico competente e  sorveglianza sanitaria]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-27T08:39:51]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71317210-8 - Servizi di consulenza sanitaria e di sicurezza]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T08:26:11]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3028337&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>20/11/2026</pubDate>
+	<description>Affidamento incarico medico competente e sorveglianza sanitaria&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento incarico medico competente e sorveglianza sanitaria]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-03%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3028337" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Rosa Dei Venti A.P.S.P.]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Rosa Dei Venti A.P.S.P.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[19.692,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDE54E6121]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3028337]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Affidamento incarico medico competente e sorveglianza sanitaria]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-26T17:33:19]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71317210-8 - Servizi di consulenza sanitaria e di sicurezza]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T08:14:38]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3021439&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>18/11/2026</pubDate>
+	<description>servizio di ristorazione collettiva per gli operai edili del Servizio Bacini Montani nella mensa aziendale presso il Cantiere Centrale di Mattarello per il biennio 2027-2028&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[servizio di ristorazione collettiva per gli operai edili del Servizio Bacini Montani nella mensa aziendale presso il Cantiere Centrale di Mattarello per il biennio 2027-2028]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Provincia Autonoma di Trento]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Provincia Autonoma di Trento]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[123.750,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BD75A9755A]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3021439]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI395969-26]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-27T14:08:38]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[55300000-3 - Servizi di ristorazione e di distribuzione pasti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T11:05:59]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3033468&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BA

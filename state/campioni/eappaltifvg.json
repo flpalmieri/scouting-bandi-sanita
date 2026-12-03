@@ -1,32 +1,14 @@
 {
- "totale_dichiarato": 72,
+ "totale_dichiarato": 74,
  "righe": [
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI UDINE",
+   "procedura": "Affidamento diretto",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
-   "titolo": "Servizio di distribuzione del mangime antifecondativo per piccioni (2027-2029)",
-   "tipologia": "Servizi",
-   "scadenza": "02/12/2026 12:00",
-   "id": "26326"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNE DI UDINE",
-   "protocollo": "",
-   "titolo": "Procedura aperta per l'aggiudicazione del servizio assicurativo contro l'incendio ed eventi complementari periodo 31.05.2027- 31.05.2029",
-   "tipologia": "Servizi",
-   "scadenza": "02/12/2026 12:00",
-   "id": "26084"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI UDINE",
-   "protocollo": "",
-   "titolo": "INDIZIONE INDAGINE DI MERCATO FINALIZZATA ALL'AFFIDAMENTO DIRETTO. PR FESR 2021 – 2027. Procedura n. 69. Progetto “Exploring, Sharing, Belonging. Progettazione di percorsi digitali inclusivi e sviluppo di contenuti divulgativi",
-   "tipologia": "Servizi",
-   "scadenza": "02/12/2026 13:00",
-   "id": "25765"
+   "titolo": "Fornitura di abbonamenti a periodici italiani e stranieri- titoli diversi",
+   "tipologia": "Forniture",
+   "scadenza": "03/12/2026 12:00",
+   "id": "26319"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -36,15 +18,6 @@
    "tipologia": "Forniture",
    "scadenza": "03/12/2026 12:00",
    "id": "26337"
-  },
-  {
-   "procedura": "Affidamento diretto",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Fornitura di abbonamenti a periodici italiani e stranieri- titoli diversi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26319"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -65,24 +38,6 @@
    "id": "26175"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI MARANO LAGUNARE",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI CONSERVATORE, CURATORE SCIENTIFICO NONCHÉ ORGANIZZATORE DIDATTICO DEL MUSEO ARCHEOLOGICO DELLA LAGUNA” – ANNO 2027",
-   "tipologia": "Servizi",
-   "scadenza": "04/12/2026 12:00",
-   "id": "26310"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "25REA024 FORNITURA IN SERVICE DI SISTEMI DIAGNOSTICI PER ESECUZIONE DI ESAMI PER LA RICERCA DI SANGUE OCCULTO NELLE FECI",
-   "tipologia": "Forniture",
-   "scadenza": "04/12/2026 12:00",
-   "id": "26122"
-  },
-  {
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -101,13 +56,22 @@
    "id": "26375"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "CS - AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO PUBBLICO LOCALE PER LA GESTIONE DELL’IMPIANTO SPORTIVO “CAMPO SPORTIVO E.E. INNOCENTE”, SITUATO IN COMUNE DI FIUME VENETO (PN)",
+   "titolo": "25REA024 FORNITURA IN SERVICE DI SISTEMI DIAGNOSTICI PER ESECUZIONE DI ESAMI PER LA RICERCA DI SANGUE OCCULTO NELLE FECI",
+   "tipologia": "Forniture",
+   "scadenza": "04/12/2026 12:00",
+   "id": "26122"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI MARANO LAGUNARE",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI CONSERVATORE, CURATORE SCIENTIFICO NONCHÉ ORGANIZZATORE DIDATTICO DEL MUSEO ARCHEOLOGICO DELLA LAGUNA” – ANNO 2027",
    "tipologia": "Servizi",
-   "scadenza": "07/12/2026 12:00",
-   "id": "26347"
+   "scadenza": "04/12/2026 12:00",
+   "id": "26310"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -117,6 +81,15 @@
    "tipologia": "Servizi",
    "scadenza": "07/12/2026 12:00",
    "id": "26351"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "CS - AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO PUBBLICO LOCALE PER LA GESTIONE DELL’IMPIANTO SPORTIVO “CAMPO SPORTIVO E.E. INNOCENTE”, SITUATO IN COMUNE DI FIUME VENETO (PN)",
+   "tipologia": "Servizi",
+   "scadenza": "07/12/2026 12:00",
+   "id": "26347"
   },
   {
    "procedura": "Affidamento diretto",
@@ -129,12 +102,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "2026_Servizio call center",
-   "tipologia": "Servizi",
+   "titolo": "26PRO004 - Fornitura di Protesi Maxillo Facciali",
+   "tipologia": "Forniture",
    "scadenza": "09/12/2026 12:00",
-   "id": "26159"
+   "id": "26060"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -144,6 +117,15 @@
    "tipologia": "Servizi",
    "scadenza": "09/12/2026 12:00",
    "id": "26241"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
+   "protocollo": "",
+   "titolo": "2026_Servizio call center",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26159"
   },
   {
    "procedura": "Altro",
@@ -167,19 +149,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRO004 - Fornitura di Protesi Maxillo Facciali",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
    "tipologia": "Forniture",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26060"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI ACCOMPAGNAMENTO E DI TRASPORTO CON AUTOMEZZI ATTREZZATI ED OMOLOGATI PER IL TRASPORTO DEI PAZIENTI NEFROPATICI SOTTOPOSTI A TRATTAMENTO DIALITICO PER ASUGI",
-   "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "25989"
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -189,6 +162,15 @@
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
    "id": "26237"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI ACCOMPAGNAMENTO E DI TRASPORTO CON AUTOMEZZI ATTREZZATI ED OMOLOGATI PER IL TRASPORTO DEI PAZIENTI NEFROPATICI SOTTOPOSTI A TRATTAMENTO DIALITICO PER ASUGI",
+   "tipologia": "Servizi",
+   "scadenza": "10/12/2026 12:00",
+   "id": "25989"
   },
   {
    "procedura": "Procedura non europea",
@@ -209,13 +191,13 @@
    "id": "26408"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "titolo": "24FAR001.88.CUC- Farmaci Esclusivi - ZIIHERA",
    "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26254"
+   "scadenza": "11/12/2026 12:00",
+   "id": "26420"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -230,19 +212,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26280"
+   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26282"
+   "id": "26280"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -266,10 +248,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26281"
+   "id": "26282"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -392,6 +374,15 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "Comunità Sile",
    "protocollo": "",
+   "titolo": "Procedura aperta per l'affidamento, mediante Accordo quadro, del servizio sostitutivo della mensa mediante buoni pasto",
+   "tipologia": "Forniture",
+   "scadenza": "28/12/2026 10:00",
+   "id": "26416"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Comunità Sile",
+   "protocollo": "",
    "titolo": "Ristorazione Mensa Scolastica Comune Budoia 2",
    "tipologia": "Servizi",
    "scadenza": "29/12/2026 10:00",
@@ -426,15 +417,6 @@
   },
   {
    "procedura": "Avviso di preinformazione",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 12:00",
-   "id": "20343"
-  },
-  {
-   "procedura": "Avviso di preinformazione",
    "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
    "protocollo": "",
    "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
@@ -443,22 +425,13 @@
    "id": "23508"
   },
   {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "procedura": "Avviso di preinformazione",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 23:59",
-   "id": "25341"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24957"
+   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 12:00",
+   "id": "20343"
   },
   {
    "procedura": "Procedura non europea",
@@ -479,6 +452,24 @@
    "id": "24226"
   },
   {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "protocollo": "",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24957"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Comune di San Vito al Tagliamento",
    "protocollo": "",
@@ -495,6 +486,24 @@
    "tipologia": "Lavori",
    "scadenza": "12/01/2027 12:00",
    "id": "26392"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "22PRO001 - IMPIANTI COCLEARI",
+   "tipologia": "Forniture",
+   "scadenza": "13/01/2027 12:00",
+   "id": "26413"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "21PRE021.1 - ANESTESIA 3",
+   "tipologia": "Forniture",
+   "scadenza": "13/01/2027 12:00",
+   "id": "26414"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -531,6 +540,15 @@
    "tipologia": "Vendita/Locazione",
    "scadenza": "25/01/2027 13:00",
    "id": "26367"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "26_16 Procedura ad evidenza pubblica in forma semplificata per l’individuazione di un allocatore in un’operazione di cartolarizzazione di mini bond emessi da PMI e garantiti dal Fondo BB FVG - procedura esclusa.",
+   "tipologia": "Servizi",
+   "scadenza": "26/01/2027 16:30",
+   "id": "26417"
   },
   {
    "procedura": "Altro",
@@ -588,15 +606,6 @@
   },
   {
    "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "23766"
-  },
-  {
-   "procedura": "Altro",
    "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
    "protocollo": "",
    "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
@@ -606,12 +615,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "ASP \"Daniele Moro\"",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
-   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "20166"
+   "id": "23766"
   },
   {
    "procedura": "Altro",
@@ -621,6 +630,15 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "22095"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "ASP \"Daniele Moro\"",
+   "protocollo": "",
+   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "20166"
   },
   {
    "procedura": "Altro",

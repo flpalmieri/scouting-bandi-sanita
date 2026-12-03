@@ -88,6 +88,28 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18994173",
+  "title": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": null,
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "12.000,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-11T17:00:00+00:00",
+  "pubdate": "2026-12-02T16:12:02+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE1B33067C",
+    "lotto": "1",
+    "descrizione": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE"
+   }
+  ]
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18500270",
   "title": "MANUTENZIONE RIS CIS PACS ESTENSA EBIT  SRL Invito dall' Avviso PI499936-26",
   "type": "BANDO_GARA_PORTALE",

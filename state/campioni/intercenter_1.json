@@ -182,18 +182,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@17351102", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@17351102", 
       "@type": "BandoIntercenter", 
       "Date": "2026-10-11T23:00:00+01:00", 
       "Description": "BANDO RETTIFICATO - Appalto specifico per la fornitura di TNT sterile 3^ edizione", 
       "Subject": [], 
       "Title": "TNT STERILE 3", 
-      "UID": "9b396d8e3a4b401badb9ca87b1ea2957", 
+      "UID": "e8a0ba8b211b4fed9438bd7d458b5e15", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "inProgress", 
+        "In corso"
       ], 
       "description": "BANDO RETTIFICATO - Appalto specifico per la fornitura di TNT sterile 3^ edizione", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -356,18 +356,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@17195784", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@17195784", 
       "@type": "BandoIntercenter", 
       "Date": "2026-10-04T23:00:00+01:00", 
       "Description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEL SERVIZIO DI GESTIONE E FORNITURA DI ABBONAMENTI A PERIODICI ITALIANI E STRANIERI, BANCHE DATI E SERVIZI CONNESSI PER LE BIBLIOTECHE DELLE AMMINISTRAZIONI E AZIENDE SANITARIE DELLA REGIONE EMILIA-ROMAGNA 5", 
       "Subject": [], 
       "Title": "Abbonamenti a riviste e periodici 5", 
-      "UID": "15f6b8d54de64ea5bacbe1fee62aaf60", 
+      "UID": "1d4c5f1ea2994543b46c6f5e4369db94", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "inProgress", 
-        "In corso"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEL SERVIZIO DI GESTIONE E FORNITURA DI ABBONAMENTI A PERIODICI ITALIANI E STRANIERI, BANCHE DATI E SERVIZI CONNESSI PER LE BIBLIOTECHE DELLE AMMINISTRAZIONI E AZIENDE SANITARIE DELLA REGIONE EMILIA-ROMAGNA 5", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -1116,4 +1116,3 @@
       "Description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEI SERVIZI DI CONTROLLO DELLA FAUNA SELVATICA (CINGHIALI) PER IL CONTENIMENTO DELLA PESTE SUINA AFRICANA NEI TERRITORI DELL\u2019EMILIA-ROMAGNA", 
       "Subject": [], 
       "Title": "SERVIZI DI CONTROLLO DELLA FAUNA SELVATICA (CINGHIALI) PER IL CONTENIMENTO DELLA PESTE SUINA AFRICANA NEI TERRITORI DELL\u2019EMILIA-ROMAGNA", 
- 

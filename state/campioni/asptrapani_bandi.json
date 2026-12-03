@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 1,
+ "totale_dichiarato": 4,
  "voci": [
   {
    "ente": "ASP DI TRAPANI - U.O.C. PROVVEDITORATO",
@@ -11,6 +11,39 @@
    "codice": "G10311",
    "stato": "In corso",
    "link": "https://appalti-asptrapani.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G10311"
+  },
+  {
+   "ente": "ASP DI TRAPANI - U.O.C. PROVVEDITORATO",
+   "titolo": "PROCEDURA APERTA TELEMATICA, A LOTTO UNICO, PER LA FORNITURA IN SERVICE DI LAVAENDOSCOPI PER I PP.OO. DELL'ASP DI TRAPANI PER IL PERIODO DI ANNI 4 PIU' EVENTUALE PROROGA ANNUALE.",
+   "tipologia": "Forniture",
+   "importo": "450.948,00 €",
+   "pubblicazione": "02/12/2026",
+   "scadenza": "22/01/2027 entro le 09:00",
+   "codice": "G10389",
+   "stato": "In corso",
+   "link": "https://appalti-asptrapani.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G10389"
+  },
+  {
+   "ente": "ASP DI TRAPANI - U.O.C. PROVVEDITORATO",
+   "titolo": "Indizione procedura aperta da esperirsi mediante P.A.D. aziendale -ex artt. 25, 71 e 108 del D.Lgs n. 36 del 31/03/2023 e s.m.i., per la fornitura in somministrazione, per il periodo di due anni, di carta in risme per fotocopie per le esigenze di approvvigionamento delle UU.OO. dell'ASP di Trapani",
+   "tipologia": "Forniture",
+   "importo": "317.300,00 €",
+   "pubblicazione": "02/12/2026",
+   "scadenza": "28/01/2027 entro le 09:00",
+   "codice": "G10502",
+   "stato": "In corso",
+   "link": "https://appalti-asptrapani.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G10502"
+  },
+  {
+   "ente": "ASP DI TRAPANI - U.O.C. PROVVEDITORATO",
+   "titolo": "PROCEDURA APERTA TELEMATICA PER LA CONCLUSIONE DI UN ACCORDO QUADRO EX ART. 59 D.LGS. 36/2023, DELLA DURATA DI QUATTRO ANNI, CON UN SOLO OPERATORE ECONOMICO, PER LA FORNITURA DI CARTUCCE E TONER E ACCESSORI VARI PER LE STAMPANTI DI PROPRIETA DELL'ASP DI TRAPANI.",
+   "tipologia": "Forniture",
+   "importo": "952.000,00 €",
+   "pubblicazione": "02/12/2026",
+   "scadenza": "04/02/2027 entro le 09:00",
+   "codice": "G10503",
+   "stato": "In corso",
+   "link": "https://appalti-asptrapani.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G10503"
   }
  ]
 }
