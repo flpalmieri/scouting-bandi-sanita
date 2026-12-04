@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 2,
+ "totale_dichiarato": 3,
  "voci": [
   {
    "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
@@ -11,6 +11,17 @@
    "codice": "A00003",
    "stato": "In corso",
    "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00003"
+  },
+  {
+   "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO, EX ART. 77 DEL D.LGS n. 36/2023 FINALIZZATA A SOLLECITARE MANIFESTAZIONI DINTERESSE PER LACQUISTO DI N. 1 SIMULATORE AVANZATO VIRTUALE PER ISTEROSCOPIA E N. 2 SIMULATORI LAPAROSCOPICI AVANZATI CON ANALISI DELLE PERFORMANCE, DA DESTINARE ALL'U.O.C. DI GINECOLOGIA E OSTETRICIA DEL P.O. NESIMA.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "03/12/2026",
+   "scadenza": "16/12/2026",
+   "codice": "A00004",
+   "stato": "In corso",
+   "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00004"
   },
   {
    "ente": "A.R.N.A.S Garibaldi Catania - Servizio Legale e Contenzioso",

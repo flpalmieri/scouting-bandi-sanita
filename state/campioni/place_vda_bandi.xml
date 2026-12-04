@@ -5,28 +5,28 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>278</afs:totRecord>
+<afs:totRecord>282</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1364870&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T08:00:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1383697&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T07:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>19/11/2026</pubDate>
-	<description>Accordo quadro per il servizio di manutenzione degli impianti e delle apparecchiature idro-sanitarie degli edifici comunali dal 01 gennaio 2027 al 31 dicembre 2030&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Accordo quadro per il servizio di manutenzione degli impianti e delle apparecchiature idro-sanitarie degli edifici comunali dal 01 gennaio 2027 al 31 dicembre 2030]]>  </afs:Oggetto>
+	<pubDate>03/12/2026</pubDate>
+	<description>Servizio di manutenzione impianti antintrusione e videosrveglianza triennio 2027/2030, posa telecamera aggiuntiva e posa e smantellamento luminarie natalizie aggiuntive.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Servizio di manutenzione impianti antintrusione e videosrveglianza triennio 2027/2030, posa telecamera aggiuntiva e posa e smantellamento luminarie natalizie aggiuntive.]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI MORGEX]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI MORGEX]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI BRUSSON]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI BRUSSON]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[78.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[9.055,75]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T07:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1364870]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1383697]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -34,143 +34,35 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[2026_099_IMPIANTI IDRO SANITARI STABILI_2027-2030]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Servizio di manutenzione impianti antintrusione e videosrveglianza triennio 2027/2030, posa telecamera aggiuntiva e posa e smantellamento luminarie natalizie aggiuntive.]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-25T15:51:01]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[50712000-9 - Servizi di riparazione e manutenzione di impianti meccanici di edifici]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T22:53:15]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[50324100-3 - Servizi di manutenzione di sistemi]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T14:03:50]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T13:10:51]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378338&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T08:00:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1344512&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizi alberghieri, di ristorazione e congressuali evento 15 dicembre&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizi alberghieri, di ristorazione e congressuali evento 15 dicembre]]>  </afs:Oggetto>
+	<pubDate>09/11/2026</pubDate>
+	<description>SERVIZIO DI SUPPORTO ALLA COMUNICAZIONE ISTITUZIONALE E ALLA PROMOZIONE E VALORIZZAZIONE DELLE ATTIVIT&#192; E DELLE INIZIATIVE DEL COMUNE DI F&#201;NIS – TRIENNIO 2027-2029&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO DI SUPPORTO ALLA COMUNICAZIONE ISTITUZIONALE E ALLA PROMOZIONE E VALORIZZAZIONE DELLE ATTIVITÀ E DELLE INIZIATIVE DEL COMUNE DI FÉNIS – TRIENNIO 2027-2029]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[FINAOSTA S.P.A.]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[FINAOSTA S.P.A.]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI FÉNIS]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI FÉNIS]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[9.293,18]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T08:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378338]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[2026ACQ0333_Servizi congressuali]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T16:39:54]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[55310000-6 - Servizi di ristorazione con cameriere]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T13:05:03]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1336901&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>10/11/2026</pubDate>
-	<description>Concessione del servizio di somministrazione bevande a ridotto impatto ambientale mediante distributori automatici presso le sedi dell’Unit&#233; des Communes vald&#244;taines Mont-Rose.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Concessione del servizio di somministrazione bevande a ridotto impatto ambientale mediante distributori automatici presso le sedi dell’Unité des Communes valdôtaines Mont-Rose.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Unité des Communes valdôtaines Mont-Rose]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Unité des Communes valdôtaines Mont-Rose]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[20.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BCD4BF7F83]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1336901]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Concessione servizio di somministrazione bevande. Invito dall' Avviso PE141454-26]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T12:50:55]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[42933000-5 - Distributori automatici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-10T12:26:24]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1372987&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
-	<description> Fornitura di componenti che costituiscono un modulo video di monitoraggio del territorio &lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ Fornitura di componenti che costituiscono un modulo video di monitoraggio del territorio ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[FONDAZIONE MONTAGNA SICURA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[FONDAZIONE MONTAGNA SICURA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[13.114,75]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1372987]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ Fornitura di componenti che costituiscono un modulo video di monitoraggio del territorio ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-27T09:49:44]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[32323500-8 - Sistema di videosorveglianza]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T12:29:40]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1374428&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>26/11/2026</pubDate>
-	<description>servizio di verifica conduzione impianto termico triennio 2026/2028&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[servizio di verifica conduzione impianto termico triennio 2026/2028]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI BIONAZ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI BIONAZ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
 	<afs:a_base_asta><![CDATA[9.600,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1374428]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1344512]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -178,71 +70,215 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[servizio di verifica conduzione impianto termico triennio 2026/2028]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[COMUNICAZIONE ISTITUZIONALE]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-26T22:11:51]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[50712000-9 - Servizi di riparazione e manutenzione di impianti meccanici di edifici]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-11-11T09:25:37]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79416000-3 - Servizi di pubbliche relazioni]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T10:47:35]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-09T19:12:08]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378889&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1376684&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>30/11/2026</pubDate>
-	<description>LAVORI IN ECONOMIA - MANUTENZIONE STRADE E PATRIMONIO - AFFIDAMENTO INCARICO E IMPEGNO DI SPESA ALLA DITTA EDILSUD SRL &lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[LAVORI IN ECONOMIA - MANUTENZIONE STRADE E PATRIMONIO - AFFIDAMENTO INCARICO E IMPEGNO DI SPESA ALLA DITTA EDILSUD SRL ]]>  </afs:Oggetto>
+	<description>Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI COURMAYEUR]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI COURMAYEUR]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[33.442,56]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1376684]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-30T09:03:47]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45200000-9 - Lavori per la costruzione completa o parziale e ingegneria civile]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T09:03:47]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1379587&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>01/12/2026</pubDate>
+	<description>Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[33.442,56]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1379587]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Copia di Accordo quadro con un solo Operatore economico per il servizio di esecuzione di piccoli lavori edili e stradali (2027/2030)]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T07:40:25]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45200000-9 - Lavori per la costruzione completa o parziale e ingegneria civile]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T07:40:25]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1381777&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>02/12/2026</pubDate>
+	<description>SERVIZIO DI SGOMBERO NEVE DELLE STRADE E DEI PIAZZALI DELLA FRAZIONE BUIC PER LA STAGIONE INVERNALE 2026-2027&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO DI SGOMBERO NEVE DELLE STRADE E DEI PIAZZALI DELLA FRAZIONE BUIC PER LA STAGIONE INVERNALE 2026-2027]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE LA THUILE]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE LA THUILE]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[18.900,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1381777]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[2026 - 153 - NEVE BUIC]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T10:08:32]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90620000-9 - Servizi di sgombero neve]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T09:12:07]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1381784&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>02/12/2026</pubDate>
+	<description>SERVIZIO DI SGOMBERO NEVE DEI MARCIAPIEDI LUNGO LA STRADA STATALE 26 IN LOCALIT&#192; CAPOLUOGO PER LA STAGIONE INVERNALE 2026-2027&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO DI SGOMBERO NEVE DEI MARCIAPIEDI LUNGO LA STRADA STATALE 26 IN LOCALITÀ CAPOLUOGO PER LA STAGIONE INVERNALE 2026-2027]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE LA THUILE]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE LA THUILE]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[30.450,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1381784]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[2026 - 154 - NEVE MARCIAPIEDI STATALE]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T11:32:22]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90620000-9 - Servizi di sgombero neve]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T09:13:33]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1381846&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>02/12/2026</pubDate>
+	<description>SERVIZIO DI SGOMBERO NEVE DELLE STRADE E DEI PIAZZALI DELLE FRAZIONE CAPOLUOGO PARTE DEL MOULIN E DELLA STRADA LUNIRE PER LA STAGIONE INVERNALE 2026-2027&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO DI SGOMBERO NEVE DELLE STRADE E DEI PIAZZALI DELLE FRAZIONE CAPOLUOGO PARTE DEL MOULIN E DELLA STRADA LUNIRE PER LA STAGIONE INVERNALE 2026-2027]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE LA THUILE]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE LA THUILE]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[136.500,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1381846]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[2026 - 156 - NEVE MARCIAPIEDI STATALE]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-02T12:52:26]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90620000-9 - Servizi di sgombero neve]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T09:20:59]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1372451&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T09:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>30/11/2026</pubDate>
+	<description>RIFACIMENTO TRATTO DI CANALE DI REGIMAZIONE ACQUE BIANCHE CHE COLLEGA VASCA DI ROTTURA E RACCOLTA IN LOCALITA STIGLIANO INFERIORE E VASCA DI LAMINAZIONE DI VIA SANT&#39;ERASMO&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[RIFACIMENTO TRATTO DI CANALE DI REGIMAZIONE ACQUE BIANCHE CHE COLLEGA VASCA DI ROTTURA E RACCOLTA IN LOCALITA STIGLIANO INFERIORE E VASCA DI LAMINAZIONE DI VIA SANT'ERASMO]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[36.500,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[69.136,77]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378889]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[LAVORI IN ECONOMIA - MANUTENZIONE STRADE E PATRIMONIO - AFFIDAMENTO INCARICO E IMPEGNO DI SPESA ALLA DITTA EDILSUD SRL ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T15:42:56]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[50230000-6 - Riparazione, manutenzione e servizi affini connessi alle strade ed altre attrezzature]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T15:23:41]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1380971&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>01/12/2026</pubDate>
-	<description>Fornitura arredi per la sala consultazione e la saletta relax del Conservatoire de la Vall&#233;e d’Aoste.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura arredi per la sala consultazione e la saletta relax del Conservatoire de la Vallée d’Aoste.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Conservatoire de la Vallée d'Aoste]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Conservatoire de la Vallée d'Aoste]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[38.450,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1380971]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1372451]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -250,174 +286,102 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura arredi per la sala consultazione del Conservatoire de la Vallée D'Aoste]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[RIFACIMENTO TRATTO DI CANALE DI REGIMAZIONE ACQUE BIANCHE CHE COLLEGA VASCA DI ROTTURA E RACCOLTA IN LOC. STIGLIANO INF. E VASCA DI LAMINAZIONE DI V. SANT'ERASMO]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T10:10:11]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[39120000-9 - Tavoli, armadi, scrivanie e scaffali biblioteca]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T11:20:43]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45232450-1 - Lavori di costruzione di scarichi]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T14:11:17]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T10:00:57]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378328&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:45:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>attivit&#224; connesse ad una prima verifica, anche strumentale, dello stato di conservazione e funzionalit&#224; del Vallo in Localit&#224;
-Peuterey&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[attività connesse ad una prima verifica, anche strumentale, dello stato di conservazione e funzionalità del Vallo in Località
-Peuterey]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI COURMAYEUR]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI COURMAYEUR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[14.580,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:45:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378328]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Verifiche Vallo Peuterey]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T15:42:04]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71631000-0 - Servizi di ispezione tecnica]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:14:44]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378409&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:45:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Prestazioni professionali per i lavori di ammodernamento ed
-efficientamento della centrale termica a servizio della scuola materna comunale in
-frazione Villair nel comune di Courmayeur.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Prestazioni professionali per i lavori di ammodernamento ed
-efficientamento della centrale termica a servizio della scuola materna comunale in
-frazione Villair nel comune di Courmayeur.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI COURMAYEUR]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI COURMAYEUR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[6.968,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:45:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378409]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Prestazioni professionali per i lavori di ammodernamento ed efficientamento della centrale termica a servizio della scuola materna comunale in frazione Villair nel comune di Courmayeur.]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T16:12:32]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71314300-5 - Servizi di consulenza in efficienza energetica]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:35:24]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1380131&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:45:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378054&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T09:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>01/12/2026</pubDate>
-	<description>Affidamento servizi turistici occasionali di trasporto persone nel Comune di Gressoney-Saint-Jean. Stagione invernale 2026/2027 e richiesta cig per fatturazione stagione invernale 2024/2025&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento servizi turistici occasionali di trasporto persone nel Comune di Gressoney-Saint-Jean. Stagione invernale 2026/2027 e richiesta cig per fatturazione stagione invernale 2024/2025]]>  </afs:Oggetto>
+	<description>realizzazione di una struttura di scuola secondaria di primo grado e secondo grado innovativa con valenza sportiva e legata al mondo della montagna: servizio tecnico, propedeutico alla predisposizione del DOCFAP, per la revisione del piano acustico comunale&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[realizzazione di una struttura di scuola secondaria di primo grado e secondo grado innovativa con valenza sportiva e legata al mondo della montagna: servizio tecnico, propedeutico alla predisposizione del DOCFAP, per la revisione del piano acustico comunale]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI GRESSONEY-SAINT-JEAN]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI GRESSONEY-SAINT-JEAN]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[75.031,76]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:45:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[2.500,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1380131]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1378054]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[realizzazione di una struttura di scuola secondaria di primo grado e secondo grado innovativa con valenza sportiva e legata al mondo della montagna: servizio tecnico, propedeutico alla predisposizione del DOCFAP, per la revisione del piano acustico c]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T15:05:39]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[60100000-9 - Servizi di trasporto terrestre]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T17:51:56]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90742400-4 - Servizi di consulenza in materia di inquinamento acustico]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T11:41:53]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T09:46:57]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378188&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:50:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1368240&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T09:30:00]]></link>
 	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Servizio di indagine geognostica Val Ferret&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizio di indagine geognostica Val Ferret]]>  </afs:Oggetto>
+	<pubDate>21/11/2026</pubDate>
+	<description>INVITO ALLA TRATTATIVA DIRETTA SU E-PROCUREMENT DELLA CUC VDA, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI ELABORAZIONE PAGHE E DEI CONSEGUENTI ADEMPIMENTI PREVIDENZIALI, FISCALI E CONTABILI CONNESSI PER L’UNIT&#201; DES COMMUNES VALD&#212;TAINES WALSER E I COMUNI ADERENTI – PERIODO 1/1/2027–31/12/2028, CON OPZIONE DI RINNOVO PER ULTERIORI DUE ANNI.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[INVITO ALLA TRATTATIVA DIRETTA SU E-PROCUREMENT DELLA CUC VDA, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI ELABORAZIONE PAGHE E DEI CONSEGUENTI ADEMPIMENTI PREVIDENZIALI, FISCALI E CONTABILI CONNESSI PER L’UNITÉ DES COMMUNES VALDÔTAINES WALSER E I COMUNI ADERENTI – PERIODO 1/1/2027–31/12/2028, CON OPZIONE DI RINNOVO PER ULTERIORI DUE ANNI.]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI COURMAYEUR]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI COURMAYEUR]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[Unité des Communes valdôtaines Walser]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Unité des Communes valdôtaines Walser]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[8.700,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:50:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[54.018,76]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T09:30:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378188]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1368240]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[sondaggio geognostica val Ferret]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[SERVIZIO DI ELABORAZIONE PAGHE E DEI CONSEGUENTI ADEMPIMENTI PREVIDENZIALI, FISCALI E CONTABILI CONNESSI PER L’UNITÉ DES COMMUNES VALDÔTAINES WALSER E I COMUNI ADERENTI – PERIODO 1/1/2027–31/12/2028, CON OPZIONE DI RINNOVO PER ULTERIORI DUE ANNI]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T10:07:29]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71351500-8 - Servizi di investigazione del terreno]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-11-25T14:48:30]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79211110-0 - Servizi di gestione retribuzioni]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T11:57:52]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-21T23:08:17]]></afs:DtPubblicazioneTecnical>
 </item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1369965&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>FORNITURA E INSTALLAZIONE RETI DEI CAMPI SPORTIVI DEL PARCO GIOCHI COMUNALE (POLO SCOLASTICO)&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[FORNITURA E INSTALLAZIONE RETI DEI CAMPI SPORTIVI DEL PARCO GIOCHI COMUNALE (POLO SCOLASTICO)]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI PONTEY]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONTEY]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1357055&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>13/11/2026</pubDate>
+	<description>Il Centro Servizi Courmayeur srl, ai sensi degli articolo 50 del Decreto legislativo 36/2023, avvia la presente consultazione di mercato, finalizzata all’affidamento diretto, al fine di raccogliere manifestazioni di interesse inerenti al servizio di manutenzione ordinaria e straordinaria del sistema antintrusione presso lo Chalet de l’Ange.
+&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Il Centro Servizi Courmayeur srl, ai sensi degli articolo 50 del Decreto legislativo 36/2023, avvia la presente consultazione di mercato, finalizzata all’affidamento diretto, al fine di raccogliere manifestazioni di interesse inerenti al servizio di manutenzione ordinaria e straordinaria del sistema antintrusione presso lo Chalet de l’Ange.
+]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-04%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1357055" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><!
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<

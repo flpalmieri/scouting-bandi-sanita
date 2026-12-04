@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>1</afs:totRecord>
+<afs:totRecord>2</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/?getdettaglio=yes&bando=2869715&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-07T12:00:00]]></link>
@@ -13,10 +13,10 @@
 	<pubDate>18/11/2026</pubDate>
 	
 	<description>
-Indagine di mercato per la ricerca di manifestazioni di interesse finalizzate all’affidamento in appalto di servizi specialistici di sviluppo, manutenzione e supporto alla gestione di portali web&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Indagine di mercato per la ricerca di manifestazioni di interesse finalizzate all’affidamento in appalto di servizi specialistici di sviluppo, manutenzione e supporto alla gestione di portali web&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[Indagine di mercato per la ricerca di manifestazioni di interesse finalizzate all’affidamento in appalto di servizi specialistici di sviluppo, manutenzione e supporto alla gestione di portali web]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Indagine di mercato per la ricerca di manifestazioni di interesse finalizzate all’affidamento in appalto di servizi specialistici di sviluppo, manutenzione e supporto alla gestione di portali web]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
 	<afs:DenominazioneEnte><![CDATA[Trentino Digitale S.p.a.]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[]]></afs:Contratto>
@@ -38,8 +38,43 @@ Indagine di mercato per la ricerca di manifestazioni di interesse finalizzate al
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T16:59:49.993]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T17:15:57.073]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T15:09:55]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/?getdettaglio=yes&bando=3063070&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-22T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>03/12/2026</pubDate>
+	
+	<description>
+AFFIDAMENTO DEL SERVIZIO DI PULIZIA DEGLI STABILI COMUNALI PER IL PERIODO DAL 01/02/2027 AL 31/01/2030.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AFFIDAMENTO DEL SERVIZIO DI PULIZIA DEGLI STABILI COMUNALI PER IL PERIODO DAL 01/02/2027 AL 31/01/2030.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[Comune di Villa Lagarina]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3063070]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T08:48:36.083]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T08:48:36]]></afs:DtPubblicazioneTecnical>
 	
 </item></channel>
 </rss>

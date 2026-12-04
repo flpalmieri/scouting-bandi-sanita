@@ -1,42 +1,6 @@
 {
- "totale_dichiarato": 74,
+ "totale_dichiarato": 72,
  "righe": [
-  {
-   "procedura": "Affidamento diretto",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Fornitura di abbonamenti a periodici italiani e stranieri- titoli diversi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26319"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26INV015 -CONSULTAZIONE PRELIMINARE - PROCEDURA PER L'AFFIDAMENTO DELLA FORNITURA COMPRENSIVA DI MANUTENZIONE FULL-RISK DI SISTEMI DI VENTILAZIONE POLMONARE PER LE AZIENDE DEL SSR FVG",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26337"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26182"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "03/12/2026 12:00",
-   "id": "26175"
-  },
   {
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
@@ -47,13 +11,13 @@
    "id": "26348"
   },
   {
-   "procedura": "Altro",
-   "ente": "COMUNE DI VISCO",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI MARANO LAGUNARE",
    "protocollo": "",
-   "titolo": "Servizio di project management relativo al progetto sovracomunale di rigenerazione urbana denominato “Museo diffuso della resistenza del Friuli Venezia Giulia” tra i Comuni di Gonars, Palmanova e Visco",
+   "titolo": "SERVIZIO DI CONSERVATORE, CURATORE SCIENTIFICO NONCHÉ ORGANIZZATORE DIDATTICO DEL MUSEO ARCHEOLOGICO DELLA LAGUNA” – ANNO 2027",
    "tipologia": "Servizi",
    "scadenza": "04/12/2026 12:00",
-   "id": "26375"
+   "id": "26310"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -66,12 +30,12 @@
   },
   {
    "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI MARANO LAGUNARE",
+   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "SERVIZIO DI CONSERVATORE, CURATORE SCIENTIFICO NONCHÉ ORGANIZZATORE DIDATTICO DEL MUSEO ARCHEOLOGICO DELLA LAGUNA” – ANNO 2027",
+   "titolo": "CS - AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO PUBBLICO LOCALE PER LA GESTIONE DELL’IMPIANTO SPORTIVO “CAMPO SPORTIVO E.E. INNOCENTE”, SITUATO IN COMUNE DI FIUME VENETO (PN)",
    "tipologia": "Servizi",
-   "scadenza": "04/12/2026 12:00",
-   "id": "26310"
+   "scadenza": "07/12/2026 12:00",
+   "id": "26347"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -81,15 +45,6 @@
    "tipologia": "Servizi",
    "scadenza": "07/12/2026 12:00",
    "id": "26351"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "CS - AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO PUBBLICO LOCALE PER LA GESTIONE DELL’IMPIANTO SPORTIVO “CAMPO SPORTIVO E.E. INNOCENTE”, SITUATO IN COMUNE DI FIUME VENETO (PN)",
-   "tipologia": "Servizi",
-   "scadenza": "07/12/2026 12:00",
-   "id": "26347"
   },
   {
    "procedura": "Affidamento diretto",
@@ -111,21 +66,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNITA' RIVIERA FRIULANA",
+   "ente": "Insiel",
    "protocollo": "",
-   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
-   "tipologia": "Servizi",
+   "titolo": "ID 8520 - Fornitura di codici a catalogo per l’evoluzione e manutenzione per 36 mesi della piattaforma di bilanciamento in uso ad Insiel",
+   "tipologia": "Forniture",
    "scadenza": "09/12/2026 12:00",
-   "id": "26241"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
-   "protocollo": "",
-   "titolo": "2026_Servizio call center",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26159"
+   "id": "26186"
   },
   {
    "procedura": "Altro",
@@ -138,21 +84,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
+   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
    "protocollo": "",
-   "titolo": "ID 8520 - Fornitura di codici a catalogo per l’evoluzione e manutenzione per 36 mesi della piattaforma di bilanciamento in uso ad Insiel",
-   "tipologia": "Forniture",
+   "titolo": "2026_Servizio call center",
+   "tipologia": "Servizi",
    "scadenza": "09/12/2026 12:00",
-   "id": "26186"
+   "id": "26159"
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "COMUNITA' RIVIERA FRIULANA",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
-   "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26254"
+   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26241"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -173,13 +119,22 @@
    "id": "25989"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
    "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
-   "tipologia": "Servizi",
+   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
+   "tipologia": "Forniture",
    "scadenza": "10/12/2026 12:00",
-   "id": "26269"
+   "id": "26175"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "tipologia": "Forniture",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -189,6 +144,15 @@
    "tipologia": "Forniture",
    "scadenza": "10/12/2026 12:00",
    "id": "26408"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "protocollo": "",
+   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
+   "tipologia": "Servizi",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26269"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -209,31 +173,13 @@
    "id": "26380"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "procedura": "Altro",
+   "ente": "COMUNE DI VISCO",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26281"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26280"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
+   "titolo": "Servizio di project management relativo al progetto sovracomunale di rigenerazione urbana denominato “Museo diffuso della resistenza del Friuli Venezia Giulia” tra i Comuni di Gonars, Palmanova e Visco",
    "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26158"
+   "scadenza": "12/12/2026 12:00",
+   "id": "26375"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -248,10 +194,37 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
+   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
+   "tipologia": "Servizi",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26158"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26280"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
    "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
    "id": "26282"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -291,21 +264,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Comune di San Vito al Tagliamento",
-   "protocollo": "",
-   "titolo": "Gestione asilo nido 2027/2031",
-   "tipologia": "Servizi",
-   "scadenza": "18/12/2026 12:00",
-   "id": "26314"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
    "titolo": "Servizio di fornitura pasti a domicilio a favore degli Ambiti territoriali per la gestione associata del Servizio Sociale dei Comuni (SSC) [Codice iniziativa: 26PGR309]",
    "tipologia": "Servizi",
    "scadenza": "18/12/2026 12:00",
    "id": "26248"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Comune di San Vito al Tagliamento",
+   "protocollo": "",
+   "titolo": "Gestione asilo nido 2027/2031",
+   "tipologia": "Servizi",
+   "scadenza": "18/12/2026 12:00",
+   "id": "26314"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -435,15 +408,6 @@
   },
   {
    "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24227"
-  },
-  {
-   "procedura": "Procedura non europea",
    "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
    "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
@@ -452,13 +416,13 @@
    "id": "24226"
   },
   {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
    "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
-   "id": "25341"
+   "id": "24227"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -470,6 +434,15 @@
    "id": "24957"
   },
   {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Comune di San Vito al Tagliamento",
    "protocollo": "",
@@ -477,6 +450,15 @@
    "tipologia": "Servizi",
    "scadenza": "07/01/2027 12:00",
    "id": "26373"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
+   "tipologia": "Forniture",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26431"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -606,12 +588,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
-   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "20672"
+   "id": "20166"
   },
   {
    "procedura": "Altro",
@@ -633,12 +615,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "ASP \"Daniele Moro\"",
+   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
    "protocollo": "",
-   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
+   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "20166"
+   "id": "20672"
   },
   {
    "procedura": "Altro",

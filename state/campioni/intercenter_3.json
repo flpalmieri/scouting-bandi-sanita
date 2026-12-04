@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19016451", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-03T00:00:00+01:00", 
+      "Description": "AVVISO PER INDAGINE DI MERCATO A NORMA DELL\u2019ART. 50, COMMA 1, LETT. C) DEL DECRETO LEGISLATIVO 31 MARZO 2023, N. 36 E DELL\u2019ALLEGATO II.1 \u2013 PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RESTAURO E RIQUALIFICAZIONE DELL\u2019IMMOBILE DENOMINATO \u201cGRANAIO S. COLOMBANO \u2013 EX CARCERI DI BOBBIO (PC)\u201d - CUP G39D24000140006.  INTERVENTO FINANZIATO NELL\u2019AMBITO DELLA LINEA DI FINANZIAMENTO COPSR 2023-2027 - INTERVENTO SRD 09.A \"INVESTIMENTI NON PRODUTTIVI NELLE AREE RURALI\" - SOSTEGNO A INVESTIMENTI FINALIZZATI ALL'INTRODUZIONE, AL MIGLIORAMENTO O ALL'ESPANSIONE DI SERVIZIO DI BASE A LIVELLO LOCALE PER LA POPOLAZIONE RURALE, COMPRESI I SERVIZI SOCIO-SANITARI, LE ATTIVIT\u00c0 CULTURALI E RICREATIVE E LE RELATIVE INFRASTRUTTURE", 
+      "Subject": [], 
+      "Title": "COMUNE DI BOBBIO - PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RESTAURO E RIQUALIFICAZIONE DELL\u2019IMMOBILE DENOMINATO \u201cGRANAIO S. COLOMBANO \u2013 EX CARCERI DI BOBBIO (PC)\u201d - CUP G39D24000140006", 
+      "UID": "f257d508a2684dd893f63a97b3faf45b", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO PER INDAGINE DI MERCATO A NORMA DELL\u2019ART. 50, COMMA 1, LETT. C) DEL DECRETO LEGISLATIVO 31 MARZO 2023, N. 36 E DELL\u2019ALLEGATO II.1 \u2013 PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RESTAURO E RIQUALIFICAZIONE DELL\u2019IMMOBILE DENOMINATO \u201cGRANAIO S. COLOMBANO \u2013 EX CARCERI DI BOBBIO (PC)\u201d - CUP G39D24000140006.  INTERVENTO FINANZIATO NELL\u2019AMBITO DELLA LINEA DI FINANZIAMENTO COPSR 2023-2027 - INTERVENTO SRD 09.A \"INVESTIMENTI NON PRODUTTIVI NELLE AREE RURALI\" - SOSTEGNO A INVESTIMENTI FINALIZZATI ALL'INTRODUZIONE, AL MIGLIORAMENTO O ALL'ESPANSIONE DI SERVIZIO DI BASE A LIVELLO LOCALE PER LA POPOLAZIONE RURALE, COMPRESI I SERVIZI SOCIO-SANITARI, LE ATTIVIT\u00c0 CULTURALI E RICREATIVE E LE RELATIVE INFRASTRUTTURE", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-02T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19016451", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-14T08:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "COMUNE DI BOBBIO - PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RESTAURO E RIQUALIFICAZIONE DELL\u2019IMMOBILE DENOMINATO \u201cGRANAIO S. COLOMBANO \u2013 EX CARCERI DI BOBBIO (PC)\u201d - CUP G39D24000140006", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@18104546", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-18T00:00:00+01:00", 
@@ -66,18 +95,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@18847251", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@18847251", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-26T00:00:00+01:00", 
       "Description": "Indagine di mercato esplorativa, (allegato II.1 del D.lgs. n. 36/2023) per affidamento di appalto di lavori di \u201cREVAMPING ISOLA ECOLOGICA\u201d CUP E18C25000010009", 
       "Subject": [], 
       "Title": "Indagine di mercato esplorativa \u201cREVAMPING ISOLA ECOLOGICA\u201d CUP E18C25000010009", 
-      "UID": "cb400d9c79a74f17971ebd0632768bbb", 
+      "UID": "ea63ab25cf9943cba00637f50f1f0291", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Indagine di mercato esplorativa, (allegato II.1 del D.lgs. n. 36/2023) per affidamento di appalto di lavori di \u201cREVAMPING ISOLA ECOLOGICA\u201d CUP E18C25000010009", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -787,31 +816,4 @@
       "review_state": "published", 
       "scadenza_bando": "2026-10-06T10:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMENTI SANITARI - D.LGS. 81/2008 E SS.MM.II. PER L\u2019UNIONE E I COMUNI DI LOIANO, MONGHIDORO, MONTERENZIO, OZZANO DELL\u2019EMILIA E PIANORO", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@16650033", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-09-15T00:00:00+02:00", 
-      "Description": "Committente: Unione della Romagna Faentina. L'appalto ha per oggetto l\u2019affidamento dei servizi  finalizzati all\u2019inclusione e all\u2019attivazione sociale di persone in condizioni di fragilit\u00e0 e vulnerabilit\u00e0; essi includono la progettazione, la gestione e il monitoraggio di percorsi personalizzati rivolti a persone in carico dell\u2019Area Servizi alla Comunit\u00e0 dell\u2019 Unione della Romagna Faentina, nonch\u00e9 attivit\u00e0 di sensibilizzazione e promozione degli strumenti di inclusione verso le aziende del territorio presso le quali poter sperimentare i percorsi progettati. La descrizione dell\u2019oggetto dell\u2019appalto, le modalit\u00e0 di esecuzione delle prestazioni ed attivit\u00e0 richieste e le obbligazioni a carico dell\u2019aggiudicatario sono illustrate nel Capitolato speciale.", 
-      "Subject": [], 
-      "Title": "AVVISO INDAGINE DI MERCATO PER AFFIDAMENTO DELL'APPALTO DI SERVIZI FINALIZZATI ALL\u2019INCLUSIONE E ATTIVAZIONE SOCIALE DI PERSONE IN CONDIZIONE DI FRAGILITA\u2019 E VULNERABILITA\u2019 IN CARICO ALL\u2019AREA SERVIZI ALLA COMUNITA\u2019 DELL\u2019UNIONE DELLA ROMAGNA FAENTINA", 
-      "UID": "9de87069cec74bfdaab415aed678e64c", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Committente: Unione della Romagna Faentina. L'appalto ha per oggetto l\u2019affidamento dei servizi  finalizzati all\u2019inclusione e all\u2019attivazione sociale di persone in condizioni di fragilit\u00e0 e vulnerabilit\u00e0; essi includono la progettazione, la gestione e il monitoraggio di percorsi personalizzati rivolti a persone in carico dell\u2019Area Servizi alla Comunit\u00e0 dell\u2019 Unione della Romagna Faentina, nonch\u00e9 attivit\u00e0 di sensibilizzazione e promozione degli strumenti di inclusione verso le aziende del territorio presso le quali poter sperimentare i percorsi progettati. La descrizione dell\u2019oggetto dell\u2019appalto, le modalit\u00e0 di esecuzione delle prestazioni ed attivit\u00e0 richieste e le obbligazioni a carico dell\u2019aggiudicatario sono illustrate nel Capitolato speciale.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-09-14T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@16650033", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "sc
+      "title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMEN

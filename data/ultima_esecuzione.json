@@ -1,5 +1,5 @@
 {
-  "eseguito_il": "2026-12-03T04:39:06+00:00",
+  "eseguito_il": "2026-12-04T05:45:10+00:00",
   "fonti": {
     "ted": {
       "esito": "ok",
@@ -19,15 +19,15 @@
     },
     "sintel": {
       "esito": "ok",
-      "pertinenti": 27
+      "pertinenti": 32
     },
     "plone": {
       "esito": "ok",
-      "pertinenti": 6
+      "pertinenti": 7
     },
     "centrale_acquisti": {
       "esito": "ok",
-      "pertinenti": 7
+      "pertinenti": 8
     },
     "jaggaer": {
       "esito": "ok",
@@ -51,8 +51,9 @@
     }
   },
   "errori": [
-    "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))"
+    "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))",
+    "maggioli: SUA-RB: SUA-RB bandi: HTTPSConnectionPool(host='www.sua-rb.it', port=443): Max retries exceeded with url: /PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/listAllBandi.action&currentFrame=7&model.stato=1&model.iDisplayLength=100 (Caused by ResponseError('too many 502 error responses')); SUA-RB avvisi: HTTPSConnectionPool(host='www.sua-rb.it', port=443): Max retries exceeded with url: /PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/listAllAvvisi.action&currentFrame=7&model.stato=1&model.iDisplayLength=100 (Caused by ResponseError('too many 502 error responses'))"
   ],
-  "nuove_opportunita": 12,
-  "totale": 159
+  "nuove_opportunita": 10,
+  "totale": 169
 }

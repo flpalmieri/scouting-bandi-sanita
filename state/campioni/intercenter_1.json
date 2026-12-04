@@ -95,6 +95,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@17457522", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-03T00:00:00+01:00", 
+      "Description": "Procedura aperta per l\u2019affidamento del servizio di sorveglianza del territorio della Regione Emilia-Romagna per accertare la presenza o l'assenza di organismi nocivi per le piante", 
+      "Subject": [], 
+      "Title": "Procedura aperta per l\u2019affidamento del servizio di sorveglianza del territorio della Regione Emilia-Romagna per accertare la presenza o l'assenza di organismi nocivi per le piante", 
+      "UID": "362c54c7bf81466f971c1aa075747dcf", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Procedura aperta per l\u2019affidamento del servizio di sorveglianza del territorio della Regione Emilia-Romagna per accertare la presenza o l'assenza di organismi nocivi per le piante", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-02T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@17457522", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-15T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Procedura aperta per l\u2019affidamento del servizio di sorveglianza del territorio della Regione Emilia-Romagna per accertare la presenza o l'assenza di organismi nocivi per le piante", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18335497", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-25T00:00:00+01:00", 
@@ -617,18 +646,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@15746200", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@15746200", 
       "@type": "BandoIntercenter", 
       "Date": "2026-08-03T23:00:00+01:00", 
       "Description": "Fornitura in Noleggio di PC Desktop ad alte prestazioni per AA.SS.", 
       "Subject": [], 
       "Title": "Fornitura in Noleggio di PC Desktop ad alte prestazioni per AA.SS.", 
-      "UID": "0bbc8bb425624cedb21ceb4a7695fc9a", 
+      "UID": "d54e9f3f4dd44ca4bccfa2cf4b691d5b", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "inProgress", 
-        "In corso"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Fornitura in Noleggio di PC Desktop ad alte prestazioni per AA.SS.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -1084,35 +1113,4 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@14657889", 
       "@type": "BandoIntercenter", 
       "Date": "2026-06-24T23:00:00+01:00", 
-      "Description": "Procedura negoziata per la fornitura di materiale da medicazione avanzata e speciale \u201cesclusivi\u201d 5.", 
-      "Subject": [], 
-      "Title": "Materiale da medicazione avanzata e speciale \"esclusivi\" 5", 
-      "UID": "bfd2a5b219c84436a8dd652b4df7cfbe", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "inProgress", 
-        "In corso"
-      ], 
-      "description": "Procedura negoziata per la fornitura di materiale da medicazione avanzata e speciale \u201cesclusivi\u201d 5.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-06-24T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@14657889", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-07-23T14:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Materiale da medicazione avanzata e speciale \"esclusivi\" 5", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@14624168", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-06-09T23:00:00+01:00", 
-      "Description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEI SERVIZI DI CONTROLLO DELLA FAUNA SELVATICA (CINGHIALI) PER IL CONTENIMENTO DELLA PESTE SUINA AFRICANA NEI TERRITORI DELL\u2019EMILIA-ROMAGNA", 
-      "Subject": [], 
-      "Title": "SERVIZI DI CONTROLLO DELLA FAUNA SELVATICA (CINGHIALI) PER IL CONTENIMENTO DELLA PESTE SUINA AFRICANA NEI TERRITORI DELL\u2019EMILIA-ROMAGNA", 
+      "De

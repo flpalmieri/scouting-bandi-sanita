@@ -153,6 +153,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19017713", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-03T00:00:00+01:00", 
+      "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 PER LA VERIFICA DI BENI INFUNGIBILI PER LA FORNITURA DI STRUMENTAZIONE PER LA RILEVAZIONE DI BIOMARCATORI DI NEURODEGENERAZIONE E NEUROIN-FIAMMAZIONE NEI CAMPIONI DI SIERO, PLASMA E LIQUIDO CEREBROSPINALE UMANO A SCOPO DIAGNOSTICO E RELATIVI REATTIVI, CALIBRATORI E CONSUMABILI, PRESSO LA S.C. MEDICINA DI LA-BORATORIO.", 
+      "Subject": [], 
+      "Title": "Avviso consultazione preliminare di mercato per verifica beni infungibili: fornitura di sistemi diagnostici per l\u2019esecuzione di indagini di biomarcatori neurologici", 
+      "UID": "d00b188f42dc44698be8bb6bfd58d397", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 PER LA VERIFICA DI BENI INFUNGIBILI PER LA FORNITURA DI STRUMENTAZIONE PER LA RILEVAZIONE DI BIOMARCATORI DI NEURODEGENERAZIONE E NEUROIN-FIAMMAZIONE NEI CAMPIONI DI SIERO, PLASMA E LIQUIDO CEREBROSPINALE UMANO A SCOPO DIAGNOSTICO E RELATIVI REATTIVI, CALIBRATORI E CONSUMABILI, PRESSO LA S.C. MEDICINA DI LA-BORATORIO.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-02T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19017713", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-21T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Avviso consultazione preliminare di mercato per verifica beni infungibili: fornitura di sistemi diagnostici per l\u2019esecuzione di indagini di biomarcatori neurologici", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18988968", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-02T00:00:00+01:00", 
@@ -958,45 +987,4 @@
       "image_field": "", 
       "image_scales": null, 
       "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-23T08:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Servizio di Manutenzione full risk per APPARECCHIATURE RADIOLOGICHE AGFA", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18660708", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-16T00:00:00+01:00", 
-      "Description": "Avviso pubblico per indagine di mercato per eventi musicali /intrattenimento a pagamento in piazzale Roma", 
-      "Subject": [], 
-      "Title": "Avviso pubblico per indagine di mercato per eventi musicali /intrattenimento a pagamento in piazzale Roma", 
-      "UID": "f64e10af9bfc42ab9d16cb27d11e6296", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Avviso pubblico per indagine di mercato per eventi musicali /intrattenimento a pagamento in piazzale Roma", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-15T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18660708", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-23T07:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Avviso pubblico per indagine di mercato per eventi musicali /intrattenimento a pagamento in piazzale Roma", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18275656", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-05T00:00:00+01:00", 
-      "Description": "SERVIZIO DI MANUTENZIONE DELLE USCITE DI SICUREZZA, PORTE REI E N.2 PORTE SCORREVOLI INGRESSO MUNICIPIO \u2013 ANNI 2027/2028/2029", 
-      "Subject": [], 
-      "Tit
+      "review_state": "p

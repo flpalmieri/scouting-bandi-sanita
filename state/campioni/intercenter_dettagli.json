@@ -88,6 +88,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19016319",
+  "title": "INAZ- RINNOVO CANONE PROCEDURE INAZ",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ACER - AZIENDA CASA EMILIA-ROMAGNA DELLA PROVINCIA DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "31.303,53 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-13T22:30:00+00:00",
+  "pubdate": "2026-12-03T15:24:30+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18994173",
   "title": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
   "type": "BANDO_GARA_PORTALE",
@@ -132,6 +148,28 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18869659",
+  "title": "Assistenza Informatica 2026",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": null,
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "1.500,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-10T17:00:00+00:00",
+  "pubdate": "2026-12-03T19:20:56+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE1B9A5A94",
+    "lotto": "1",
+    "descrizione": "Assistenza informatica"
+   }
+  ]
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18887290",
   "title": "Copia di PN per la fornitura in acquisto di moduli Hardware e Software sviluppati dalla ditta Philips per la RM Philips 3.0T di proprietàdell’IRCCS Azienda Ospedaliero - Universitaria di Bologna Policlinico  Sant’Orsola",
   "type": "BANDO_GARA_PORTALE",
@@ -154,6 +192,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017536",
+  "title": "Richiesta di offerta per acquisizione di licenze software occorrenti alla Sc Clinica Ortopedica e Traumatologica  II  e alla SC Laboratorio Analisi del Movimento e valutazione funzionale protesi dell’Istituto Ortopedico Rizzoli",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ISTITUTO ORTOPEDICO RIZZOLI ",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "7.300,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-09T11:00:00+00:00",
+  "pubdate": "2026-12-03T16:47:01+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18844385",
   "title": "LICENZE TRENDMICRO AUSL MODENA",
   "type": "BANDO_GARA_PORTALE",
@@ -174,37 +228,5 @@
     "descrizione": "Licenza per il Sistema ANTISPAM TRENDMICRO per il periodo 01/01/2027 – 31/12/2029"
    }
   ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18303711",
-  "title": "AFIDAMENTO DIRETTO DEI SERVIZI DI  LICENZE PER IL PROGRAMMA TEAMSYSTEM TS EXPERIENCE",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AREA BLU SPA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "6.958,80 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-03T14:00:00+00:00",
-  "pubdate": "2026-11-05T09:06:54+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18663592",
-  "title": "Fornitura di attività professionali per integrazione del sistema informativo SUITESTENSA CIS PACS con Digital Crential Proxy",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI BOLOGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "39.999,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-03T11:00:00+00:00",
-  "pubdate": "2026-11-27T15:16:51+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
  }
 ]

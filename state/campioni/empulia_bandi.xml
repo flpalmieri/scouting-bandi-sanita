@@ -5,77 +5,33 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>125</afs:totRecord>
+<afs:totRecord>131</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2953151&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2999962&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T08:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>12/11/2026</pubDate>
+	<pubDate>03/12/2026</pubDate>
 	
 	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; PROCEDURA NEGOZIATA SENZA BANDO EX ART. 76, D.LGS. N.36/2023 E S.M.I., PER L’ACQUISIZIONE A NOLEGGIO PER LA DURATA DI 60 MESI DI UN SISTEMA PER VITRECTOMIA E FACOEMULSIFICAZIONE (FACOVITRECTOMO) E DI UN SISTEMA PER FACOEMULSIFICAZIONE (FACOEMULSIFICATORE) E RELATIVO MATERIALE DI CONSUMO, DA DESTINARE ALLA U.O.C. OFTALMOLOGIA UNIV. POLICLINICO DI BARI.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Lettera di invito per l’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.Lgs. 31 marzo 2023, n. 36, della fornitura di arredi, sedute da ufficio e panche per le aree di attesa dell’IRCCS Istituto Tumori “Giovanni Paolo II” di Bari, comprensiva di trasporto, consegna al piano e montaggio.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA NEGOZIATA SENZA BANDO EX ART. 76, D.LGS. N.36/2023 E S.M.I., PER L’ACQUISIZIONE A NOLEGGIO PER LA DURATA DI 60 MESI DI UN SISTEMA PER VITRECTOMIA E FACOEMULSIFICAZIONE (FACOVITRECTOMO) E DI UN SISTEMA PER FACOEMULSIFICAZIONE (FACOEMULSIFICATORE) E RELATIVO MATERIALE DI CONSUMO, DA DESTINARE ALLA U.O.C. OFTALMOLOGIA UNIV. POLICLINICO DI BARI.]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Lettera di invito per l’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.Lgs. 31 marzo 2023, n. 36, della fornitura di arredi, sedute da ufficio e panche per le aree di attesa dell’IRCCS Istituto Tumori “Giovanni Paolo II” di Bari, comprensiva di trasporto, consegna al piano e montaggio.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Policlinico BARI ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Policlinico BARI ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[12.623.620,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2953151]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Acquisizione a noleggio FACO]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T15:02:46]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-12T15:16:55]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2979725&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>26/11/2026</pubDate>
-	
-	<description>
-Richiesta di preventivo svolta in modalit&#224; telematica finalizzata all’affidamento diretto, ai sensi dell’art. 50, co. 1 lett. b), del D. Lgs. n. 36/2023, per la fornitura di n. 1 barella completa di materasso e asta flebo, n. 1 traslatore per il trasferimento dei pazienti, n. 1 telo con maniglie per traslazione dei pazienti da destinare alla Camera Iperbarica del DEA del P.O. Vito Fazzi di Lecce e  n. 1 barella completa di materasso e asta flebo da destinare alla U.O. di Odontoiatria Sociale del P.O. Vito Fazzi. Importo complessivo a basa d’asta € 2.900,00 (duemilanovecento/00) oltre Iva.                                                                 
-&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Richiesta di preventivo svolta in modalità telematica finalizzata all’affidamento diretto, ai sensi dell’art. 50, co. 1 lett. b), del D. Lgs. n. 36/2023, per la fornitura di n. 1 barella completa di materasso e asta flebo, n. 1 traslatore per il trasferimento dei pazienti, n. 1 telo con maniglie per traslazione dei pazienti da destinare alla Camera Iperbarica del DEA del P.O. Vito Fazzi di Lecce e  n. 1 barella completa di materasso e asta flebo da destinare alla U.O. di Odontoiatria Sociale del P.O. Vito Fazzi. Importo complessivo a basa d’asta € 2.900,00 (duemilanovecento/00) oltre Iva.                                                                 
-]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ASL LE]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ASL LE]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[IRCCS Istituto Tumori "Giovanni Paolo II"]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IRCCS Istituto Tumori “Giovanni Paolo II” ]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[2.900,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[127.381,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T08:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2979725]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2999962]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -83,41 +39,209 @@ Richiesta di preventivo svolta in modalit&#224; telematica finalizzata all’aff
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ fornitura di n. 1 barella, n. 1 traslatore per il trasferimento dei pazienti, n. 1 telo con maniglie per traslazione dei pazienti da destinare alla Camera Iperbarica del DEA  n. 1 barella da destinare ad Odontoiatria Sociale]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Lettera di invito per l’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.Lgs. 31 marzo 2023, n. 36, della fornitura di arredi, sedute da ufficio e panche per le aree di attesa dell’IRCCS Istituto Tumori “Giovanni Paolo II” di Bari]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-26T18:50:56]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33192160-1 - Barelle]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T16:05:10]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[39150000-8 - Arredi ed attrezzature varie]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T11:03:13]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T10:31:33]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2982091&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2977728&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>27/11/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; PRESERFLO MicroShunt Glaucoma Drainage Systems&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PRESERFLO MicroShunt Glaucoma Drainage Systems]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ASL BA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[285.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE0410C35D]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2977728]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[PRESERFLO MicroShunt Glaucoma Drainage Systems]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T08:58:09]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T10:17:12]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2981288&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>24/11/2026</pubDate>
 	
 	<description>
-ACCORDO QUADRO PER SERVIZI DI INGEGNERIA E ARCHITETTURA RELATIVI ALLE ATTIVITA&#39; DI ESPLETAMENTO PRATICHE DI PREVENZIONE INCENDI, APE, VALUTAZIONE E ANALISI RISCHIO FULMINAZIONE SU IMMOBILI DI PROPRIETA&#39; DELL&#39; ENTE&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Richiesta offerta per manutenzione colonscopio Olympus&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[ACCORDO QUADRO PER SERVIZI DI INGEGNERIA E ARCHITETTURA RELATIVI ALLE ATTIVITA' DI ESPLETAMENTO PRATICHE DI PREVENZIONE INCENDI, APE, VALUTAZIONE E ANALISI RISCHIO FULMINAZIONE SU IMMOBILI DI PROPRIETA' DELL' ENTE]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Richiesta offerta per manutenzione colonscopio Olympus]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[IRCCS Istituto Tumori "Giovanni Paolo II"]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IRCCS Istituto Tumori “Giovanni Paolo II” ]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[6.184,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2981288]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AD manut. colonscopio]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-25T14:12:20]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[50421000-2 - Servizi di riparazione e manutenzione di attrezzature mediche]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T12:03:37]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2981411&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>24/11/2026</pubDate>
+	
+	<description>
+Richiesta offerta per manutenzioni varie&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[Richiesta offerta per manutenzioni varie]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[IRCCS Istituto Tumori "Giovanni Paolo II"]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IRCCS Istituto Tumori “Giovanni Paolo II” ]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[35.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2981411]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AD manut. varie]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T11:57:04]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[50421000-2 - Servizi di riparazione e manutenzione di attrezzature mediche]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T12:34:24]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2981716&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>24/11/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Richiesta di preventivo finalizzato all’affidamento diretto ex articolo 50 comma 1 lett. b) del D. Lgs. n.36/2023 e s.m.i. per la fornitura in somministrazione di reagenti e materiali di consumo relativo al sistema di sequenziamento NGS ad alta produttivit&#224; e flessibilit&#224; per lo studio della sequenza codificante del genoma umano (WES) da destinare alla UOC di Genetica Medica del PO Di Venere&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Richiesta di preventivo finalizzato all’affidamento diretto ex articolo 50 comma 1 lett. b) del D. Lgs. n.36/2023 e s.m.i. per la fornitura in somministrazione di reagenti e materiali di consumo relativo al sistema di sequenziamento NGS ad alta produttività e flessibilità per lo studio della sequenza codificante del genoma umano (WES) da destinare alla UOC di Genetica Medica del PO Di Venere]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ASL BA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[139.999,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2981716]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[preventivo materiale di consumo sequenziamento NGS ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-01T08:25:52]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33696500-0 - Reattivi per laboratorio]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T15:12:26]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2994019&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>01/12/2026</pubDate>
+	
+	<description>
+ACCORDO QUADRO PER LAVORI URGENTI, PRESSO EDIFICIO SCOLASTICO “DANTE ALIGHIERI” IN VIA X MARZO, DI MANUTENZIONE ORDINARIA E STRAORDINARIA, ADEGUAMENTO LOGISTICO UFFICI, VERIFICA E MONTAGGIO ATTREZZATURE SPORTIVE&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[ACCORDO QUADRO PER LAVORI URGENTI, PRESSO EDIFICIO SCOLASTICO “DANTE ALIGHIERI” IN VIA X MARZO, DI MANUTENZIONE ORDINARIA E STRAORDINARIA, ADEGUAMENTO LOGISTICO UFFICI, VERIFICA E MONTAGGIO ATTREZZATURE SPORTIVE]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[Comune di Modugno]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Comune di Modugno]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[35.700,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDF6496540]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[36.363,64]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE13875EB2]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2982091]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2994019]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -125,43 +249,41 @@ ACCORDO QUADRO PER SERVIZI DI INGEGNERIA E ARCHITETTURA RELATIVI ALLE ATTIVITA&#
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[S.I.A. PRATICHE PREVENZIONE INCENDI, APE, VALUTAZIONE E ANALISI RISCHIO FULMINAZIONE]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[ACCORDO QUADRO PER LAVORI URGENTI, PRESSO EDIFICIO SCOLASTICO “DANTE ALIGHIERI” IN VIA X MARZO, DI MANUTENZIONE ORDINARIA E STRAORDINARIA, ADEGUAMENTO LOGISTICO UFFICI, VERIFICA E MONTAGGIO ATTREZZATURE SPORTIVE]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T17:11:35]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T17:09:56]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T17:15:47]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T15:50:52]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2982937&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T09:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2987378&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
+	<pubDate>27/11/2026</pubDate>
 	
 	<description>
-: PROCEDURA NEGOZIATA DA AVVIARE AI SENSI DELL’ART.50 D.lgs 36/2023 E s.m.i., PER L’ACQUISTO DI “MATERIALE DI CONSUMO” OCCORRENTE PER IL PROGETTO &quot;UNCOVERING THE HIDDEN GENETICS CAUSES OF   KIDNEY DISEASE:A WHOLE GENOME SEQUENCING STUDY-THE ORIENTING STUDY” - COD. PROGETTO PNRR-MCNT2-2023-12377268-U.O.4-U.O.C. NEFROLOGIA - CUP MASTER F93C24000300007 – CUP DERIVATO B93C24000470007 - CHIAVE CONTABILE PNRR-B93C24000470007-01.   
-&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Affidamento, ex artt. 25 e 50 del D. Lgs. n. 36/2023, mediante utilizzo della piattaforma regionale Empulia, della fornitura urgente di n. 10 fiale di farmaco estero – Fomepizole per le necessit&#224; delle UU.OO. di Farmacia Ospedaliera dell’ASL BA.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[: PROCEDURA NEGOZIATA DA AVVIARE AI SENSI DELL’ART.50 D.lgs 36/2023 E s.m.i., PER L’ACQUISTO DI “MATERIALE DI CONSUMO” OCCORRENTE PER IL PROGETTO "UNCOVERING THE HIDDEN GENETICS CAUSES OF   KIDNEY DISEASE:A WHOLE GENOME SEQUENCING STUDY-THE ORIENTING STUDY” - COD. PROGETTO PNRR-MCNT2-2023-12377268-U.O.4-U.O.C. NEFROLOGIA - CUP MASTER F93C24000300007 – CUP DERIVATO B93C24000470007 - CHIAVE CONTABILE PNRR-B93C24000470007-01.   
-]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Affidamento, ex artt. 25 e 50 del D. Lgs. n. 36/2023, mediante utilizzo della piattaforma regionale Empulia, della fornitura urgente di n. 10 fiale di farmaco estero – Fomepizole per le necessità delle UU.OO. di Farmacia Ospedaliera dell’ASL BA.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Policlinico BARI ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Policlinico BARI ]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[ASL BA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[si]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[1.227,28]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[5.970,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2982937]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2987378]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -169,83 +291,41 @@ ACCORDO QUADRO PER SERVIZI DI INGEGNERIA E ARCHITETTURA RELATIVI ALLE ATTIVITA&#
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PNRR-MCNT2-2023-12377268-Life technologies]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Fornitura urgente di n. 10 fiale di farmaco estero – Fomepizole per le necessità delle UU.OO. di Farmacia Ospedaliera dell’ASL BA.]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T16:28:44]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33141625-7 - Materiale diagnostico]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-11-27T11:00:13]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33600000-6 - Prodotti farmaceutici]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T10:27:34]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T11:00:13]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2944342&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2991241&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>04/11/2026</pubDate>
+	<pubDate>30/11/2026</pubDate>
 	
 	<description>
-Procedura aperta telematica, ai sensi degli artt. 25 e 71 del D. Lgs. N. 36/2023, per l’affidamento della progettazione di base, esecutiva e realizzazione di un impianto pilota di estrazione a Microonde di fenoli e inulina da scarti di carciofo, costituiti da residui culturali trinciati – PIANO NAZIONALE DI RIPRESA E RESILIENZA, Missione 2, Componente 1, Investimento 3.4 Fondo Rotativo Contratti di Filiera (FCF) per il sostegno dei contratti di filiera per i settori agroalimentare, pesca e acquacoltura, silvicoltura, floricultura e vivaismo, finanziate con le risorse Next Generation EU.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Lettera invito per l’affidamento diretto dell’Accordo Quadro della durata massima di due anni per lavori di manutenzione degli impianti elettrici e speciali a servizio del Comando di Polizia Locale.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Procedura aperta telematica, ai sensi degli artt. 25 e 71 del D. Lgs. N. 36/2023, per l’affidamento della progettazione di base, esecutiva e realizzazione di un impianto pilota di estrazione a Microonde di fenoli e inulina da scarti di carciofo, costituiti da residui culturali trinciati – PIANO NAZIONALE DI RIPRESA E RESILIENZA, Missione 2, Componente 1, Investimento 3.4 Fondo Rotativo Contratti di Filiera (FCF) per il sostegno dei contratti di filiera per i settori agroalimentare, pesca e acquacoltura, silvicoltura, floricultura e vivaismo, finanziate con le risorse Next Generation EU.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Università degli Studi di Foggia]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Università degli Studi di Foggia]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[si]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[530.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BD9B7EF0FF]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2944342]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-19T11:40:17]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[42100000-0 - Macchinari per la produzione e l'uso di energia meccanica]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-04T09:30:20]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2981759&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>24/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Richiesta di offerta per l’affidamento diretto del servizio tecnico per la redazione del Progetto Esecutivo e dell’incarico di Direzione Lavori, Coordinamento della Sicurezza in fase di Progettazione ed Esecuzione e redazione del Certificato di Regolare Esecuzione per l’intervento di Realizzazione del “Parco Urbano di Via Vecchia Sant’Antonio. Allestimento di aree ludico sportive” (CUP C65B25000470004).&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Richiesta di offerta per l’affidamento diretto del servizio tecnico per la redazione del Progetto Esecutivo e dell’incarico di Direzione Lavori, Coordinamento della Sicurezza in fase di Progettazione ed Esecuzione e redazione del Certificato di Regolare Esecuzione per l’intervento di Realizzazione del “Parco Urbano di Via Vecchia Sant’Antonio. Allestimento di aree ludico sportive” (CUP C65B25000470004).]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Lettera invito per l’affidamento diretto dell’Accordo Quadro della durata massima di due anni per lavori di manutenzione degli impianti elettrici e speciali a servizio del Comando di Polizia Locale.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[Comune di Monopoli]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Comune di Monopoli]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[46.601,84]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[20.315,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2981759]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2991241]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -253,68 +333,26 @@ Procedura aperta telematica, ai sensi degli artt. 25 e 71 del D. Lgs. N. 36/2023
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizi tecnici completamento Parco Urbano ]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[AQ impianti elettrici P.L.]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-28T11:52:50]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71356000-8 - Servizi tecnici]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-02T10:22:25]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[50711000-2 - Servizi di riparazione e manutenzione di impianti elettrici di edifici]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T14:13:38]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T15:16:05]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2987204&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2979388&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>27/11/2026</pubDate>
+	<pubDate>23/11/2026</pubDate>
 	
 	<description>
-Procedura negoziata telematica art. 76, comma 2 lett. b) del D. Lgs. 36/2023 e s.m.i. per la fornitura annuale della specialit&#224; medicinale di cui ai principi attivi “VOCABRIA” IM 1FL 3ML – ATC J05AJ04 – Cabotegravire “REKAMBYS” IM 1FL 900 MG – ATC J05AG05 – Rilpivirina.&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+&lt;strong&gt;Bando Revocato - &lt;/strong&gt; Procedura negoziata senza bando, ai sensi dell’art. 50, comma 1, lett. e) del D.Lgs. n. 36/2023 e s.m.i., per l’affidamento della fornitura di materiale consumabile, suddivisa in n. 25 lotti unici ed indivisibili, per la durata di 6 mesi, compatibile con i sistemi di elettrochirurgia monopolare/bipolare ad alta frequenza (HF) Valleylab™ della Medtronic S.p.A., in uso presso varie Strutture della ASL BR, per la coagulazione vasale e la dissezione tissutale, da aggiudicarsi con il criterio del minor prezzo, ai sensi dell’art. 108, comma 3, del D. Lgs. 36/2023 e s.m.i., previa verifica di conformit&#224;.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Procedura negoziata telematica art. 76, comma 2 lett. b) del D. Lgs. 36/2023 e s.m.i. per la fornitura annuale della specialità medicinale di cui ai principi attivi “VOCABRIA” IM 1FL 3ML – ATC J05AJ04 – Cabotegravire “REKAMBYS” IM 1FL 900 MG – ATC J05AG05 – Rilpivirina.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[469.263,25]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2987204]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PROCEDURA ART.76 - VACABRIA E REKAMBYS]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T11:34:53]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T10:38:06]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2987668&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>27/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Procedura negoziata ai sensi dell’art. 76, comma 2, del Dlgs 36/2023, della fornitura di “Dispositivi CND C e P” occorrente alla ASL Brindisi, per la durata presunta di mesi 13 (tredici).&lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Procedura negoziata ai sensi dell’art. 76, comma 2, del Dlgs 36/2023, della fornitura di “Dispositivi CND C e P” occorrente alla ASL Brindisi, per la durata presunta di mesi 13 (tredici).]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Revocato - </strong> Procedura negoziata senza bando, ai sensi dell’art. 50, comma 1, lett. e) del D.Lgs. n. 36/2023 e s.m.i., per l’affidamento della fornitura di materiale consumabile, suddivisa in n. 25 lotti unici ed indivisibili, per la durata di 6 mesi, compatibile con i sistemi di elettrochirurgia monopolare/bipolare ad alta frequenza (HF) Valleylab™ della Medtronic S.p.A., in uso presso varie Strutture della ASL BR, per la coagulazione vasale e la dissezione tissutale, da aggiudicarsi con il criterio del minor prezzo, ai sensi dell’art. 108, comma 3, del D. Lgs. 36/2023 e s.m.i., previa verifica di conformità.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ASL BR]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
@@ -322,14 +360,14 @@ Procedura negoziata telematica art. 76, comma 2 lett. b) del D. Lgs. 36/2023 e s
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[32.235,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE0589A37A]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[150.566,94]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2987668]]></afs:IdMsg>
+	<afs:statoFunzionale><![CDATA[Revocato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2979388]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -337,41 +375,41 @@ Procedura negoziata telematica art. 76, comma 2 lett. b) del D. Lgs. 36/2023 e s
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[fornitura di “Dispositivi CND C e P_13 MESI_BOSTON]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Materiale consumabile semestrale per elettrobisturi HF]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T23:03:23]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T10:04:50]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T12:04:53]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T14:51:08]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2993681&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2982202&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>01/12/2026</pubDate>
+	<pubDate>25/11/2026</pubDate>
 	
 	<description>
-RICHIESTA DI PREVENTIVO AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. 36/2023 E S.M.I. PER LA FORNITURA DI VARIE SPECIALITA’ MEDICINALI OCCORRENTI PER IL POLICLINICO DI FOGGIA. &lt;strong&gt;Scadenza : 03/12/2026&lt;/strong&gt;
+Richiesta di preventivo relativa all’affidamento diretto ai sensi dell&#39;art. 50 comma 1 lett. b) per l’affidamento dell’incarico di progettista e di supporto al RUP della procedura di affidamento del Servizio di elisoccorso (Helicopter Emergency Medical Service, HEMS) integrato con servizio di emergenza sanitaria 118 della Regione Puglia.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[RICHIESTA DI PREVENTIVO AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. 36/2023 E S.M.I. PER LA FORNITURA DI VARIE SPECIALITA’ MEDICINALI OCCORRENTI PER IL POLICLINICO DI FOGGIA. ]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Richiesta di preventivo relativa all’affidamento diretto ai sensi dell'art. 50 comma 1 lett. b) per l’affidamento dell’incarico di progettista e di supporto al RUP della procedura di affidamento del Servizio di elisoccorso (Helicopter Emergency Medical Service, HEMS) integrato con servizio di emergenza sanitaria 118 della Regione Puglia.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[InnovaPuglia S.p.A.]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[InnovaPuglia S.p.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[2.529,52]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-03T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[6.200,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2993681]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2982202]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -379,20 +417,8 @@ RICHIESTA DI PREVENTIVO AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. 3
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PE277775-26]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Affidamento Diretto G.E.D.A. - Incarico di progettista e di supporto al RUP - Servizio di elisoccorso]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T14:33:40]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T12:33:46]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2994594&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-03T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>01/12/2026</pubDate>
-	
-	<description>
-Richiesta di preventivo finalizzato ad affidamento diretto ex articolo 50 comma 1 lett. b) del D. Lgs. n. 36/2023 per la fornitura annuale di “MATERIALE DIAGNOSTICO PER EMOGASOMETRO MODELLO STAT PROFILE PRIME MARCA NOVA BIOMEDICAL”, lotto unico ed indivisibile (voci: A+B+C+D), per la UOSVD di Cardiologia del P.O. di Molfetta “Don Tonino Bello”. RICHIESTA OFFERTA DIRETTA.&lt;strong&gt;Scadenza : 
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T18:45:39]]></afs:d
