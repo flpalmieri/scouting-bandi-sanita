@@ -1,28 +1,6 @@
 {
- "totale_dichiarato": 12,
+ "totale_dichiarato": 11,
  "voci": [
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Altro",
-   "titolo": "Richiesta di offerta per la fornitura di n.6 monitor multiparametrici carrellati da destinare alle diverse articolazioni interne della U.O.C. di Urologia del P.O. G. Rodolico.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "27/11/2026",
-   "scadenza": "04/12/2026",
-   "codice": "A00509",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00509"
-  },
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Altro",
-   "titolo": "Avviso manifestazione di interesse per la fornitura in somministrazione annuale, con eventuale utilizzo del quinto d'obbligo, di dispositivi bulldog clamps scanlan monouso.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "23/11/2026",
-   "scadenza": "04/12/2026",
-   "codice": "A00505",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00505"
-  },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
    "tipologia": "Altro",
@@ -44,6 +22,17 @@
    "codice": "A00512",
    "stato": "In corso",
    "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00512"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Altro",
+   "titolo": "Avviso di manifestazione di interesse per la fornitura di anse/elettrodi dedicati al resettore Tontarra, in dotazione alla U.O.C. di Ostetricia e Ginecologia del P.O. G. Rodolico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "04/12/2026",
+   "scadenza": "15/12/2026",
+   "codice": "A00514",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
   },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",

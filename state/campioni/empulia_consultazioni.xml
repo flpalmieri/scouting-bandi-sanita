@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>697</afs:totRecord>
+<afs:totRecord>698</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2943864&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-18T12:00:00]]></link>
@@ -75,6 +75,41 @@ Consultazione preliminare di mercato, indetta ai sensi dell’art. 77 del D. Lgs
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-03T17:54:13.367]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T17:54:13]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3003969&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-21T08:30:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>04/12/2026</pubDate>
+	
+	<description>
+CONSULTAZIONE PRELIMINARE DI  MERCATO AI SENSI DELL’ART. 77 DEL  D.LGS. 36/2023 PROPEDEUTICA  ALL’INDIZIONE DELLA PROCEDURA  APERTA FINALIZZATA ALLA CONCLUSIONE  DI UN ACCORDO QUADRO PER  L&#39;AFFIDAMENTO DELLA FORNITURA DI  “DISPOSITIVI AUSILI MONOUSO ALLEGATO  2 D.P.C.M. 12/01/2017- AUSILI PER STOMIA –  COME INTEGRATO E MODIFICATO DAL DM 3  AGOSTO 2026 E DAL DPCM 7 AGOSTO 2026 (N.T.COD. EN ISO 0918)”&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI  MERCATO AI SENSI DELL’ART. 77 DEL  D.LGS. 36/2023 PROPEDEUTICA  ALL’INDIZIONE DELLA PROCEDURA  APERTA FINALIZZATA ALLA CONCLUSIONE  DI UN ACCORDO QUADRO PER  L'AFFIDAMENTO DELLA FORNITURA DI  “DISPOSITIVI AUSILI MONOUSO ALLEGATO  2 D.P.C.M. 12/01/2017- AUSILI PER STOMIA –  COME INTEGRATO E MODIFICATO DAL DM 3  AGOSTO 2026 E DAL DPCM 7 AGOSTO 2026 (N.T.COD. EN ISO 0918)”]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[InnovaPuglia S.p.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T08:30:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3003969]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO  AUSILI COD ISO 0918]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T18:38:40.310]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T18:38:40]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -326,7 +361,7 @@ Consultazione preliminare di mercato, ai sensi dell’art. 77 del D. Lgs. n. 36/
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-23T11:42:51.770]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T21:36:42.423]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T11:42:51]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -342,47 +377,4 @@ dotazione in ambito di chirurgia robotica mininvasiva video-assistita dedicata a
 Avviso Pubblicato mediante Gazzetta Ufficiale Comunit&#224; Europea      &lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO ex art. 77 del D. Lgs. n. 36/2023 e s.m.i.
-dotazione in ambito di chirurgia robotica mininvasiva video-assistita dedicata ad Robot da Vinci Xi IS4000 di materiale di consumo monouso e pluriuso prodotto da Intuitive Surgical Inc.
-
-Avviso Pubblicato mediante Gazzetta Ufficiale Comunità Europea      ]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T13:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2979041]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso consultazione preliminare materiale di consumo Robot Da Vinci]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T14:20:27.253]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T11:14:00]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2967664&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-04T13:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>16/11/2026</pubDate>
-	
-	<description>
-Richiesta preventivo medicinale infungibile “BELEODAQ”&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Richiesta preventivo medicinale infungibile “BELEODAQ”]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Policlinico BARI ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T13:00:00]]></afs:DtScadenzaBandoTec
+	<afs:Oggetto><![CDA

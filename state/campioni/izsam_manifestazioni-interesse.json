@@ -1,6 +1,29 @@
 {
  "data": [
   {
+   "id": "10460",
+   "uuid": "b9043980-efc7-11f1-a093-02001701360f",
+   "tipologia": "Manifestazione di interesse",
+   "tipologia_rec": "manifestazione_interesse",
+   "title": "FORNITURA BIENNALE DI PRODOTTI PROMEGA",
+   "oggetto": "FORNITURA BIENNALE DI PRODOTTI PROMEGA",
+   "description": "FORNITURA BIENNALE DI PRODOTTI PROMEGA",
+   "stato": "in_corso",
+   "is_public": true,
+   "publish_date": "2026-12-04 13:00:00",
+   "data_pubblicazione": "04-12-2026",
+   "expiring_date": "2026-12-21 13:00:00",
+   "data_scadenza": "21-12-2026",
+   "cat_prevalente": "[category]beni:38000000-5[/category]",
+   "cat_secondaria": "",
+   "cig_number": "M-00000104",
+   "cig": "M-00000104",
+   "importo_complessivo_gara": null,
+   "importo_gara": "",
+   "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
+   "url_tender": "/tender/10460"
+  },
+  {
    "id": "10293",
    "uuid": "018f9fce-e348-11f1-9888-02001701360f",
    "tipologia": "Manifestazione di interesse",
@@ -1126,34 +1149,11 @@
    "importo_gara": "",
    "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
    "url_tender": "/tender/758"
-  },
-  {
-   "id": "697",
-   "uuid": "7c97ac88-63b6-11ef-908c-089204b6b0c0",
-   "tipologia": "Manifestazione di interesse",
-   "tipologia_rec": "manifestazione_interesse",
-   "title": "MANIFESTAZIONE DI INTERESSE PER LA PARTECIPAZIONE ALLA PROCEDURA NEGOZIATA FINALIZZATA ALL’AFFIDAMENTO DELLA FORNITURA DI UN SISTEMA DI CALIBRAZIONE RAPIDA PER PIPETTE MONOCANALE E MULTICANALE, INCLUSO DI SOFTWARE E PC",
-   "oggetto": "MANIFESTAZIONE DI INTERESSE PER LA PARTECIPAZIONE ALLA PROCEDURA NEGOZIATA FINALIZZATA ALL’AFFIDAMENTO DELLA FORNITURA DI UN SISTEMA DI CALIBRAZIONE RAPIDA PER PIPETTE MONOCANALE E MULTICANALE, INCLUSO DI SOFTWARE E PC",
-   "description": null,
-   "stato": "conclusa",
-   "is_public": true,
-   "publish_date": "2022-04-13 08:00:00",
-   "data_pubblicazione": "13-04-2022",
-   "expiring_date": "2022-04-29 18:00:00",
-   "data_scadenza": "29-04-2022",
-   "cat_prevalente": "[category]beni:38000000-5[/category]",
-   "cat_secondaria": "",
-   "cig_number": "M-00000050",
-   "cig": "M-00000050",
-   "importo_complessivo_gara": null,
-   "importo_gara": "",
-   "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
-   "url_tender": "/tender/697"
   }
  ],
  "meta": {
-  "nb_total": 102,
-  "nb_filtered": 102,
+  "nb_total": 103,
+  "nb_filtered": 103,
   "limit": "50",
   "offset": "0",
   "sort": "t.publish_date DESC"

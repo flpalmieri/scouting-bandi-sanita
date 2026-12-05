@@ -66,18 +66,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@18104546", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@18104546", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-18T00:00:00+01:00", 
       "Description": "Committente: Unione della Romagna Faentina. La procedura di gara ha per oggetto l\u2019affidamento in concessione della gestione dei tre attrattori culturali e turistici dell\u2019Unione della Romagna Faentina: la Rocca di Riolo Terme-Museo del Paesaggio dell\u2019Appennino Faentino, la Casa Museo di Alfredo Oriani \u201cIl Cardello\u201d di Casola Valsenio e lo \u201cSpazio Ceramica Faenza\u201d, come indicato nello Schema di contratto e nell\u2019Allegato A ad esso. Le condizioni della concessione del servizio sono descritte e disciplinate dallo Schema di contratto e relativi Allegati. Il contratto di concessione avr\u00e0 una durata di 42 mesi, decorrenti dal 01/02/2027, come da Schema di contratto. \u00c8 prevista, in favore dell\u2019Amministrazione, un\u2019opzione per il rinnovo, per un ulteriore periodo di durata di 18 mesi. \u00c8 escluso in ogni caso il rinnovo tacito. Il valore complessivo della concessione riferito alla prevista durata di 42 mesi \u00e8 stimato in \u20ac 1.010.395,00 (IVA esclusa). Il valore complessivo massimo della concessione, ai sensi dell\u2019art. 14 del Codice comprensivo dell\u2019eventuale rinnovo, \u00e8 stimato in \u20ac 1.460.147,00 (IVA esclusa).", 
       "Subject": [], 
       "Title": "AVVISO INDAGINE DI MERCATO PER AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO  DI GESTIONE ROCCA DI RIOLO TERME-MUSEO DEL PAESAGGIO DELL'APPENNINO FAENTINO,, CASA MUSEO DI ALFREDO ORIANI \"IL CARDELLO\" DI CASOLA VALSENIO E  \"SPAZIO CERAMICA FAENZA\"", 
-      "UID": "6a663081a4e145c2a88412d65b44cb1b", 
+      "UID": "9115e3a7dec343d4b54b312efd06b475", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Committente: Unione della Romagna Faentina. La procedura di gara ha per oggetto l\u2019affidamento in concessione della gestione dei tre attrattori culturali e turistici dell\u2019Unione della Romagna Faentina: la Rocca di Riolo Terme-Museo del Paesaggio dell\u2019Appennino Faentino, la Casa Museo di Alfredo Oriani \u201cIl Cardello\u201d di Casola Valsenio e lo \u201cSpazio Ceramica Faenza\u201d, come indicato nello Schema di contratto e nell\u2019Allegato A ad esso. Le condizioni della concessione del servizio sono descritte e disciplinate dallo Schema di contratto e relativi Allegati. Il contratto di concessione avr\u00e0 una durata di 42 mesi, decorrenti dal 01/02/2027, come da Schema di contratto. \u00c8 prevista, in favore dell\u2019Amministrazione, un\u2019opzione per il rinnovo, per un ulteriore periodo di durata di 18 mesi. \u00c8 escluso in ogni caso il rinnovo tacito. Il valore complessivo della concessione riferito alla prevista durata di 42 mesi \u00e8 stimato in \u20ac 1.010.395,00 (IVA esclusa). Il valore complessivo massimo della concessione, ai sensi dell\u2019art. 14 del Codice comprensivo dell\u2019eventuale rinnovo, \u00e8 stimato in \u20ac 1.460.147,00 (IVA esclusa).", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -816,4 +816,4 @@
       "review_state": "published", 
       "scadenza_bando": "2026-10-06T10:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMEN
+      "title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAM

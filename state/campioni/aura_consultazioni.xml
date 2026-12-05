@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>32</afs:totRecord>
+<afs:totRecord>33</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=123931&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T15:00:00]]></link>
@@ -45,6 +45,45 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO SERVIZIO DI RISTORAZIONE A RIDOTT
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-01T14:43:17.110]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T14:43:17]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=124118&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-17T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>04/12/2026</pubDate>
+	
+	<description>
+AVVISO ESPLORATIVO   PER LA VERIFICA DI ESCLUSIVIT&#192; PROPEDEUTICA ALLA PROCEDURA NEGOZIATA SENZA PUBBLICAZIONE DI UN BANDO AI SENSI DELL’ART. 76 C. 2 LETT. B) DEL D.LGS. 36/2023, per l’affidamento dei servizi relativi al prodotto Statistics For Data Analysis, in Licenza Perpetua per n. 3 utenti, comprensivi di assistenza tecnica Sps Service Program per 36 mesi
+&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI022792-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE001224]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO   PER LA VERIFICA DI ESCLUSIVITÀ PROPEDEUTICA ALLA PROCEDURA NEGOZIATA SENZA PUBBLICAZIONE DI UN BANDO AI SENSI DELL’ART. 76 C. 2 LETT. B) DEL D.LGS. 36/2023, per l’affidamento dei servizi relativi al prodotto Statistics For Data Analysis, in Licenza Perpetua per n. 3 utenti, comprensivi di assistenza tecnica Sps Service Program per 36 mesi
+]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[PuntoZero s.c.a.r.l.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T13:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[124118]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AVVISO ESPLORATIVO PER LA VERIFICA DI ESCLUSIVITÀ PROPEDEUTICA ALLA PROCEDURA NEGOZIATA]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T15:22:14.247]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T15:22:14]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=121295&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-11T16:00:00]]></link>
@@ -376,45 +415,4 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO (ai sensi dell’Art. 77 del D.Lg
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO “CND M0404 MEDICAZIONI (piaghe e ulcere)” destinati alle Aziende Sanitarie della Regione Umbria]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-10-07T14:50:31.840]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-09-16T15:10:58]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=108250&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-09-04T13:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>07/08/2026</pubDate>
-	
-	<description>
-CONSULTAZIONE PRELIMINARE DI MERCATO &quot;SERVIZIO DI LAVANOLEGGIO E RICONDIZIONAMENTO DI DISPOSITIVI TESSILI E DI SUPERFICI ANTIDECUBITO PER LE AZIENDE SANITARIE E OSPEDALIERE DELLA REGIONE UMBRIA - II EDIZIONE&quot;&lt;strong&gt;Scadenza : 04/09/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI013563-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE001075]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO "SERVIZIO DI LAVANOLEGGIO E RICONDIZIONAMENTO DI DISPOSITIVI TESSILI E DI SUPERFICI ANTIDECUBITO PER LE AZIENDE SANITARIE E OSPEDALIERE DELLA REGIONE UMBRIA - II EDIZIONE"]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[PuntoZero s.c.a.r.l.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-09-04T13:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[108250]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocu
+	<afs:RichiestaQue

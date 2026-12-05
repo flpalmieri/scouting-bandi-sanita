@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>82</afs:totRecord>
+<afs:totRecord>83</afs:totRecord>
 <item>
 	<title><![CDATA[Invito ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=1608646&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=]]></link>
@@ -151,26 +151,62 @@
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[]]></afs:DtPubblicazioneTecnical>
 </item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3047178&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>27/11/2026</pubDate>
-	<description> AFFIDAMENTO DEL SERVIZIO DI SGOMBERO NEVE, ASPORTO E SPARGIMENTO SALE E GHIAIA NELL’ABITATO DEL PASSO DEL TONALE E IN LOCALITA’ CANTONIERA. LOTTO 1 E LOTTO 2.&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ AFFIDAMENTO DEL SERVIZIO DI SGOMBERO NEVE, ASPORTO E SPARGIMENTO SALE E GHIAIA NELL’ABITATO DEL PASSO DEL TONALE E IN LOCALITA’ CANTONIERA. LOTTO 1 E LOTTO 2.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3029133&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>20/11/2026</pubDate>
+	<description>INDAGINE DI MERCATO PER LA CONSULTAZIONE TRA PIU’ OPERATORI ECONOMICI AI FINI DELL’AFFIDAMENTO TRAMITE PROCEDURA NEGOZIATA SENZA PUBBLICAZIONE DEL BANDO PER LA GESTIONE IN CONCESSIONE DELLA FUNZIONE AMMINISTRATIVA DI ACCERTAMENTO E RISCOSSIONE DELLA COMPONENTE DEL CANONE UNICO PATRIMONIALE RIFERITA ALLA DIFFUSIONE DI MESSAGGI PUBBLICITARI E DELLE PUBBLICHE AFFISSIONI PER ANNI TRE.&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO PER LA CONSULTAZIONE TRA PIU’ OPERATORI ECONOMICI AI FINI DELL’AFFIDAMENTO TRAMITE PROCEDURA NEGOZIATA SENZA PUBBLICAZIONE DEL BANDO PER LA GESTIONE IN CONCESSIONE DELLA FUNZIONE AMMINISTRATIVA DI ACCERTAMENTO E RISCOSSIONE DELLA COMPONENTE DEL CANONE UNICO PATRIMONIALE RIFERITA ALLA DIFFUSIONE DI MESSAGGI PUBBLICITARI E DELLE PUBBLICHE AFFISSIONI PER ANNI TRE.]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-05%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3029133" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Mezzolombardo]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Mezzolombardo]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[153.874,71]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[111.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDE77A7F26]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3047178]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3029133]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Manifestazione di interesse per la gestione in concessione della funzione amministrativa di acc. e risc. della componente del CUP riferita alla diffusione di messaggi pubblicitari e di pubbliche affissioni per anni 3 (tre)]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T11:05:16]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79940000-5 - Servizi di organismi di riscossione]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T11:30:00]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3030467&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>25/11/2026</pubDate>
+	<description>Progettazione esecutiva e coordinamento della sicurezza in fase di progettazione del Lotto 1 dei lavori di riqualificazione funzionale ed energetica del Casin&#242; di Arco, con opzione per il Lotto 2&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Progettazione esecutiva e coordinamento della sicurezza in fase di progettazione del Lotto 1 dei lavori di riqualificazione funzionale ed energetica del Casinò di Arco, con opzione per il Lotto 2]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Azienda Municipale Sviluppo Arco Srl]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Azienda Municipale Sviluppo Arco Srl]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[176.423,66]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDFC60F51E]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3030467]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -178,35 +214,35 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[SGOMBERO NEVE 2026/2027 PASSO TONALE]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[PESE Casinò]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T00:24:34]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[90620000-9 - Servizi di sgombero neve]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T18:09:39]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71221000-3 - Servizi di progettazione di edifici]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T10:49:41]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T17:01:50]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3011002&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3034746&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T12:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>16/11/2026</pubDate>
-	<description>Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031]]>  </afs:Oggetto>
+	<pubDate>24/11/2026</pubDate>
+	<description>&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; Lavori di messa in sicurezza dell’ultimo tratto stradale di via C. Devigili a Mezzolombardo&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> Lavori di messa in sicurezza dell’ultimo tratto stradale di via C. Devigili a Mezzolombardo]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.P.S.P. Residenza Molino]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.P.S.P. Residenza Molino]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[Comune di Mezzolombardo]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Mezzolombardo]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[5.100,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDD28F8E9A]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[272.621,59]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDF2137C91]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3011002]]></afs:IdMsg>
+	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3034746]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -214,179 +250,147 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Richiesta di offerta per servizio di tesoreria nella forma del servizio di cassa anni 2027-2031]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Lavori di messa in sicurezza dell’ultimo tratto stradale di via C. Devigili a Mezzolombardo]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-27T12:53:54]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[66600000-6 - Servizi di tesoreria]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-02T11:24:28]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233162-2 - Lavori di costruzione di piste ciclabili]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-16T14:19:23]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T10:56:36]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3065348&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T10:00:00]]></link>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3062602&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T15:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>03/12/2026</pubDate>
-	<description>Richiesta di offerta per la fornitura di litri 11.000 di gasolio artico per riscaldamento&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta di offerta per la fornitura di litri 11.000 di gasolio artico per riscaldamento]]>  </afs:Oggetto>
+	<pubDate>02/12/2026</pubDate>
+	<description>Affidamento Intervento 33F 2026 -2027 - nuova richiesta&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento Intervento 33F 2026 -2027 - nuova richiesta]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Molveno]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Molveno]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[Azienda Pubblica di Servizi alla Persona Clementino Vannetti]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Azienda Pubblica di Servizi alla Persona Clementino Vannetti]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[137.004,48]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T15:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE1B5766C4]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3062602]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Intervento 33F 2026-2027 - 02.12.2026]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T11:00:14]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[75131100-4 - Servizi generali di personale per la pubblica amministrazione]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T17:38:33]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3029469&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>23/11/2026</pubDate>
+	<description>Intervento &quot;Nuova area verde di Fraveggio&quot; Codice CUP F44H23000690004&lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Intervento "Nuova area verde di Fraveggio" Codice CUP F44H23000690004]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Vallelaghi]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Vallelaghi]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[672.058,59]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-09T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDED66E59F]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3029469]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[E.82 Nuova area Verde di Fraveggio]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T11:55:42]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45262522-6 - Lavori edili]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T12:22:05]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2966676&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>02/11/2026</pubDate>
+	<description>GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA DI:
+LOTTO 1: MATERIALE DI CANCELLERIA;
+LOTTO 2: CARTA XEROGRAFICA MISTA O VERGINE E RICICLATA IN RISME, IN CONFORMIT&#192; AI CRITERI AMBIENTALI MINIMI (CAM) AI SENSI DELL’ALLEGATO “CRITERI AMBIENTALI MINIMI PER L’ACQUISTO DI CARTA PER COPIA E CARTA GRAFICA”, APPROVATO CON DECRETO DEL MINISTERO DELL&#39;AMBIENTE E DELLA TUTELA DEL TERRITORIO E DEL MARE 4 APRILE 2013 (GAZZETTA UFFICIALE N. 102 DEL 03 MAGGIO 2013).&lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA DI:
+LOTTO 1: MATERIALE DI CANCELLERIA;
+LOTTO 2: CARTA XEROGRAFICA MISTA O VERGINE E RICICLATA IN RISME, IN CONFORMITÀ AI CRITERI AMBIENTALI MINIMI (CAM) AI SENSI DELL’ALLEGATO “CRITERI AMBIENTALI MINIMI PER L’ACQUISTO DI CARTA PER COPIA E CARTA GRAFICA”, APPROVATO CON DECRETO DEL MINISTERO DELL'AMBIENTE E DELLA TUTELA DEL TERRITORIO E DEL MARE 4 APRILE 2013 (GAZZETTA UFFICIALE N. 102 DEL 03 MAGGIO 2013).]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ForniturePrezzo_8_8_2966676_MOD_OffertaINPUT%26TMP_DIFF=2026-12-05%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=2966676" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Trento]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Trento]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[19.800,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE20C567CB]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3065348]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Rdo per la fornitura di litri 11.000 di gasolio artico per riscaldamento]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T16:17:40]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[09135100-5 - Gasolio per riscaldamento]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T16:17:40]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3027932&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>20/11/2026</pubDate>
-	<description>Affidamento incarico medico competente e  sorveglianza sanitaria&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento incarico medico competente e  sorveglianza sanitaria]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-04%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3027932" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[16.880,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDE54D63EC]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3027932]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento incarico medico competente e  sorveglianza sanitaria]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T15:47:14]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71317210-8 - Servizi di consulenza sanitaria e di sicurezza]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T08:26:11]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3028337&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T11:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>20/11/2026</pubDate>
-	<description>Affidamento incarico medico competente e sorveglianza sanitaria&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento incarico medico competente e sorveglianza sanitaria]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-04%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3028337" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Rosa Dei Venti A.P.S.P.]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Rosa Dei Venti A.P.S.P.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[19.692,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T11:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDE54E6121]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3028337]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento incarico medico competente e sorveglianza sanitaria]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T15:52:42]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71317210-8 - Servizi di consulenza sanitaria e di sicurezza]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T08:14:38]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3006722&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>12/11/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Procedura negoziata servizio biennale di catering per l&#39;Ateneo, conforme ai C.A.M. di cui al D.M. 19.10.2022, n. 459, suddiviso in 2 lotti&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Procedura negoziata servizio biennale di catering per l'Ateneo, conforme ai C.A.M. di cui al D.M. 19.10.2022, n. 459, suddiviso in 2 lotti]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Universita' degli Studi di Trento]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Universita' degli Studi di Trento]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[547.940,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[435.681,30]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-09T12:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3006722]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2966676]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI408992-26]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Fornitura cancelleria e carta - 2 Lotti]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T12:16:18]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[55520000-1 - Servizi di catering]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T17:27:07]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[30199000-0 - Articoli di cancelleria ed altri articoli di carta]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-12T19:39:42]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-02T14:13:24]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3021439&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2988647&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T12:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>18/11/2026</pubDate>
-	<description>servizio di ristorazione collettiva per gli operai edili del Servizio Bacini Montani nella mensa aziendale presso il Cantiere Centrale di Mattarello per il biennio 2027-2028&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[servizio di ristorazione collettiva per gli operai edili del Servizio Bacini Montani nella mensa aziendale presso il Cantiere Centrale di Mattarello per il biennio 2027-2028]]>  </afs:Oggetto>
+	<pubDate>20/11/2026</pubDate>
+	<description>LAVORI DI DEMOLIZIONE DEL CAPANNONE SULLA P.ED. 1656 E DI BONIFICA DELLE GUAINE IN COPERTURA&lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[LAVORI DI DEMOLIZIONE DEL CAPANNONE SULLA P.ED. 1656 E DI BONIFICA DELLE GUAINE IN COPERTURA]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Provincia Autonoma di Trento]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Provincia Autonoma di Trento]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[Trentino Sviluppo S.P.A.]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Trentino Sviluppo S.P.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[123.750,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BD75A9755A]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[720.481,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-09T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDE800DD63]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3021439]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[2988647]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -394,27 +398,8 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI395969-26]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[LAVORI DI DEMOLIZIONE DEL CAPANNONE SULLA P.ED. 1656 E DI BONIFICA DELLE GUAINE IN COPERTURA]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T14:37:41]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[55300000-3 - Servizi di ristorazione e di distribuzione pasti]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T11:05:59]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3033468&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-04T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/11/2026</pubDate>
-	<description>AFFIDAMENTO DELLE PRESTAZIONI DI SORVEGLIANZA SANITARIA E FUNZIONI DEL MEDICO COMPETENTE - BIENNIO 2027- 2028&lt;strong&gt;Scadenza : 04/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AFFIDAMENTO DELLE PRESTAZIONI DI SORVEGLIANZA SANITARIA E FUNZIONI DEL MEDICO COMPETENTE - BIENNIO 2027- 2028]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Baselga di Pine']]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Baselga di Pine']]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[9.840,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-04T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDEC86B589
+	<a

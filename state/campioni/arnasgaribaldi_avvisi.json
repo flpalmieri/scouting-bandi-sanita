@@ -1,6 +1,17 @@
 {
- "totale_dichiarato": 3,
+ "totale_dichiarato": 6,
  "voci": [
+  {
+   "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "Consultazione preliminare di mercato propedeutica all'indizione di una procedura di gara per la fornitura, consegna al piano e posa in opera con ancoraggio certificato di n. 45 casseforti e armadi blindati inamovibili certificati almeno in Classe/Grado I secondo la norma UNI EN 1143-1, destinati alle Unità Operative e alle Farmacie dei Presidi Ospedalieri \"Centro\" e \"Nesima\", in adeguamento al D.M. Salute 15 settembre 2026.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "04/12/2026",
+   "scadenza": "14/12/2026",
+   "codice": "A00005",
+   "stato": "In corso",
+   "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00005"
+  },
   {
    "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
    "tipologia": "Altro",
@@ -11,6 +22,28 @@
    "codice": "A00003",
    "stato": "In corso",
    "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00003"
+  },
+  {
+   "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "INDAGINE CONOSCITIVA DI MERCATO PER LINDIVIDUAZIONE DI OPERATORI ECONOMICI IN GRADO DI FORNIRE BENDE GESSATE",
+   "avviso_per": "Forniture",
+   "pubblicazione": "04/12/2026",
+   "scadenza": "16/12/2026",
+   "codice": "A00006",
+   "stato": "In corso",
+   "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00006"
+  },
+  {
+   "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "INDEGINE CONOSCITIVA FLACONI ACQUA STERILE",
+   "avviso_per": "Forniture",
+   "pubblicazione": "04/12/2026",
+   "scadenza": "16/12/2026",
+   "codice": "A00007",
+   "stato": "In corso",
+   "link": "https://arnasgaribaldict-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00007"
   },
   {
    "ente": "A.R.N.A.S Garibaldi Catania - Ufficio Provveditorato",

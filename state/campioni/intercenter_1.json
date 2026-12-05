@@ -182,18 +182,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18125487", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@18125487", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-02T00:00:00+01:00", 
       "Description": "Procedura aperta per l\u2019affidamento del servizio di esecuzione di analisi di laboratorio", 
       "Subject": [], 
       "Title": "Servizio di esecuzione di analisi di laboratorio", 
-      "UID": "5d6998b4f2bc4198952389c09284e452", 
+      "UID": "2ca743d730fc47e2bfaafe9639618772", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "inProgress", 
+        "In corso"
       ], 
       "description": "Procedura aperta per l\u2019affidamento del servizio di esecuzione di analisi di laboratorio", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -994,18 +994,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@13805651", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@13805651", 
       "@type": "BandoIntercenter", 
       "Date": "2026-06-30T23:00:00+01:00", 
       "Description": "BANDO RETTIFICATO - Procedura aperta per l'affidamento dei servizi di censimento, selezione e scarto del materiale d\u2019archivio sito nelle sedi dell\u2019archivio di deposito della Regione Emilia-Romagna", 
       "Subject": [], 
       "Title": "Servizi di censimento, selezione e scarto del materiale d\u2019archivio sito nelle sedi dell\u2019archivio di deposito della Regione Emilia-Romagna", 
-      "UID": "cb1cbe26cfd4402082ef0c0d1b3dd732", 
+      "UID": "1a8efde275fe42319e3c1b00a20574f6", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "inProgress", 
-        "In corso"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "BANDO RETTIFICATO - Procedura aperta per l'affidamento dei servizi di censimento, selezione e scarto del materiale d\u2019archivio sito nelle sedi dell\u2019archivio di deposito della Regione Emilia-Romagna", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -1113,4 +1113,4 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@14657889", 
       "@type": "BandoIntercenter", 
       "Date": "2026-06-24T23:00:00+01:00", 
-      "De
+      "

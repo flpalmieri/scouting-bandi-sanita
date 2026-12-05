@@ -44,6 +44,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017236",
+  "title": "DOMARC-SERVIZIO DI POSTA ELETTRONICA, ANTISPAM ASSISTENZA E MANUTENZIONE",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ACER - AZIENDA CASA EMILIA-ROMAGNA DELLA PROVINCIA DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "29.008,50 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-15T22:30:00+00:00",
+  "pubdate": "2026-12-04T08:06:11+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18469073",
   "title": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE DELLA PROVINCIA DI FERRARA",
   "type": "BANDO_GARA_PORTALE",

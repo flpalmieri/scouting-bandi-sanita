@@ -98,7 +98,7 @@ FORNITURA METADONE CLORIDRATO E LEVOMETADONE CLORIDRATO E DEI RELATIVI SISTEMI D
 
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/bandi?getdettaglio=yes&bando=108257&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T13:00:00]]></link>
+	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/bandi?getdettaglio=yes&bando=108257&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T13:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>16/11/2026</pubDate>
 	
@@ -127,7 +127,7 @@ FORNITURA METADONE CLORIDRATO E LEVOMETADONE CLORIDRATO E DEI RELATIVI SISTEMI D
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>

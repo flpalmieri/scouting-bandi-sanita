@@ -1,16 +1,16 @@
 {
- "totale_dichiarato": 16,
+ "totale_dichiarato": 15,
  "voci": [
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",
-   "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER L'ACQUISTO DI DISPOSITIVI SPECIALISTICI PER LITOTRISSIA INTRAVASCOLARE",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di cateteri a palloncino per atriosettostomia sec. Rashkind, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
    "avviso_per": "Forniture",
-   "pubblicazione": "25/11/2026",
-   "scadenza": "04/12/2026",
-   "codice": "A00516",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "07/12/2026",
+   "codice": "A00520",
    "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00516"
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00520"
   },
   {
    "ente": "U.O.C. Provveditorato",
@@ -22,17 +22,6 @@
    "codice": "A00524",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00524"
-  },
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
-   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di cateteri a palloncino per atriosettostomia sec. Rashkind, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "30/11/2026",
-   "scadenza": "07/12/2026",
-   "codice": "A00520",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00520"
   },
   {
    "ente": "U.O.C. Provveditorato",

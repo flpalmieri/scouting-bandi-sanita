@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>2</afs:totRecord>
+<afs:totRecord>3</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/?getdettaglio=yes&bando=2869715&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-07T12:00:00]]></link>
@@ -38,8 +38,47 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-03T17:15:57.073]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-05T13:18:11.770]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T15:09:55]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/?getdettaglio=yes&bando=3071191&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-21T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>04/12/2026</pubDate>
+	
+	<description>
+FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D IN GRADO DI PROCESSARE SUPERPOLIMERI E COMPOSITI TERMOPLASTICI RINFORZATI
+
+CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D IN GRADO DI PROCESSARE SUPERPOLIMERI E COMPOSITI TERMOPLASTICI RINFORZATI
+
+CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[Trentino Sviluppo S.P.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3071191]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T21:08:13.903]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T21:08:13]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>

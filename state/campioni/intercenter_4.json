@@ -66,6 +66,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18989596", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-04T00:00:00+01:00", 
+      "Description": "Avviso consultazione preliminare di mercato per la fornitura di Sistemi di assistenza ventricolare per le esigenze della U.O. di Cardiochirurgia Pediatrica dell\u2019IRCCS Azienda Ospedaliero-Universitaria di Bologna", 
+      "Subject": [], 
+      "Title": "Avviso consultazione preliminare di mercato per la fornitura di Sistemi di assistenza ventricolare per le esigenze della U.O. Cardiochirurgia Pediatrica dell\u2019IRCCS Azienda Ospedaliero-Universitaria di Bologna", 
+      "UID": "2b492ed4878a4369be2581a50ad8861a", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Avviso consultazione preliminare di mercato per la fornitura di Sistemi di assistenza ventricolare per le esigenze della U.O. di Cardiochirurgia Pediatrica dell\u2019IRCCS Azienda Ospedaliero-Universitaria di Bologna", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-03T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@18989596", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-07T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Avviso consultazione preliminare di mercato per la fornitura di Sistemi di assistenza ventricolare per le esigenze della U.O. Cardiochirurgia Pediatrica dell\u2019IRCCS Azienda Ospedaliero-Universitaria di Bologna", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18865673", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-26T00:00:00+01:00", 
@@ -150,6 +179,35 @@
       "scadenza_bando": "2026-12-22T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Consultazione preliminare di mercato per la fornitura di un servizio di assistenza tecnica su apparecchiature di produzione CAREFUSION e ALARIS \u2013 AVEC.", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19038666", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-04T00:00:00+01:00", 
+      "Description": "Servizio di fornitura di acqua minerale in boccioni per Azienda USL di Modena e Azienda Ospedaliero-Universitaria di Modena", 
+      "Subject": [], 
+      "Title": "Servizio di fornitura di acqua minerale in boccioni per Azienda USL di Modena e Azienda Ospedaliero-Universitaria di Modena", 
+      "UID": "719dcee6485e42a1b64ee79b87c146c0", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Servizio di fornitura di acqua minerale in boccioni per Azienda USL di Modena e Azienda Ospedaliero-Universitaria di Modena", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-03T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19038666", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-21T17:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Servizio di fornitura di acqua minerale in boccioni per Azienda USL di Modena e Azienda Ospedaliero-Universitaria di Modena", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -266,35 +324,6 @@
       "scadenza_bando": "2026-12-17T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Consultazione noleggio triennale, con assistenza tecnica, di trapani ortopedici", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18868203", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-01T00:00:00+01:00", 
-      "Description": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
-      "Subject": [], 
-      "Title": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
-      "UID": "303b21e40c894f1ab6de1fc79381133f", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-30T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18868203", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-17T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -588,18 +617,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18766000", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18766000", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-23T00:00:00+01:00", 
       "Description": "INDAGINE DI MERCATO FINALIZZATA ALL'INDIVIDUAZIONE DI OPERATORI ECONOMICI INTERESSATI A PARTECIPARE A PROCEDURA NEGOZIATA INDETTA AI SENSI DELL\u2019ART. 50 CO. 1 LETT. E) DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN APPALTO DEI SERVIZI CIMITERIALI DEL COMUNE DI PELLEGRINO PARMENSE", 
       "Subject": [], 
       "Title": "INDAGINE DI MERCATO FINALIZZATA ALL'INDIVIDUAZIONE DI OPERATORI ECONOMICI INTERESSATI A PARTECIPARE A PROCEDURA NEGOZIATA INDETTA AI SENSI DELL\u2019ART. 50 CO. 1 LETT. E) DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN APPALTO DEI SERVIZI CIMITERIALI DEL COMUNE", 
-      "UID": "a89c64274f8f482bb9fbbf8fb56b6054", 
+      "UID": "579c08cf7e944c989d508a2cdff164dd", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "INDAGINE DI MERCATO FINALIZZATA ALL'INDIVIDUAZIONE DI OPERATORI ECONOMICI INTERESSATI A PARTECIPARE A PROCEDURA NEGOZIATA INDETTA AI SENSI DELL\u2019ART. 50 CO. 1 LETT. E) DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN APPALTO DEI SERVIZI CIMITERIALI DEL COMUNE DI PELLEGRINO PARMENSE", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -617,18 +646,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18724395", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18724395", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-19T00:00:00+01:00", 
       "Description": "FORNITURA DELLA SPECIALIT\u00c0 MEDICINALE FABHALTA (PRINCIPIO ATTIVO: IPTACOPAN)", 
       "Subject": [], 
       "Title": "FORNITURA DELLA SPECIALIT\u00c0 MEDICINALE FABHALTA (PRINCIPIO ATTIVO: IPTACOPAN)", 
-      "UID": "fea663203943435dba24d004955d5d6c", 
+      "UID": "49bb511aa25c43b0ace211287e1c8d08", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "FORNITURA DELLA SPECIALIT\u00c0 MEDICINALE FABHALTA (PRINCIPIO ATTIVO: IPTACOPAN)", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -646,18 +675,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18146505", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18146505", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-05T00:00:00+01:00", 
       "Description": "CONSULTAZIONE DI MERCATO \u2013 SERVICE DI SISTEMI DIAGNOSTICI A SUPPORTO DELLA RETE POCT (Point of Care Testing) PER LE NECESSITA\u2019 DELL'E STRUTTURE AFFERENTI ALL'AREA VASTA EMILIA CENTRO (AVEC).", 
       "Subject": [], 
       "Title": "CONSULTAZIONE DI MERCATO \u2013 SERVICE DI SISTEMI DIAGNOSTICI A SUPPORTO DELLA RETE POCT (Point of Care Testing) PER LE NECESSITA\u2019 DELL'E STRUTTURE AFFERENTI ALL'AREA VASTA EMILIA CENTRO (AVEC).", 
-      "UID": "85c92a6571b04f2dac2e74939eaf1b98", 
+      "UID": "1400c77a54c2450a99df10afe0594a3c", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "CONSULTAZIONE DI MERCATO \u2013 SERVICE DI SISTEMI DIAGNOSTICI A SUPPORTO DELLA RETE POCT (Point of Care Testing) PER LE NECESSITA\u2019 DELL'E STRUTTURE AFFERENTI ALL'AREA VASTA EMILIA CENTRO (AVEC).", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -672,6 +701,35 @@
       "scadenza_bando": "2026-12-04T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "CONSULTAZIONE DI MERCATO \u2013 SERVICE DI SISTEMI DIAGNOSTICI A SUPPORTO DELLA RETE POCT (Point of Care Testing) PER LE NECESSITA\u2019 DELL'E STRUTTURE AFFERENTI ALL'AREA VASTA EMILIA CENTRO (AVEC).", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18868203", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-01T00:00:00+01:00", 
+      "Description": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
+      "Subject": [], 
+      "Title": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
+      "UID": "3bec981d045e400eb4c8fae6b7bf98e2", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "closed", 
+        "Chiuso"
+      ], 
+      "description": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-11-30T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@18868203", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-04T08:25:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Consultazione preliminare di mercato ai sensi dell'art. 77 D.lgs 36/23 smi per la fornitura di pannelli e kit", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -922,69 +980,4 @@
       ], 
       "description": "AVVISO PUBBLICO PER ALIENAZIONE MEZZI DI PROPRIETA' DELL'ENTE DI GESTIONE PER I PARCHI E LA BIODIVERSITA' - DELTA DEL PO", 
       "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-21T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@8617817", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-23T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AVVISO PUBBLICO PER ALIENAZIONE MEZZI DI PROPRIETA' DELL'ENTE DI GESTIONE PER I PARCHI E LA BIODIVERSITA' - DELTA DEL PO", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@17653347", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-21T23:00:00+01:00", 
-      "Description": "PRINCIPIO ATTIVO BELANTAMAB MAFODOTIN - CONSULTAZIONE PRELIMINARE DI MERCATO", 
-      "Subject": [], 
-      "Title": "PRINCIPIO ATTIVO BELANTAMAB MAFODOTIN", 
-      "UID": "70086984036a4ef5bee5a026035ede39", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "PRINCIPIO ATTIVO BELANTAMAB MAFODOTIN - CONSULTAZIONE PRELIMINARE DI MERCATO", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-21T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@17653347", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-23T09:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PRINCIPIO ATTIVO BELANTAMAB MAFODOTIN", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18241015", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-02T00:00:00+01:00", 
-      "Description": "Avviso per la consultazione di mercato avente ad oggetto l\u2019affidamento del Servizio di Manutenzione full risk per APPARECCHIATURE RADIOLOGICHE AGFA occorrenti all\u2019Azienda USL di Parma (Ai sensi dell\u2019art. 77 Consultazioni preliminari di mercato del D.Lgs. 36/2023)  Durata presunta del servizio: MESI 36 (trentasei).", 
-      "Subject": [], 
-      "Title": "Servizio di Manutenzione full risk per APPARECCHIATURE RADIOLOGICHE AGFA", 
-      "UID": "5161cf466244488995a39f0f6fd08dde", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Avviso per la consultazione di mercato avente ad oggetto l\u2019affidamento del Servizio di Manutenzione full risk per APPARECCHIATURE RADIOLOGICHE AGFA occorrenti all\u2019Azienda USL di Parma (Ai sensi dell\u2019art. 77 Consultazioni preliminari di mercato del D.Lgs. 36/2023)  Durata presunta del servizio: MESI 36 (trentasei).", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-01T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18241015", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "p
+      
