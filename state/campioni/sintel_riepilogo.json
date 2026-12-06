@@ -3,13 +3,13 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 327
+  "righe_lette": 325
  },
  "lombardia_ambito_4": {
-  "righe_prima_pagina": 81,
+  "righe_prima_pagina": 80,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 81
+  "righe_lette": 80
  },
  "lombardia_ambito_5": {
   "righe_prima_pagina": 28,
@@ -30,10 +30,10 @@
   "righe_lette": 33
  },
  "lombardia_ambito_9": {
-  "righe_prima_pagina": 29,
+  "righe_prima_pagina": 28,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 29
+  "righe_lette": 28
  },
  "lombardia_ambito_11": {
   "righe_prima_pagina": 23,
@@ -42,7 +42,7 @@
   "righe_lette": 23
  },
  "lombardia": {
-  "righe_lette": 606,
+  "righe_lette": 602,
   "enti_sanitari": {
    "ASST DEI SETTE LAGHI": 16,
    "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA": 15,
@@ -85,7 +85,7 @@
    "ATS DI BERGAMO": 1,
    "ISTITUTO ZOOPROFILATTICO SPERIMENTALE DELLA LOMBARDIA E DELL'EMILIA ROMAGNA \"BRUNO UBERTINI\"": 1
   },
-  "procedure_altri_enti": 400,
+  "procedure_altri_enti": 396,
   "altri_enti": {
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 21,
    "COMUNE DI MILANO": 20,
@@ -93,17 +93,16 @@
    "ERSAF - ENTE REGIONALE PER I SERVIZI ALL'AGRICOLTURA E ALLE FORESTE": 9,
    "PROVINCIA DI BERGAMO": 9,
    "COMUNE DI RHO": 7,
-   "AZIENDA SPECIALE SERVIZI DI AGRATE BRIANZA": 6,
    "COMUNE DI PONTE DI LEGNO": 6,
    "PROVINCIA DI LECCO": 6,
    "COMUNE DI BUCCINASCO": 5,
    "MILANO RISTORAZIONE S.P.A.": 5,
    "PROVINCIA DI SONDRIO": 5,
+   "AZIENDA SPECIALE SERVIZI DI AGRATE BRIANZA": 4,
    "BRIANZACQUE S.R.L.": 4,
    "COMUNE DI AROSIO": 4,
    "COMUNE DI BRONI": 4,
    "COMUNE DI CARUGATE": 4,
-   "COMUNE DI CASTELLO DI BRIANZA": 4,
    "COMUNE DI CAVRIANA": 4,
    "COMUNE DI CERNUSCO SUL NAVIGLIO": 4,
    "COMUNE DI INVERUNO": 4,
@@ -134,6 +133,7 @@
    "COMUNE DI CANT¿": 2,
    "COMUNE DI CASSANO D'ADDA": 2,
    "COMUNE DI CASSANO MAGNAGO": 2,
+   "COMUNE DI CASTELLO DI BRIANZA": 2,
    "COMUNE DI COMO": 2,
    "COMUNE DI DESIO": 2,
    "COMUNE DI LECCO": 2,
@@ -416,12 +416,12 @@
   ]
  },
  "liguria": {
-  "righe_prima_pagina": 49,
+  "righe_prima_pagina": 48,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 49,
+  "righe_lette": 48,
   "enti_sanitari": {
-   "AZIENDA TUTELA DELLA SALUTE LIGURIA": 18,
+   "AZIENDA TUTELA DELLA SALUTE LIGURIA": 17,
    "LIGURIA DIGITALE S.P.A.": 7,
    "REGIONE LIGURIA (SUAR)": 4,
    "ISTITUTO GIANNINA GASLINI": 3,

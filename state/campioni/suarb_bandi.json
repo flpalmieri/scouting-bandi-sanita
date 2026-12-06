@@ -1,4 +1,16 @@
 {
- "totale_dichiarato": 0,
- "voci": []
+ "totale_dichiarato": 1,
+ "voci": [
+  {
+   "committente": "DIREZIONE GENERALE PER LA SALUTE E LE POLITICHE DELLA PERSONA - UFFICIO STAZIONE UNICA APPALTANTE",
+   "titolo": "PROCEDURA APERTA FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO PER LA FORNITURA TRIENNALE DI DISPOSITIVI MEDICI PER EMODINAMICA OCCORRENTI ALL'AZIENDA OSPEDALIERA REGIONALE SAN CARLO DI POTENZA E ALL'AZIENDA SANITARIA LOCALE DI MATERA",
+   "tipologia": "Forniture",
+   "importo": "73.514.800,00 €",
+   "pubblicazione": "04/12/2026",
+   "scadenza": "26/01/2027 entro le 12:00",
+   "codice": "G00575",
+   "stato": "In corso",
+   "link": "https://www.sua-rb.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G00575"
+  }
+ ]
 }
