@@ -8,7 +8,7 @@
 <afs:totRecord>33</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=123931&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T15:00:00]]></link>
+	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/?getdettaglio=yes&bando=123931&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T15:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>01/12/2026</pubDate>
 	
@@ -35,7 +35,7 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO SERVIZIO DI RISTORAZIONE A RIDOTT
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -415,4 +415,4 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO (ai sensi dell’Art. 77 del D.Lg
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQue
+	<afs:RichiestaQuesi

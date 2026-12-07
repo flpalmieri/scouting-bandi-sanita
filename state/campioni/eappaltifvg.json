@@ -1,24 +1,6 @@
 {
- "totale_dichiarato": 73,
+ "totale_dichiarato": 71,
  "righe": [
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI SOCCHIEVE",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI MANUTENZIONE, GESTIONE E CONTROLLO DELLA CENTRALE IDROELETTRICA DI PROPRIETÀ DEL COMUNE DI SOCCHIEVE DENOMINATA “RIO GRASIA” IN LOCALITÀ CAPRIZZI IN COMUNE DI SOCCHIEVE",
-   "tipologia": "Servizi",
-   "scadenza": "07/12/2026 12:00",
-   "id": "26351"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "CS - AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO PUBBLICO LOCALE PER LA GESTIONE DELL’IMPIANTO SPORTIVO “CAMPO SPORTIVO E.E. INNOCENTE”, SITUATO IN COMUNE DI FIUME VENETO (PN)",
-   "tipologia": "Servizi",
-   "scadenza": "07/12/2026 12:00",
-   "id": "26347"
-  },
   {
    "procedura": "Affidamento diretto",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
@@ -27,33 +9,6 @@
    "tipologia": "Servizi",
    "scadenza": "09/12/2026 10:00",
    "id": "26386"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRO004 - Fornitura di Protesi Maxillo Facciali",
-   "tipologia": "Forniture",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26060"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
-   "protocollo": "",
-   "titolo": "FC26SER033 | Co-progettazione per la messa a disposizione di autoemoteche e la gestione integrata delle attività connesse, favorendo la promozione del dono, l'accoglienza dei donatori ed il potenziamento delle raccolte di sangue",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26290"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNITA' RIVIERA FRIULANA",
-   "protocollo": "",
-   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26241"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -74,13 +29,49 @@
    "id": "26186"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
+   "titolo": "26PRO004 - Fornitura di Protesi Maxillo Facciali",
+   "tipologia": "Forniture",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26060"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNITA' RIVIERA FRIULANA",
+   "protocollo": "",
+   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26241"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
+   "protocollo": "",
+   "titolo": "FC26SER033 | Co-progettazione per la messa a disposizione di autoemoteche e la gestione integrata delle attività connesse, favorendo la promozione del dono, l'accoglienza dei donatori ed il potenziamento delle raccolte di sangue",
+   "tipologia": "Servizi",
+   "scadenza": "09/12/2026 12:00",
+   "id": "26290"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
+   "tipologia": "Forniture",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26175"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
+   "protocollo": "",
+   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "26269"
+   "id": "26237"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -101,22 +92,13 @@
    "id": "25989"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
    "protocollo": "",
-   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
+   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
-   "id": "26237"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26175"
+   "id": "26269"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -158,10 +140,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26280"
+   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -185,10 +167,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26281"
+   "id": "26280"
   },
   {
    "procedura": "Manifestazione di Interesse",

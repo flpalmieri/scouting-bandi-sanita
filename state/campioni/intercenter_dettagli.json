@@ -186,6 +186,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19038667",
+  "title": "INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLA RETE DATI E ELETTRICA DELL’AMPLIAMENTO ANNI ‘70 DEL MUNICIPIO",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "COMUNE DI CALDERARA DI RENO",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "118.309,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-10T10:00:00+00:00",
+  "pubdate": "2026-12-07T10:35:11+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18887290",
   "title": "Copia di PN per la fornitura in acquisto di moduli Hardware e Software sviluppati dalla ditta Philips per la RM Philips 3.0T di proprietàdell’IRCCS Azienda Ospedaliero - Universitaria di Bologna Policlinico  Sant’Orsola",
   "type": "BANDO_GARA_PORTALE",
@@ -212,7 +228,7 @@
   "title": "Richiesta di offerta per acquisizione di licenze software occorrenti alla Sc Clinica Ortopedica e Traumatologica  II  e alla SC Laboratorio Analisi del Movimento e valutazione funzionale protesi dell’Istituto Ortopedico Rizzoli",
   "type": "BANDO_GARA_PORTALE",
   "ente_appaltante": "ISTITUTO ORTOPEDICO RIZZOLI ",
-  "stato_procedura": "Pubblicato",
+  "stato_procedura": "Presentazione Offerte/Risposte",
   "importo_appalto": "7.300,00 €",
   "procedura_gara": "Affidamento Diretto",
   "tipo_bando_gara": "Invito",

@@ -8,6 +8,35 @@
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@18968808", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-07T00:00:00+01:00", 
+      "Description": "AVVISO PUBBLICO PER LA PRESENTAZIONE DI MANIFESTAZIONE DI INTERESSE A ESSERE INVITATI ALLA PROCEDURA NEGOZIATA SOTTO SOGLIA PER L'AFFIDAMENTO DELLA FORNITURA DI PRODOTTI MONOUSO PER L'INCONTINENZA  E LINEA IGIENE DI ANZIANI OSPITI DELLA CRA", 
+      "Subject": [], 
+      "Title": "AVVISO PUBBLICO PER LA PRESENTAZIONE DI MANIFESTAZIONE DI INTERESSE A ESSERE INVITATI ALLA PROCEDURA NEGOZIATA SOTTO SOGLIA PER L'AFFIDAMENTO DELLA FORNITURA DI PRODOTTI MONOUSO PER L'INCONTINENZA  E LINEA IGIENE DI ANZIANI OSPITI DELLA CRA", 
+      "UID": "326847c45bf947f083e9e7cee6a3134a", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO PUBBLICO PER LA PRESENTAZIONE DI MANIFESTAZIONE DI INTERESSE A ESSERE INVITATI ALLA PROCEDURA NEGOZIATA SOTTO SOGLIA PER L'AFFIDAMENTO DELLA FORNITURA DI PRODOTTI MONOUSO PER L'INCONTINENZA  E LINEA IGIENE DI ANZIANI OSPITI DELLA CRA", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-06T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@18968808", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-23T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO PUBBLICO PER LA PRESENTAZIONE DI MANIFESTAZIONE DI INTERESSE A ESSERE INVITATI ALLA PROCEDURA NEGOZIATA SOTTO SOGLIA PER L'AFFIDAMENTO DELLA FORNITURA DI PRODOTTI MONOUSO PER L'INCONTINENZA  E LINEA IGIENE DI ANZIANI OSPITI DELLA CRA", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@18434156", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-10T00:00:00+01:00", 
@@ -787,33 +816,4 @@
       "review_state": "published", 
       "scadenza_bando": "2026-10-07T07:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "COMUNE DI CORTE BRUGNATELLA - LAVORI DI \u201cCOMPLETAMENTO DELLE STRUTTURE SPORTIVE E  REALIZZAZIONE DI BIKE PARK\u201d - STRATEGIE AREE INTERNE POTENZIAMENTO DEI SERVIZI E DELLE  INFRASTRUTTURE SOCIALI DI COMUNITA\u2019 (EX PNRR M5 1.1.1), CUP G68E22000110006", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17015361", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-09-21T00:00:00+02:00", 
-      "Description": "BANDO REVOCATO - AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMENTI SANITARI - D.LGS. 81/2008 E SS.MM.II. PER L\u2019UNIONE E I COMUNI DI LOIANO, MONGHIDORO, MONTERENZIO, OZZANO DELL\u2019EMILIA E PIANORO \u2013 AVVISO MANIFESTAZIONE DI INTERESSE", 
-      "Subject": [], 
-      "Title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMENTI SANITARI - D.LGS. 81/2008 E SS.MM.II. PER L\u2019UNIONE E I COMUNI DI LOIANO, MONGHIDORO, MONTERENZIO, OZZANO DELL\u2019EMILIA E PIANORO", 
-      "UID": "a3116f259c04487bb50bfdc946327aa5", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "BANDO REVOCATO - AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAMENTI SANITARI - D.LGS. 81/2008 E SS.MM.II. PER L\u2019UNIONE E I COMUNI DI LOIANO, MONGHIDORO, MONTERENZIO, OZZANO DELL\u2019EMILIA E PIANORO \u2013 AVVISO MANIFESTAZIONE DI INTERESSE", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-09-20T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@17015361", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-10-06T10:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AFFIDAMENTO DEL SERVIZIO DI  MEDICO COMPETENTE ED EFFETTUAZIONE DEGLI ACCERTAM
+      "title": "COMUNE DI CORTE BRUGNATELLA - LAVORI DI \u201cCOMPLETAMENTO DELLE STRUTTURE SPORTIVE E  REALIZZAZIONE DI BIKE PARK\u201d - STRATEGIE AREE INTERNE POTENZIAME

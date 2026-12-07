@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=43250", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=43350", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -150,6 +150,35 @@
       "scadenza_bando": "2027-01-21T07:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "procedura negoziata ai sensi dell\u201950 co 1 lett e) Codice Contratti Pubblici per l\u2019affidamento, tramite RDO Intercent-ER, del servizio Disaster Recovery Plan di durata 24 mesi occorrente al presidio ospedaliero Arcispedale Santa Maria Nuova dell\u2019Azien", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18971190", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-07T00:00:00+01:00", 
+      "Description": "APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
+      "Subject": [], 
+      "Title": "GARA EUROPEA A PROCEDURA APERTA PER L\u2019APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
+      "UID": "b5936fa1996d4057b2d764a4dca713e2", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-06T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@18971190", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-20T09:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "GARA EUROPEA A PROCEDURA APERTA PER L\u2019APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -922,27 +951,4 @@
       ], 
       "description": "Affidamento del servizio a somministrazione di ritiro, trasporto e smaltimento rifiuti radioattivi e sorgenti radioattive sigillate e intervento per svuotamento e lavaggio fossa Imhoff di durata sessennale per l'Azienda USL di Reggio Emilia IRCCS - Pos.5/122-2026", 
       "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-16T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18701068", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-30T17:30:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Affidamento del servizio a somministrazione di ritiro, trasporto e smaltimento rifiuti radioattivi e sorgenti radioattive sigillate e intervento per svuotamento e lavaggio fossa Imhoff - Pos.5/122-2026", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18845173", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-30T00:00:00+01:00", 
-      "Description": "AFFIDAMENTO DEL SERVIZIO INFORMATICO DI ASSISTENZA TECNICA, MANUTENZIONE, HELP DESK, PRESIDIO E SUPPORTO SISTEMISTICO PER IL SIA - SISTEMI INFORMATIVI ASSOCIATI DEL NUOVO CIRCONDARIO IMOLESE PER IL PERIODO 01/02/2027 - 31/01/2030", 
-      "Subject": [], 
-      "Title": "SERVIZIO ASSISTENZA TECNICA-SUPPORTO SISTEMISTICO SERVIZI INFORMATICI", 
-      "UID": "c93b3b9d4ffe4cf18be16ef4aaf1e2f3", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state":
+      "effective": "2026-11-16T23:00:00+00:00
