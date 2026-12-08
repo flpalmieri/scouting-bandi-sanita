@@ -5,28 +5,316 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>331</afs:totRecord>
+<afs:totRecord>321</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1038507&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T18:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1131134&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T18:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>06/11/2026</pubDate>
-	<description>LAVORI DI EFFICIENTAMENTO ENERGETICO DELL&#39;EDIFICIO ADIBITO A COMANDO DELLA COMPAGNIA DEI CARABINIERI&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[LAVORI DI EFFICIENTAMENTO ENERGETICO DELL'EDIFICIO ADIBITO A COMANDO DELLA COMPAGNIA DEI CARABINIERI]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-07%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1038507" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<pubDate>03/12/2026</pubDate>
+	<description>Lavori urgenti di manutenzione ordinaria (impermeabilizzazione dei marciapiedi esterni e tinteggiatura dei servizi igienici) presso i locali comunali adibiti ad anfiteatro comunale, biblioteca e ludoteca del Comune di Budoni&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Lavori urgenti di manutenzione ordinaria (impermeabilizzazione dei marciapiedi esterni e tinteggiatura dei servizi igienici) presso i locali comunali adibiti ad anfiteatro comunale, biblioteca e ludoteca del Comune di Budoni]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI OTTANA]]></afs:DenominazioneEnte>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI BUDONI]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[49.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T18:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1131134]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Lavori urgenti di manutenzione ordinaria (impermeabilizzazione dei marciapiedi esterni e tinteggiatura dei servizi igienici) presso i locali comunali adibiti ad anfiteatro comunale, biblioteca e ludoteca del Comune di Budoni]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T17:07:40]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45261920-9 - Lavori di manutenzione di tetti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T17:54:52]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=916460&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T22:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>23/11/2026</pubDate>
+	<description>SERVIZI DI ARCHITETTURA E INGEGNERIA (PROGETTO ESECUTIVO, COORDINAMENTO DELLA SICUREZZA, DIREZIONE E CONTABILIT&#192; DEI LAVORI, REDAZIONE CRE) nell&#39;ambito della Legge regionale 21 novembre 2024, n. 18, art. 5 comma 9 - Interventi di manutenzione della viabilit&#224; rurale - &quot;Contributo straordinario per la manutenzione della viabilit&#224; rurale sulle strade Sa Pria - Su Monte e Sa Badia - Nuraghe Corvos&quot;&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZI DI ARCHITETTURA E INGEGNERIA (PROGETTO ESECUTIVO, COORDINAMENTO DELLA SICUREZZA, DIREZIONE E CONTABILITÀ DEI LAVORI, REDAZIONE CRE) nell'ambito della Legge regionale 21 novembre 2024, n. 18, art. 5 comma 9 - Interventi di manutenzione della viabilità rurale - "Contributo straordinario per la manutenzione della viabilità rurale sulle strade Sa Pria - Su Monte e Sa Badia - Nuraghe Corvos"]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI FLORINAS]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI FLORINAS]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[906.383,47]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDAC726145]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[33.249,47]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T22:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[916460]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[SERVIZI DI ARCHITETTURA E INGEGNERIA - Interventi di manutenzione della viabilità rurale - "Contributo straordinario per la manutenzione della viabilità rurale sulle strade Sa Pria - Su Monte e Sa Badia - Nuraghe Corvos"]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T09:27:09]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71330000-0 - Vari servizi di ingegneria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T15:43:23]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=960651&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>27/11/2026</pubDate>
+	<description>06_DF-e1. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIET&#192; DELL&#39;AZIENDA  REGIONALE PER L&#39;EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT&#39;ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIET&#192; DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Demuro)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[06_DF-e1. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIETÀ DELL'AZIENDA  REGIONALE PER L'EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT'ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIETÀ DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Demuro)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[124.748,53]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[960651]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[06_DF-e1 Affidamento Progettazione in unico livello esecutivo e Direzione dei Lavori facciate esterne Del Favero – Demuro]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-28T12:15:49]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T11:59:09]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=960707&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>27/11/2026</pubDate>
+	<description>08_DF-e3. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIET&#192; DELL&#39;AZIENDA  REGIONALE PER L&#39;EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT&#39;ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIET&#192; DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Silesu)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004.&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[08_DF-e3. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIETÀ DELL'AZIENDA  REGIONALE PER L'EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT'ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIETÀ DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Silesu)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004.]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[124.748,53]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[960707]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[08_DF-e3 Affidamento Progettazione in unico livello esecutivo e Direzione dei Lavori facciate esterne Del Favero – Silesu]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-08T13:44:12]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T12:10:01]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=960789&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>27/11/2026</pubDate>
+	<description>07_DF-e2. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIET&#192; DELL&#39;AZIENDA  REGIONALE PER L&#39;EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT&#39;ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIET&#192; DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Falchi)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[07_DF-e2. Procedura per l’affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs. 36/2023 dei servizi di ingegneria e architettura di progettazione in unico livello esecutivo e la Direzione dei Lavori degli “INTERVENTI DI MANUTENZIONE DEGLI IMMOBILI ERP DI PROPRIETÀ DELL'AZIENDA  REGIONALE PER L'EDILIZIA ABITATIVA (AREA) - INTERVENTI DI RIQUALIFICAZIONE STRUTTURALE E SOCIALE DEL QUARTIERE SANT'ELIA A CAGLIARI E DEI RELATIVI COMPLESSI EDILIZI DI PROPRIETÀ DI AREA - FASE I - ACCORDO PER LO SVILUPPO E LA COESIONE - DELIBERA CIPESS N. 5/2025 - FONDO DI ROTAZIONE EX ART. 5 L. N. 183/1987 - INTERVENTO DI MANUTENZIONE STRAORDINARIA DI RIQUALIFICAZIONE DELLE FACCIATE E SOSTITUZIONE DEGLI INFISSI (facciate esterne Del Favero – Falchi)” - CUP MASTER J72D24000030006 - CUP DERIVATO J82D25000170004]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[79.580,48]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[960789]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[07_DF-e2 Affidamento Progettazione in unico livello esecutivo e Direzione dei Lavori facciate esterne Del Favero – Falchi]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-30T11:54:43]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T12:16:18]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1117887&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>01/12/2026</pubDate>
+	<description>Affidamento del servizio di pulizia, carico e trasporto, con mezzi meccanici, di materiali da cantiere nell’ambito di “lavori di realizzazione di un’area parco e interventi di forestazione urbana presso un’area prossima alla scuola Santa Maria” – Intervento 5”&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento del servizio di pulizia, carico e trasporto, con mezzi meccanici, di materiali da cantiere nell’ambito di “lavori di realizzazione di un’area parco e interventi di forestazione urbana presso un’area prossima alla scuola Santa Maria” – Intervento 5”]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLBIA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[si]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[33.707,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1117887]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-05T09:07:07]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90512000-9 - Servizi di trasporto di rifiuti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T13:25:11]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1127522&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>03/12/2026</pubDate>
+	<description>PROGETTO BENESSERE FAMIGLIA – SERVIZIO EDUCATIVO TERRITORIALE DAL 14/12/2026 AL 14/02/2027 PER IL COMUNE DI SANT’ANTIOCO AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[PROGETTO BENESSERE FAMIGLIA – SERVIZIO EDUCATIVO TERRITORIALE DAL 14/12/2026 AL 14/02/2027 PER IL COMUNE DI SANT’ANTIOCO AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI SANT ANTIOCO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[20.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1127522]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-07T14:49:59]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[85320000-8 - Servizi sociali]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T12:41:19]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1130770&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T07:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>03/12/2026</pubDate>
+	<description>Servizio per la caratterizzazione ed eventuale analisi di rischio/eventuali primi interventi di MISE delle aree di Via Rockefeller&lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Servizio per la caratterizzazione ed eventuale analisi di rischio/eventuali primi interventi di MISE delle aree di Via Rockefeller]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI ORISTANO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[20.080,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-09T07:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1130770]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[PROGETTAZIONE CARATTERIZZAZIONE VIA ROCKEFELLER]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-04T20:38:08]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90732000-7 - Servizi connessi all'inquinamento del suolo]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T18:01:52]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1096824&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>25/11/2026</pubDate>
+	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; SERVIZIO DI PRELEVAMENTO, CUSTODIA, RICOVERO E CURA DEI CANI ABBANDONATI O RANDAGI CATTURATI NEL TERRITORIO DELL’UNIONE DEI COMUNI DEL GERREI&lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> SERVIZIO DI PRELEVAMENTO, CUSTODIA, RICOVERO E CURA DEI CANI ABBANDONATI O RANDAGI CATTURATI NEL TERRITORIO DELL’UNIONE DEI COMUNI DEL GERREI]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-08%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1096824" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[UNIONE COMUNI DEL GERREI]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[UNIONE COMUNI DEL GERREI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[120.967,74]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-09T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDF5C96B2E]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1038507]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1096824]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -34,381 +322,14 @@
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[LAVORI DI EFFICIENTAMENTO ENERGETICO DELL'EDIFICIO ADIBITO A COMANDO DELLA COMPAGNIA DEI CARABINIERI]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[AFFIDAMENTO SERVIZIO CURA CANI RANDAGI]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-07T17:26:18]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45454000-4 - Lavori di ristrutturazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-06T11:32:56]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1121073&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T18:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/12/2026</pubDate>
-	<description>Affidamento del servizio di manutenzione straordinaria di riqualificazione vegetazionale e rimozione di infestanti in alcune aree standard del Comune di Olbia.
-Richiesta preventivo ai sensi dell’art. 50 comma 1 lettera b) del D. Lgs. 31 marzo 2023, n. 36.&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento del servizio di manutenzione straordinaria di riqualificazione vegetazionale e rimozione di infestanti in alcune aree standard del Comune di Olbia.
-Richiesta preventivo ai sensi dell’art. 50 comma 1 lettera b) del D. Lgs. 31 marzo 2023, n. 36.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLBIA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1121073]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento del servizio di manutenzione straordinaria di riqualificazione vegetazionale e rimozione di infestanti in alcune aree standard del Comune di Olbia.]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T16:33:21]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[77310000-6 - Servizi di piantagione e manutenzione di zone verdi]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T09:24:01]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1131121&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T18:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>04/12/2026</pubDate>
-	<description>Fornitura e installazione materiale elettrico e wallbox.&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura e installazione materiale elettrico e wallbox.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI VILLASOR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[6.573,90]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1131121]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura e installazione materiale elettrico e wallbox Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T17:11:12]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[50710000-5 - Servizi di riparazione e manutenzione di impianti elettrici e meccanici di edifici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T10:14:36]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1114630&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T20:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Servizio assicurazione infortuni per il Comune di Monti (3 anni)&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizio assicurazione infortuni per il Comune di Monti (3 anni)]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI MONTI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[2.970,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T20:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1114630]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T09:09:56]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[66512000-2 - Servizi di assicurazione contro infortuni e malattie]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T18:09:21]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1128228&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T20:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>03/12/2026</pubDate>
-	<description>AFFIDAMENTO DIRETTO FINALIZZATO ALLA SOTTOSCRIZIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE NELL&#39;AMBITO DEL QUALE ATTIVARE CONTRATTI ATTUATIVI DI SERVIZIO DI STIMA DI VALORE LOCATIVO DI LOCALI AD USO NON ABITATIVO DI PROPRIET&#192; AREA E/O IN GESTIONE AL SERVIZIO AMMINISTRATIVO DI SASSARI.&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AFFIDAMENTO DIRETTO FINALIZZATO ALLA SOTTOSCRIZIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE NELL'AMBITO DEL QUALE ATTIVARE CONTRATTI ATTUATIVI DI SERVIZIO DI STIMA DI VALORE LOCATIVO DI LOCALI AD USO NON ABITATIVO DI PROPRIETÀ AREA E/O IN GESTIONE AL SERVIZIO AMMINISTRATIVO DI SASSARI.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[15.762,92]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T20:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1128228]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T15:48:35]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T12:55:12]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1113198&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T22:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>01/12/2026</pubDate>
-	<description>AFFIDAMENTO SERVIZIO DI CANILE - PERIODO 01.01.2027/ 20.07.2027&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AFFIDAMENTO SERVIZIO DI CANILE - PERIODO 01.01.2027/ 20.07.2027]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI MARRUBIU]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[59.547,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T22:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1113198]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T13:17:23]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-08T15:51:50]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[98380000-0 - Servizi di canile]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T13:17:23]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T08:27:04]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1111665&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T23:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Prat.819-3-“MANUTENZIONE STRAORDINARIA AUDITORIUM II INTERVENTOSOSTITUZIONE CILLER”. Affidamento S.I.A. per: “progettazione esecutiva, direzione lavori, coordinamento sicurezza”.&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Prat.819-3-“MANUTENZIONE STRAORDINARIA AUDITORIUM II INTERVENTOSOSTITUZIONE CILLER”. Affidamento S.I.A. per: “progettazione esecutiva, direzione lavori, coordinamento sicurezza”.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI ARZACHENA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[37.678,23]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T23:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1111665]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PRAT.819-3-S.I.A. PER “MANUTENZIONE STRAORDINARIA AUDITORIUM II INTERVENTOSOSTITUZIONE CILLER”]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T09:08:53]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71240000-2 - Servizi architettonici, di ingegneria e pianificazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:52:26]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1120046&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/12/2026</pubDate>
-	<description>Servizio di assistenza alle piattaforme tecnologiche RILeVA e Nuoro Cittadinanza attiva&lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizio di assistenza alle piattaforme tecnologiche RILeVA e Nuoro Cittadinanza attiva]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI NUORO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[10.200,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1120046]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Assistenza tecnica piattaforme RIleVA e Nuoro cittadinanza attiva]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-07T11:36:11]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T10:06:51]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1124488&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/12/2026</pubDate>
-	<description>SERVIZIO DI SUPPORTO ALL’UFFICIO UNICO DI PROGETTO PER L’ATTUAZIONE DEL PROGETTO DI SVILUPPO TERRITORIALE DELL’UNIONE PER MESI 12. &lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[SERVIZIO DI SUPPORTO ALL’UFFICIO UNICO DI PROGETTO PER L’ATTUAZIONE DEL PROGETTO DI SVILUPPO TERRITORIALE DELL’UNIONE PER MESI 12. ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[UNIONE DEI COMUNI I NURAGHI DI MONTE IDDA E FANARIS]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[97.200,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1124488]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T16:34:57]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71335000-5 - Studi di ingegneria]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T16:34:57]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1128177&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>03/12/2026</pubDate>
-	<description>Manutenzione straordinaria varie vie dell’abitato di Soleminis - Miglioramento della viabilit&#224;” &lt;strong&gt;Scadenza : 07/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Manutenzione straordinaria varie vie dell’abitato di Soleminis - Miglioramento della viabilità” ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SOLEMINIS]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[17.287,56]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-07T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1128177]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T13:42:04]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71251000-2 - Servizi architettonici e di misurazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T13:12:12]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1085407&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
-	<description>Museo d’Arte Contemporanea e Itinerari Archeologici triennio 2027/2029&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Museo d’Arte Contemporanea e Itinerari Archeologici triennio 2027/2029]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI BUDDUSO']]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[99.870,87]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-08T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDFC01DD1D]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1085407]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Museo d’Arte Contemporanea e Itinerari Archeologici triennio 2027/2029]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T09:36:44]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[92520000-2 - Servizi di musei, di salvaguardia di siti ed edifici storici e servizi affini]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T21:15:07]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1101324&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-08T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
-	<description>ALL&#39;ACCORDO QUADRO FINALIZZATO ALLA FORNITURA QUADRIENNALE DI MATERIALE PER LAVORI EDILI NECESSARIO PER LA MANUTENZIONE ORDINARIA E STRAORDINARIA IMMOBILI COMUNALI&lt;strong&gt;Scadenza : 08/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ALL'ACCORDO QUADRO FINALIZZATO ALLA FORNITURA QUADRIENNALE DI MATERIALE PER LAVORI EDILI NECESSARIO PER LA MANUTENZIONE ORDINARIA E STRAORDINARIA IMMOBILI COMUNALI]]>  </afs:Oggetto>
-    <afs:
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1116405&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_P

@@ -1,5 +1,5 @@
 {
-  "eseguito_il": "2026-12-07T16:41:45+00:00",
+  "eseguito_il": "2026-12-08T16:15:58+00:00",
   "fonti": {
     "ted": {
       "esito": "ok",
@@ -23,7 +23,7 @@
     },
     "plone": {
       "esito": "ok",
-      "pertinenti": 7
+      "pertinenti": 6
     },
     "centrale_acquisti": {
       "esito": "ok",
@@ -52,9 +52,10 @@
   },
   "errori": [
     "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))",
-    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7a279352d040>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
-    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7a279352c950>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))"
+    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7549a178d8e0>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7549a178f0e0>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "maggioli: SUA-RB: SUA-RB bandi: HTTPSConnectionPool(host='www.sua-rb.it', port=443): Max retries exceeded with url: /PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/listAllBandi.action&currentFrame=7&model.stato=1&model.iDisplayLength=100 (Caused by ResponseError('too many 502 error responses')); SUA-RB avvisi: HTTPSConnectionPool(host='www.sua-rb.it', port=443): Max retries exceeded with url: /PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/listAllAvvisi.action&currentFrame=7&model.stato=1&model.iDisplayLength=100 (Caused by ResponseError('too many 502 error responses'))"
   ],
-  "nuove_opportunita": 5,
+  "nuove_opportunita": 0,
   "totale": 178
 }

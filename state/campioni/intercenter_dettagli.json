@@ -238,27 +238,5 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18844385",
-  "title": "LICENZE TRENDMICRO AUSL MODENA",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "215.999,99 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-07T17:00:00+00:00",
-  "pubdate": "2026-11-27T08:24:50+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE02DE661A",
-    "lotto": "1",
-    "descrizione": "Licenza per il Sistema ANTISPAM TRENDMICRO per il periodo 01/01/2027 – 31/12/2029"
-   }
-  ]
  }
 ]

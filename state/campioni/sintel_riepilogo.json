@@ -3,7 +3,7 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 323
+  "righe_lette": 312
  },
  "lombardia_ambito_4": {
   "righe_prima_pagina": 80,
@@ -18,10 +18,10 @@
   "righe_lette": 27
  },
  "lombardia_ambito_7": {
-  "righe_prima_pagina": 87,
+  "righe_prima_pagina": 86,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 87
+  "righe_lette": 86
  },
  "lombardia_ambito_8": {
   "righe_prima_pagina": 29,
@@ -30,10 +30,10 @@
   "righe_lette": 29
  },
  "lombardia_ambito_9": {
-  "righe_prima_pagina": 27,
+  "righe_prima_pagina": 26,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 27
+  "righe_lette": 26
  },
  "lombardia_ambito_11": {
   "righe_prima_pagina": 21,
@@ -42,7 +42,7 @@
   "righe_lette": 21
  },
  "lombardia": {
-  "righe_lette": 594,
+  "righe_lette": 581,
   "enti_sanitari": {
    "ASST DEI SETTE LAGHI": 16,
    "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA": 15,
@@ -85,15 +85,14 @@
    "ATS DI BERGAMO": 1,
    "ISTITUTO ZOOPROFILATTICO SPERIMENTALE DELLA LOMBARDIA E DELL'EMILIA ROMAGNA \"BRUNO UBERTINI\"": 1
   },
-  "procedure_altri_enti": 388,
+  "procedure_altri_enti": 375,
   "altri_enti": {
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 20,
    "COMUNE DI MILANO": 20,
    "ERSAF - ENTE REGIONALE PER I SERVIZI ALL'AGRICOLTURA E ALLE FORESTE": 9,
    "PROVINCIA DI BERGAMO": 9,
    "UNIVERSITA' DEGLI STUDI DI BRESCIA": 9,
-   "COMUNE DI RHO": 7,
-   "COMUNE DI PONTE DI LEGNO": 6,
+   "COMUNE DI RHO": 6,
    "COMUNE DI BUCCINASCO": 5,
    "COMUNE DI CARUGATE": 5,
    "MILANO RISTORAZIONE S.P.A.": 5,
@@ -107,17 +106,16 @@
    "COMUNE DI CERNUSCO SUL NAVIGLIO": 4,
    "COMUNE DI INVERUNO": 4,
    "COMUNE DI LOMAZZO": 4,
-   "COMUNE DI MONZA": 4,
    "COMUNE DI PAVIA": 4,
    "COMUNE DI VIMODRONE": 4,
    "ISTITUTO REGIONALE PER IL SUPPORTO ALLE POLITICHE DELLA LOMBARDIA (POLIS-LOMBARDIA)": 4,
    "SOCIETÀ PER L'ECOLOGIA E L'AMBIENTE SPA": 4,
    "CITTÀ DI SESTO SAN GIOVANNI": 3,
    "CITTÀ METROPOLITANA DI MILANO": 3,
-   "COMUNE DI CALVIGNASCO": 3,
    "COMUNE DI CODOGNO": 3,
    "COMUNE DI CORTENO GOLGI": 3,
    "COMUNE DI LAINATE": 3,
+   "COMUNE DI MONZA": 3,
    "COMUNE DI MORNAGO": 3,
    "COMUNE DI VERTEMATE CON MINOPRIO": 3,
    "COMUNE DI VIGEVANO": 3,
@@ -128,6 +126,7 @@
    "COMUNE DI BERGAMO": 2,
    "COMUNE DI BONATE SOTTO": 2,
    "COMUNE DI BUSTO ARSIZIO": 2,
+   "COMUNE DI CALVIGNASCO": 2,
    "COMUNE DI CANT¿": 2,
    "COMUNE DI CASSANO D'ADDA": 2,
    "COMUNE DI CASSANO MAGNAGO": 2,
@@ -139,7 +138,6 @@
    "COMUNE DI MALONNO": 2,
    "COMUNE DI MANERBIO": 2,
    "COMUNE DI NOVATE MILANESE": 2,
-   "COMUNE DI PIOLTELLO": 2,
    "COMUNE DI REZZATO": 2,
    "COMUNE DI SAMARATE": 2,
    "COMUNE DI SARONNO": 2,
@@ -181,7 +179,6 @@
    "COMUNE DI BUSSERO": 1,
    "COMUNE DI CALUSCO D'ADDA": 1,
    "COMUNE DI CAMPARADA": 1,
-   "COMUNE DI CANONICA D'ADDA": 1,
    "COMUNE DI CANTELLO": 1,
    "COMUNE DI CARATE BRIANZA": 1,
    "COMUNE DI CARAVAGGIO": 1,
@@ -212,7 +209,6 @@
    "COMUNE DI GIUSSANO": 1,
    "COMUNE DI GODIASCO SALICE TERME": 1,
    "COMUNE DI GORGONZOLA": 1,
-   "COMUNE DI GORLA MINORE": 1,
    "COMUNE DI GROPELLO CAIROLI": 1,
    "COMUNE DI GUSSAGO": 1,
    "COMUNE DI GUSSOLA": 1,
@@ -227,7 +223,6 @@
    "COMUNE DI MANTOVA": 1,
    "COMUNE DI MARTINENGO": 1,
    "COMUNE DI MAZZO DI VALTELLINA": 1,
-   "COMUNE DI MEDA": 1,
    "COMUNE DI MEDOLE": 1,
    "COMUNE DI MELETI": 1,
    "COMUNE DI MELZO": 1,
@@ -243,6 +238,7 @@
    "COMUNE DI PANDINO": 1,
    "COMUNE DI PANTIGLIATE": 1,
    "COMUNE DI PASSIRANO": 1,
+   "COMUNE DI PIOLTELLO": 1,
    "COMUNE DI PONTOGLIO": 1,
    "COMUNE DI PREGNANA MILANESE": 1,
    "COMUNE DI ROBECCHETTO CON INDUNO": 1,
@@ -314,12 +310,12 @@
   ]
  },
  "veneto": {
-  "righe_prima_pagina": 166,
+  "righe_prima_pagina": 165,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 166,
+  "righe_lette": 165,
   "enti_sanitari": {
-   "AZIENDA OSPEDALE-UNIVERSITÀ PADOVA": 28,
+   "AZIENDA OSPEDALE-UNIVERSITÀ PADOVA": 27,
    "AZIENDA ULSS N. 3 SERENISSIMA": 20,
    "AZIENDA OSPEDALIERA UNIVERSITARIA INTEGRATA DI VERONA": 17,
    "AZIENDA ULSS N. 8 BERICA": 13,
@@ -367,18 +363,18 @@
   ]
  },
  "piemonte": {
-  "righe_prima_pagina": 115,
+  "righe_prima_pagina": 112,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 115,
+  "righe_lette": 112,
   "enti_sanitari": {
-   "A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO": 18,
-   "AZIENDA OSPEDALIERA NOVARA": 7,
+   "A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO": 17,
    "A.O. ORDINE MAURIZIANO TORINO": 6,
-   "ASL TO 4": 6,
+   "AZIENDA OSPEDALIERA NOVARA": 6,
    "AZIENDA SANITARIA LOCALE ASTI - ASL AT": 6,
    "ASL CN1": 5,
    "ASL NO DI NOVARA": 5,
+   "ASL TO 4": 5,
    "ASL TO3": 5,
    "AZIENDA OSPEDALIERA SS. ANTONIO E BIAGIO E C ARRIGO": 5,
    "AZIENDA SANITARIA LOCALE DI VERCELLI": 5,
@@ -433,9 +429,10 @@
   "procedure_altri_enti": 13,
   "altri_enti": {
    "COMUNE DI ARENZANO": 5,
-   "PROVINCIA DI SAVONA": 3,
    "INFRASTRUTTURE RECUPERO ENERGIA AGENZIA REGIONALE LIGURE - I.R.E. S.P.A.": 2,
+   "PROVINCIA DI SAVONA": 2,
    "ARTE SAVONA": 1,
+   "COMUNE DI COGOLETO": 1,
    "COMUNE DI RECCO": 1,
    "COMUNE SANTA MARGHERITA LIGURE": 1
   },
