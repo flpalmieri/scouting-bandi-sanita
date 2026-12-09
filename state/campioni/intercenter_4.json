@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19016310", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-09T00:00:00+01:00", 
+      "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D. LGS 36/2023, PROPEDEUTICA ALL\u2019AVVIO DI UNA PROCEDURA D\u2019APPALTO PER L\u2019AFFIDAMENTO DELLA FORNITURA DI SISTEMI PER L\u2019ESECUZIONE DI INDAGINI SU MARCATORI MOLECOLARI PREDITTIVI E DIAGNOSTICI DELLE PATOLOGIE ONCOLOGICHE COMPRENSIVO DI STRUMENTAZIONI, REAGENTI E CONSUMABILI PER IL LABORATORIO DI RIFERIMENTO DEL CENTRO SERVIZI DI PIEVESESTINA.", 
+      "Subject": [], 
+      "Title": "SISTEMI PER L\u2019ESECUZIONE DI INDAGINI SU MARCATORI MOLECOLARI PREDITTIVI E DIAGNOSTICI DELLE PATOLOGIE ONCOLOGICHE", 
+      "UID": "d66e18ea766a4df583c52bd5c1d3ac23", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D. LGS 36/2023, PROPEDEUTICA ALL\u2019AVVIO DI UNA PROCEDURA D\u2019APPALTO PER L\u2019AFFIDAMENTO DELLA FORNITURA DI SISTEMI PER L\u2019ESECUZIONE DI INDAGINI SU MARCATORI MOLECOLARI PREDITTIVI E DIAGNOSTICI DELLE PATOLOGIE ONCOLOGICHE COMPRENSIVO DI STRUMENTAZIONI, REAGENTI E CONSUMABILI PER IL LABORATORIO DI RIFERIMENTO DEL CENTRO SERVIZI DI PIEVESESTINA.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-08T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19016310", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-02T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SISTEMI PER L\u2019ESECUZIONE DI INDAGINI SU MARCATORI MOLECOLARI PREDITTIVI E DIAGNOSTICI DELLE PATOLOGIE ONCOLOGICHE", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18989730", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-02T00:00:00+01:00", 
@@ -588,18 +617,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18839244", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18839244", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-24T00:00:00+01:00", 
       "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER LA VERIFICA DI BENI INFUNGIBILI (ART. 77 D.LGS. 36/2023) per la fornitura di SISTEMI PROTESICI PER LA CHIRURGIA DI REVISIONE PROTESICA DEL GINOCCHIO", 
       "Subject": [], 
       "Title": "SISTEMI PROTESICI PER LA CHIRURGIA DI REVISIONE PROTESICA DEL GINOCCHIO", 
-      "UID": "67bc82455a0a4c70a4223219037e6f2f", 
+      "UID": "361bca5b4e9740628dfa9100e4be0bf4", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER LA VERIFICA DI BENI INFUNGIBILI (ART. 77 D.LGS. 36/2023) per la fornitura di SISTEMI PROTESICI PER LA CHIRURGIA DI REVISIONE PROTESICA DEL GINOCCHIO", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -941,43 +970,4 @@
       "Date": "2026-10-22T23:00:00+01:00", 
       "Description": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLULARI, OCCORRENTE ALL\u2019IRCCS - ISTITUTO DELLE SCIENZE NEUROLOGICHE DELL\u2019AZIENDA USL DI BOLOGNA", 
       "Subject": [], 
-      "Title": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLULARI", 
-      "UID": "bd2357020f094161acc844b5fb9f06ee", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLULARI, OCCORRENTE ALL\u2019IRCCS - ISTITUTO DELLE SCIENZE NEUROLOGICHE DELL\u2019AZIENDA USL DI BOLOGNA", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-22T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18043228", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-23T15:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLULARI", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@8617817", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-21T23:00:00+01:00", 
-      "Description": "AVVISO PUBBLICO PER ALIENAZIONE MEZZI DI PROPRIETA' DELL'ENTE DI GESTIONE PER I PARCHI E LA BIODIVERSITA' - DELTA DEL PO", 
-      "Subject": [], 
-      "Title": "AVVISO PUBBLICO PER ALIENAZIONE MEZZI DI PROPRIETA' DELL'ENTE DI GESTIONE PER I PARCHI E LA BIODIVERSITA' - DELTA DEL PO", 
-      "UID": "106d93770fb449a19ee88e5cd9bdc19d", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "AVVISO PUBBLICO PER ALIENAZIONE MEZZI DI PROPRIETA' DELL'ENTE DI GESTIONE PER I PARCHI E LA BIODIVERSITA' - DELTA DEL PO", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      
+      "Title": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLUL

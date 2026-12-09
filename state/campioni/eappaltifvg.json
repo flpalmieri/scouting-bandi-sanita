@@ -1,78 +1,6 @@
 {
- "totale_dichiarato": 71,
+ "totale_dichiarato": 67,
  "righe": [
-  {
-   "procedura": "Affidamento diretto",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Servizio di welfare aziendale, mediante fornitura di carte prepagate, in favore del personale dell’Azienda sanitaria Friuli Occidentale afferente alla Pianta Organica Aggiuntiva a cui si applica il contratto del Comparto Unico del Friuli Venezia Giulia",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 10:00",
-   "id": "26386"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA TERRITORIALE PER L'EDILIZIA RESIDENZIALE DI UDINE",
-   "protocollo": "",
-   "titolo": "2026_Servizio call center",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26159"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8520 - Fornitura di codici a catalogo per l’evoluzione e manutenzione per 36 mesi della piattaforma di bilanciamento in uso ad Insiel",
-   "tipologia": "Forniture",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26186"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRO004 - Fornitura di Protesi Maxillo Facciali",
-   "tipologia": "Forniture",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26060"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNITA' RIVIERA FRIULANA",
-   "protocollo": "",
-   "titolo": "AFFIDAMENTO DEL SERVIZIO EDUICATIVO PER I CENTRI ESTIVI DEL COMUNE DI LIGNANO SABBIADORO TRIENNIO 2027-2028-2029",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26241"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
-   "protocollo": "",
-   "titolo": "FC26SER033 | Co-progettazione per la messa a disposizione di autoemoteche e la gestione integrata delle attività connesse, favorendo la promozione del dono, l'accoglienza dei donatori ed il potenziamento delle raccolte di sangue",
-   "tipologia": "Servizi",
-   "scadenza": "09/12/2026 12:00",
-   "id": "26290"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26175"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
-   "protocollo": "",
-   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
-   "tipologia": "Servizi",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26237"
-  },
   {
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
@@ -99,6 +27,24 @@
    "tipologia": "Servizi",
    "scadenza": "10/12/2026 12:00",
    "id": "26269"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
+   "tipologia": "Forniture",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26175"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
+   "protocollo": "",
+   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
+   "tipologia": "Servizi",
+   "scadenza": "10/12/2026 12:00",
+   "id": "26237"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -140,10 +86,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26281"
+   "id": "26280"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -167,10 +113,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26280"
+   "id": "26281"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -254,6 +200,15 @@
    "id": "26125"
   },
   {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "Comune di Gorizia",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26402"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
    "protocollo": "",
@@ -272,24 +227,6 @@
    "id": "26260"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Comune di Gorizia",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26402"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
-   "tipologia": "Forniture",
-   "scadenza": "23/12/2026 12:00",
-   "id": "26334"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -306,6 +243,15 @@
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
    "id": "26338"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
+   "tipologia": "Forniture",
+   "scadenza": "23/12/2026 12:00",
+   "id": "26334"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -381,24 +327,6 @@
   },
   {
    "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24227"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24957"
-  },
-  {
-   "procedura": "Procedura non europea",
    "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
    "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
@@ -414,6 +342,24 @@
    "tipologia": "Lavori",
    "scadenza": "31/12/2026 23:59",
    "id": "25341"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24227"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "protocollo": "",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24957"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -446,19 +392,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "22PRO001 - IMPIANTI COCLEARI",
+   "titolo": "21PRE021.1 - ANESTESIA 3",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26413"
+   "id": "26414"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "21PRE021.1 - ANESTESIA 3",
+   "titolo": "22PRO001 - IMPIANTI COCLEARI",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26414"
+   "id": "26413"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -515,6 +461,15 @@
    "id": "26367"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8503 - FORNITURA IN MODALITÀ SAAS DI UNA PIATTAFORMA PER LA GESTIONE DEI BENEFICI ECONOMICI E DEI SERVIZI AGLI STUDENTI UNIVERSITARI E DEGLI ITS DEL FRIULI VENEZIA GIULIA",
+   "tipologia": "Servizi",
+   "scadenza": "26/01/2027 12:00",
+   "id": "26398"
+  },
+  {
    "procedura": "Procedura non europea",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -522,6 +477,15 @@
    "tipologia": "Servizi",
    "scadenza": "26/01/2027 16:30",
    "id": "26417"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8582 - Servizi specialistici professionali, a consumo, per il supporto utente in soluzioni software del SIIR per un periodo di 48 mesi.",
+   "tipologia": "Servizi",
+   "scadenza": "28/01/2027 12:00",
+   "id": "26461"
   },
   {
    "procedura": "Altro",
@@ -579,24 +543,6 @@
   },
   {
    "procedura": "Altro",
-   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
-   "protocollo": "",
-   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "20672"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "COMUNE DI MERETO DI TOMBA",
-   "protocollo": "",
-   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "22095"
-  },
-  {
-   "procedura": "Altro",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
    "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
@@ -606,12 +552,30 @@
   },
   {
    "procedura": "Altro",
+   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "protocollo": "",
+   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "20672"
+  },
+  {
+   "procedura": "Altro",
    "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
    "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "20166"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "COMUNE DI MERETO DI TOMBA",
+   "protocollo": "",
+   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "22095"
   },
   {
    "procedura": "Altro",

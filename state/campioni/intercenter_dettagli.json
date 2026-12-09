@@ -22,6 +22,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135081",
+  "title": "AFFIDAMENTO DIRETTO DELLA FORNITURA DEL SERVIZIO DI MANUTENZIONE DEL SISTEMA DI TRACCIABILITA’ INFORMATICA DEL PROCESSO DI STERILIZZAZIONE DENOMINATA ITINERISTM INSTALLATO PRESSO LE CENTRALI DI STERILIZZAZIONE DEGLI AMBITI DI RIMINI E DI FORLI’ DELL’",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DELLA ROMAGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "35.000,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-31T09:00:00+00:00",
+  "pubdate": "2026-12-09T12:38:02+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18845173",
   "title": "SERVIZIO ASSISTENZA TECNICA-SUPPORTO SISTEMISTICO SERVIZI INFORMATICI",
   "type": "BANDO_GARA_PORTALE",
@@ -42,6 +58,38 @@
     "descrizione": "SERVIZIO INFORMATICO DI ASSISTENZA TECNICA, MANUTENZIONE, HELP DESK, PRESIDIO E SUPPORTO SISTEMISTICO"
    }
   ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18868032",
+  "title": "RINNOVO TRENDMICRO AOU",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.999,99 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-18T10:00:00+00:00",
+  "pubdate": "2026-12-09T15:47:51+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135313",
+  "title": "SOLVENTUM PER AOU",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.999,99 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-16T17:00:00+00:00",
+  "pubdate": "2026-12-09T13:24:25+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
  },
  {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017236",
@@ -80,6 +128,38 @@
     "descrizione": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE"
    }
   ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19136257",
+  "title": "AFFIDAMENTO DIRETTO PER L’ACQUISTO DI MODULI SOFTWARE DA INTEGRARE ALLA PIATTAFORMA MIM MAESTRO IN DOTAZIONE ALLA U.O DI FISICA SANITARIA DELL’IRCCS AZIENDA OSPEDALIERO - UNIVERSITARIA DI BOLOGNA POLICLINICO DI SANT’ORSOLA",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI BOLOGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "4.999,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-15T12:00:00+00:00",
+  "pubdate": "2026-12-09T14:37:40+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19014836",
+  "title": "SERVIZI SOFTWARE SVILUPPO, SUPPORTO, ASSISTENZA, HOSTING E MANUTENZIONE DEL SOFTWARE NEMPOS AΝΝΟ 2027",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ER.GO - AZIENDA REGIONALE PER IL DIRITTO AGLI STUDI SUPERIORI",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "18.665,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-15T11:00:00+00:00",
+  "pubdate": "2026-12-09T14:58:27+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
  },
  {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18888041",
@@ -168,7 +248,7 @@
   "title": "Assistenza Informatica 2026",
   "type": "BANDO_GARA_PORTALE",
   "ente_appaltante": null,
-  "stato_procedura": "Pubblicato",
+  "stato_procedura": "Presentazione Offerte/Risposte",
   "importo_appalto": "1.500,00 €",
   "procedura_gara": "Negoziata",
   "tipo_bando_gara": "Invito",
@@ -190,51 +270,13 @@
   "title": "INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLA RETE DATI E ELETTRICA DELL’AMPLIAMENTO ANNI ‘70 DEL MUNICIPIO",
   "type": "BANDO_GARA_PORTALE",
   "ente_appaltante": "COMUNE DI CALDERARA DI RENO",
-  "stato_procedura": "Pubblicato",
+  "stato_procedura": "Presentazione Offerte/Risposte",
   "importo_appalto": "118.309,00 €",
   "procedura_gara": "Affidamento Diretto",
   "tipo_bando_gara": "Invito",
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-10T10:00:00+00:00",
   "pubdate": "2026-12-07T10:35:11+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18887290",
-  "title": "Copia di PN per la fornitura in acquisto di moduli Hardware e Software sviluppati dalla ditta Philips per la RM Philips 3.0T di proprietàdell’IRCCS Azienda Ospedaliero - Universitaria di Bologna Policlinico  Sant’Orsola",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI BOLOGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "314.374,40 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-10T09:00:00+00:00",
-  "pubdate": "2026-11-27T11:19:13+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE05B13DD5",
-    "lotto": "1",
-    "descrizione": "FORNITURA  DI N.1 SISTEMA PER ADAPTIVE RADIOTHERAPY"
-   }
-  ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017536",
-  "title": "Richiesta di offerta per acquisizione di licenze software occorrenti alla Sc Clinica Ortopedica e Traumatologica  II  e alla SC Laboratorio Analisi del Movimento e valutazione funzionale protesi dell’Istituto Ortopedico Rizzoli",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "ISTITUTO ORTOPEDICO RIZZOLI ",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "7.300,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-09T11:00:00+00:00",
-  "pubdate": "2026-12-03T16:47:01+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []

@@ -1,4 +1,27 @@
 {
- "totale_dichiarato": 0,
- "voci": []
+ "totale_dichiarato": 2,
+ "voci": [
+  {
+   "ente": "U.O.C. PROVVEDITORATO - Ospedali Riuniti Villa Sofia Cervello",
+   "titolo": "Fornitura triennale di antisettici e disinfettanti 2° step per le Unità Operative dell'Azienda Ospedaliera Ospedali Riuniti Villa Sofia Cervellp - suddivisa in 3 lotti",
+   "tipologia": "Forniture",
+   "importo": "237.000,00 €",
+   "pubblicazione": "09/12/2026",
+   "scadenza": "15/01/2027 entro le 18:00",
+   "codice": "G08844",
+   "stato": "In corso",
+   "link": "https://appalti-villasofia-cervello.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G08844"
+  },
+  {
+   "ente": "U.O.C. PROVVEDITORATO - Ospedali Riuniti Villa Sofia Cervello",
+   "titolo": "Fornitura di una piattaforma integrata per la gestione dell'informazione clinica, la codifica semi-automatica delle doimissioni e l'analisi analitica della casistica ospedaliera",
+   "tipologia": "Forniture",
+   "importo": "345.000,00 €",
+   "pubblicazione": "09/12/2026",
+   "scadenza": "18/01/2027 entro le 13:00",
+   "codice": "G08927",
+   "stato": "In corso",
+   "link": "https://appalti-villasofia-cervello.maggiolicloud.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G08927"
+  }
+ ]
 }
