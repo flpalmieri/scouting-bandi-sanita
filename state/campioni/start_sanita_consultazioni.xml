@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>958</afs:totRecord>
+<afs:totRecord>959</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=627187&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T18:00:00]]></link>
@@ -38,7 +38,7 @@ I CPM SPIRALI PER USO PERIFERICO, PER USO NEURORADIOLOGICO COMPRESO FILTRI CAVAL
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T10:41:15.467]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T16:41:30.460]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T15:34:48]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -148,6 +148,41 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI UNA PIATTAFOR
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=636101&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-16T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>10/12/2026</pubDate>
+	
+	<description>
+Consultazione Preliminare di Mercato per fornitura Deflussore per Neuroradiologia  (RDA 8251 prot. 59434)&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Consultazione Preliminare di Mercato per fornitura Deflussore per Neuroradiologia  (RDA 8251 prot. 59434)]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[636101]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[CPM  per Deflussore Neuroradiologia  ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T14:31:42.110]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T14:31:42]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=628741&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-11T13:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>25/11/2026</pubDate>
@@ -178,7 +213,7 @@ Suture chirurgiche&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-04T11:33:58.623]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T16:36:32.550]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T14:34:34]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -210,10 +245,10 @@ AVVISO ESPLORATIVO DI MERCATO per l’affidamento della fornitura di Contenitori
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[Contenitori VACUBOX®” in Policarbonato]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-01T11:01:32.007]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T12:29:10.180]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T11:01:32]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -283,7 +318,7 @@ CPM PER Procedura negoziata senza bando ai sensi dell’Art. 76 c. 2 lett. b) pu
 	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-20T11:34:52.127]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T11:14:44.110]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T11:34:52]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -392,40 +427,4 @@ Consultazione Preliminare di Mercato per la fornitura di ciotole per procedure a
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T17:10:36]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=626482&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-11-27T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>20/11/2026</pubDate>
-	
-	<description>
-SACCA DI DRENAGGIO - dedicato ad ASPIRATORE DI LIQUIDI DRAIN STAR&lt;strong&gt;Scadenza : 27/11/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[SACCA DI DRENAGGIO - dedicato ad ASPIRATORE DI LIQUIDI DRAIN STAR]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-11-27T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[626482]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[SACCA DI DRENAGGIO - dedicato ad ASPIRATORE DI LIQUIDI DRAIN STAR]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-27T11:23:35.320]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T11:08:48]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https:/
+	<title><![CDATA[Consultazione Preli

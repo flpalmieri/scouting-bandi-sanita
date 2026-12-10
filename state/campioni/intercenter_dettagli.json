@@ -60,6 +60,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18127286",
+  "title": "APP FIRSTLINE AOU",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.999,99 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-21T22:30:00+00:00",
+  "pubdate": "2026-12-10T13:12:06+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18868032",
   "title": "RINNOVO TRENDMICRO AOU",
   "type": "BANDO_GARA_PORTALE",
@@ -162,28 +178,6 @@
   "cig": []
  },
  {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18888041",
-  "title": "AUSLBO - PN ai sensi dell’art. 76 comma 2 lettera b) del D.lgs 36/2023 per l’acquisizione dei servizi di manutenzione, assistenza e sviluppo del sistema software datawarehouse (DWHO)",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI BOLOGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "320.000,00 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-14T11:00:00+00:00",
-  "pubdate": "2026-11-30T09:19:12+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE0947F0AC",
-    "lotto": "1",
-    "descrizione": "manutenzione e assistenza software datawarehouse"
-   }
-  ]
- },
- {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19016319",
   "title": "INAZ- RINNOVO CANONE PROCEDURE INAZ",
   "type": "BANDO_GARA_PORTALE",
@@ -200,11 +194,27 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135259",
+  "title": "SERVIZIO TECNICO DI SUPPORTO GIS (SISTEMA INFORMATIVO GEOGRAFICO) E REDAZIONE MODELLO DATI REGIONALE",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "COMUNE DI SAN GIOVANNI IN PERSICETO",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "9.200,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-11T17:00:00+00:00",
+  "pubdate": "2026-12-10T08:04:31+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18994173",
   "title": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
   "type": "BANDO_GARA_PORTALE",
   "ente_appaltante": null,
-  "stato_procedura": "Pubblicato",
+  "stato_procedura": "Presentazione Offerte/Risposte",
   "importo_appalto": "12.000,00 €",
   "procedura_gara": "Negoziata",
   "tipo_bando_gara": "Invito",
@@ -242,43 +252,5 @@
     "descrizione": "SERVIZIO TRIENNALE DI MANUTENZIONE ED ASSISTENZA TECNICA FULL RISK PER IL SISTEMA RIS/CIS/PACS ESTENSA in dotazione all’Azienda Ospedaliero Universitaria di Parma e Servizio di Reperibilità 24/h/7gg"
    }
   ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18869659",
-  "title": "Assistenza Informatica 2026",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": null,
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "1.500,00 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-10T17:00:00+00:00",
-  "pubdate": "2026-12-03T19:20:56+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE1B9A5A94",
-    "lotto": "1",
-    "descrizione": "Assistenza informatica"
-   }
-  ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19038667",
-  "title": "INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLA RETE DATI E ELETTRICA DELL’AMPLIAMENTO ANNI ‘70 DEL MUNICIPIO",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "COMUNE DI CALDERARA DI RENO",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "118.309,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-10T10:00:00+00:00",
-  "pubdate": "2026-12-07T10:35:11+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
  }
 ]

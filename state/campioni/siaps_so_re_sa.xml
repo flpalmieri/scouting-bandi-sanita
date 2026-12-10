@@ -5,146 +5,8 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>59</afs:totRecord>
+<afs:totRecord>60</afs:totRecord>
 <item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4855621&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-10T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>26/11/2026</pubDate>
-	
-	<description>
-CONSULTAZIONE PRELIMINARE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DELLA PIATTAFORMA HARDWARE E SOFTWARE DI TELE-ECOGRAFIA DA DESTINARE ALLE CASE DI COMUNITA’ DELL’ASL DI SALERNO, PROPEDEUTICO ALL’ESPLETAMENTO DI UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO DI GARA EX ART. 76 COMMA 2 LETTERA B) PUNTO 2) DEL D.LGS. 36/2023.&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO E AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA (AI SENSI DELL’ART. 77. E DELL’ ART. 86 DEL D. LGS 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DELLA PIATTAFORMA HARDWARE E SOFTWARE DI TELE-ECOGRAFIA DA DESTINARE ALLE CASE DI COMUNITA’ DELL’ASL DI SALERNO, PROPEDEUTICO ALL’ESPLETAMENTO DI UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO DI GARA EX ART. 76 COMMA 2 LETTERA B) PUNTO 2) DEL D.LGS. 36/2023.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. SALERNO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[si]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[400.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4855621]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
-	<afs:CPV><![CDATA[30211300-4 - Piattaforme informatiche]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T08:33:20]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4825173&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-10T14:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>18/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio annuale di gestione dei canali multimediali e social, nonch&#233; per la fornitura di un servizio di campagna informativa mediante l’utilizzo di una struttura mobile itinerante per le esigenze dell’A.O.U. “Luigi Vanvitelli”&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio annuale di gestione dei canali multimediali e social, nonché per la fornitura di un servizio di campagna informativa mediante l’utilizzo di una struttura mobile itinerante per le esigenze dell’A.O.U. “Luigi Vanvitelli”]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[150.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T14:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4825173]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Farmaci e Disp. Medici]]></afs:ambito>
-	<afs:CPV><![CDATA[79340000-9 - Servizi pubblicitari e di marketing]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T14:16:20]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4820174&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-10T16:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/11/2026</pubDate>
-	
-	<description>
-“Procedura Aperta per la fornitura annuale di sistemi per l’allestimento di campioni per l’esecuzione del PAP-TEST e di sistemi analitici per la ricerca dell’HPV-DNA da destinare alle attivit&#224; di screening cervicocarcinoma dell’ASL Caserta”, ai sensi dell’art. 71, comma 1, D.lgs. 36/2023&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[“Procedura Aperta per la fornitura annuale di sistemi per l’allestimento di campioni per l’esecuzione del PAP-TEST e di sistemi analitici per la ricerca dell’HPV-DNA da destinare alle attività di screening cervicocarcinoma dell’ASL Caserta”, ai sensi dell’art. 71, comma 1, D.lgs. 36/2023]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. CASERTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[578.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T16:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4820174]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
-	<afs:CPV><![CDATA[33124110-9 - Sistemi diagnostici]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-02T09:07:20]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4828165&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-10T16:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>09/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS.36/2023, PER L’AFFIDAMENTO DEL SERVIZIO DI RISTORAZIONE DESTINATO AI DEGENTI E AGLI UTENTI DELLE STRUTTURE SANITARIE E SOCIOSANITARIE DELL&#39;ASL CASERTA.
-&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS.36/2023, PER L’AFFIDAMENTO DEL SERVIZIO DI RISTORAZIONE DESTINATO AI DEGENTI E AGLI UTENTI DELLE STRUTTURE SANITARIE E SOCIOSANITARIE DELL'ASL CASERTA.
-]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. CASERTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[13.658.440,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T16:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4828165]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Servizi Sanitari e Non Sanitari]]></afs:ambito>
-	<afs:CPV><![CDATA[55300000-3 - Servizi di ristorazione e di distribuzione pasti]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-09T09:31:19]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4856942&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-11T10:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -268,7 +130,7 @@ CONSULTAZIONE PRELIMINARE DI MERCATO PROPEDEUTICA ALL&#39;ESPLETAMENTO DI PROCED
 	<afs:a_base_asta><![CDATA[5.800,00]]></afs:a_base_asta>
 	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T16:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
 	<afs:IdMsg><![CDATA[4865618]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
@@ -425,4 +287,139 @@ PROCEDURA NEGOZIATA TELEMATICA MEDIANTE L&#39;UTILIZZO DELLA PIATTAFORMA SIAPS M
 	<pubDate>01/12/2026</pubDate>
 	
 	<description>
-AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D�
+AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI SET PER EXSANGUINOTRASFUSIONE NEONATALE DA DESTINARE ALLA U.O.C. NEONATOLOGIA E T.I.N.  DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO &lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI SET PER EXSANGUINOTRASFUSIONE NEONATALE DA DESTINARE ALLA U.O.C. NEONATOLOGIA E T.I.N.  DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO ]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4860161]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T10:34:02]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4865102&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>07/12/2026</pubDate>
+	
+	<description>
+AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI ACQUA STERILE ED APIROGENA PER PREPARAZIONE INIETTABILE PER LE ESIGENZE DELLA U.O.C. FARMACIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO &lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI ACQUA STERILE ED APIROGENA PER PREPARAZIONE INIETTABILE PER LE ESIGENZE DELLA U.O.C. FARMACIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO ]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4865102]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-07T14:14:19]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4865671&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>09/12/2026</pubDate>
+	
+	<description>
+AFFIDAMENTO DIRETTO, DI CUI ALL’ART. 50, CO. 1, LETT. B), DEL D.LGS. N. 36/2023 PER LA FORNITURA DI BENDE PREMIFISTOLE PER LE ESIGENZE DELLE UU.OO.CC. DELL’AOU FEDERICO II 
+&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AFFIDAMENTO DIRETTO, DI CUI ALL’ART. 50, CO. 1, LETT. B), DEL D.LGS. N. 36/2023 PER LA FORNITURA DI BENDE PREMIFISTOLE PER LE ESIGENZE DELLE UU.OO.CC. DELL’AOU FEDERICO II 
+]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O.U. POLICLINICO FEDERICO II]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[6.400,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4865671]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[Farmaci e Disp. Medici]]></afs:ambito>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T12:58:25]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4865721&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>09/12/2026</pubDate>
+	
+	<description>
+FORNITURA DI DEVICE PER INIETTORI AUTOMATICI MEDRAD STELLANT IN DOTAZIONE&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[FORNITURA DI DEVICE PER INIETTORI AUTOMATICI MEDRAD STELLANT IN DOTAZIONE]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4865721]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T13:20:52]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4863682&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-14T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pu

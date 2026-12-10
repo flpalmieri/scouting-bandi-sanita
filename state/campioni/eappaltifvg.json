@@ -1,50 +1,14 @@
 {
- "totale_dichiarato": 67,
+ "totale_dichiarato": 62,
  "righe": [
   {
-   "procedura": "UE - Procedura Negoziata",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "24FAR001.84.CUC- Farmaci esclusivi ALYFTREK",
-   "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26408"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI ACCOMPAGNAMENTO E DI TRASPORTO CON AUTOMEZZI ATTREZZATI ED OMOLOGATI PER IL TRASPORTO DEI PAZIENTI NEFROPATICI SOTTOPOSTI A TRATTAMENTO DIALITICO PER ASUGI",
-   "tipologia": "Servizi",
-   "scadenza": "10/12/2026 12:00",
-   "id": "25989"
-  },
-  {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
-   "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI ADIBITO AL GIOCO DEL TENNIS SITO IN P. LE LEDA BEVILACQUA, N. 1.",
-   "tipologia": "Servizi",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26269"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
+   "procedura": "Manifestazione di Interesse",
    "ente": "Insiel",
    "protocollo": "",
-   "titolo": "ID 8521 - Fornitura di codici a catalogo per evoluzione e manutenzione della piattaforma firewalling in uso Insiel per un periodo di 36 mesi",
-   "tipologia": "Forniture",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26175"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
-   "protocollo": "",
-   "titolo": "2026_OPERA 0130 + 0165_Malignani Corpo A _ STEC Verifica progettazione.",
+   "titolo": "ID 8570 - Servizio di Assistenza e manutenzione correttiva, adeguativa e opzionali interventi di manutenzione evolutiva a richiesta sull’applicativo “ARAM – archivio regionale amianto”",
    "tipologia": "Servizi",
-   "scadenza": "10/12/2026 12:00",
-   "id": "26237"
+   "scadenza": "11/12/2026 12:00",
+   "id": "26380"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -56,15 +20,6 @@
    "id": "26420"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8570 - Servizio di Assistenza e manutenzione correttiva, adeguativa e opzionali interventi di manutenzione evolutiva a richiesta sull’applicativo “ARAM – archivio regionale amianto”",
-   "tipologia": "Servizi",
-   "scadenza": "11/12/2026 12:00",
-   "id": "26380"
-  },
-  {
    "procedura": "Altro",
    "ente": "COMUNE DI VISCO",
    "protocollo": "",
@@ -72,24 +27,6 @@
    "tipologia": "Servizi",
    "scadenza": "12/12/2026 12:00",
    "id": "26375"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26282"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26280"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -113,10 +50,10 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26281"
+   "id": "26282"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -126,6 +63,24 @@
    "tipologia": "Servizi",
    "scadenza": "14/12/2026 12:00",
    "id": "26432"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26280"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26281"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -153,15 +108,6 @@
    "tipologia": "Servizi",
    "scadenza": "16/12/2026 12:00",
    "id": "26403"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
-   "tipologia": "Servizi",
-   "scadenza": "17/12/2026 12:00",
-   "id": "26259"
   },
   {
    "procedura": "Affidamento diretto",
@@ -210,15 +156,6 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
-   "protocollo": "",
-   "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26263"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
    "protocollo": "",
    "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
@@ -228,12 +165,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
-   "tipologia": "Forniture",
-   "scadenza": "23/12/2026 12:00",
-   "id": "26254"
+   "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26263"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -252,6 +189,15 @@
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
    "id": "26334"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "tipologia": "Forniture",
+   "scadenza": "23/12/2026 12:00",
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -326,15 +272,6 @@
    "id": "20343"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24226"
-  },
-  {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -344,15 +281,6 @@
    "id": "25341"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24227"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
    "protocollo": "",
@@ -360,6 +288,24 @@
    "tipologia": "Servizi",
    "scadenza": "31/12/2026 23:59",
    "id": "24957"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24226"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24227"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -392,19 +338,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "21PRE021.1 - ANESTESIA 3",
+   "titolo": "22PRO001 - IMPIANTI COCLEARI",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26414"
+   "id": "26413"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "22PRO001 - IMPIANTI COCLEARI",
+   "titolo": "21PRE021.1 - ANESTESIA 3",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26413"
+   "id": "26414"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -414,6 +360,15 @@
    "tipologia": "Vendita/Locazione",
    "scadenza": "15/01/2027 12:00",
    "id": "26434"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
+   "tipologia": "Servizi",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26259"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -543,15 +498,6 @@
   },
   {
    "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "23766"
-  },
-  {
-   "procedura": "Altro",
    "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
    "protocollo": "",
    "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
@@ -576,6 +522,15 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "22095"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "23766"
   },
   {
    "procedura": "Altro",

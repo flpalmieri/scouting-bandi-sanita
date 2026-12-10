@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/@querystring-search?b_start=1800", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/@querystring-search?b_start=1850", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -211,6 +211,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19157716", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-10T00:00:00+01:00", 
+      "Description": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio per l'Unit\u00e0 Operativa di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
+      "Subject": [], 
+      "Title": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio", 
+      "UID": "a919e57fbbf94e49bac83708a5f0eac4", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio per l'Unit\u00e0 Operativa di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-09T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19157716", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-21T17:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19038666", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-04T00:00:00+01:00", 
@@ -414,6 +443,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19156289", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-10T00:00:00+01:00", 
+      "Description": "Indagine di Mercato per la fornitura di Telescopio miniaturizzato impiantabile per la Clinica Oculistica dell'Azienda Ospedaliera di Ferrara", 
+      "Subject": [], 
+      "Title": "Indagine di Mercato per la fornitura di Telescopio miniaturizzato impiantabile", 
+      "UID": "97aea83c0504432f83004094f6b55b02", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Indagine di Mercato per la fornitura di Telescopio miniaturizzato impiantabile per la Clinica Oculistica dell'Azienda Ospedaliera di Ferrara", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-09T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19156289", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-15T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Indagine di Mercato per la fornitura di Telescopio miniaturizzato impiantabile", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18945851", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-30T00:00:00+01:00", 
@@ -588,18 +646,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18166989", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18166989", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-09T00:00:00+01:00", 
       "Description": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA ALLA FORNITURA DI REAGENTI E MATERIALE DI LABORATORIO PER LE ESIGENZE DELLA RICERCA DELLA UOC DIREZIONE SCIENTIFICA IRCCS ISN DI BOLOGNA.", 
       "Subject": [], 
       "Title": "REAGENTI E MATERIALE DI LABORATORIO", 
-      "UID": "ed9758e3bd224893b5baf4a07f92354b", 
+      "UID": "248444f4252b45fbb1e09e6d06d132dc", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA ALLA FORNITURA DI REAGENTI E MATERIALE DI LABORATORIO PER LE ESIGENZE DELLA RICERCA DELLA UOC DIREZIONE SCIENTIFICA IRCCS ISN DI BOLOGNA.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -920,54 +978,4 @@
         "closed", 
         "Chiuso"
       ], 
-      "description": "AVVISO DI INDAGINE DI MERCATO (ART. 50 comma 1 lett. e) e art. 2 Allegato II.1 d.lgs. 36/2023) per la fornitura di Camere distanziatrici per inalatore occorrente all\u2019Unione d\u2019Acquisto tra le Aziende Sanitarie associate all\u2019Area Vasta Emilia Nord (AVEN) e l\u2019Ospedale di Sassuolo S.p.A.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-17T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18724435", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-25T17:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Avviso di Indagine Camere distanziatrici per inalatore", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18467337", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-10T00:00:00+01:00", 
-      "Description": "Consultazione preliminare di mercato ex art. 76 e 77 d.lgs. 36/2023 per la fornitura di protesi vascolari sintetiche tipo PROPATEN\u00ae e di dispositivi tipo VIATORR\u00ae ad espansione controllata", 
-      "Subject": [], 
-      "Title": "Dispositivi tipo PROPATEN\u00ae e VIATORR\u00ae", 
-      "UID": "e6f1106dcb8f42acadb56a6347609fd1", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Consultazione preliminare di mercato ex art. 76 e 77 d.lgs. 36/2023 per la fornitura di protesi vascolari sintetiche tipo PROPATEN\u00ae e di dispositivi tipo VIATORR\u00ae ad espansione controllata", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-09T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18467337", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-25T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Dispositivi tipo PROPATEN\u00ae e VIATORR\u00ae", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18043228", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-22T23:00:00+01:00", 
-      "Description": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLULARI, OCCORRENTE ALL\u2019IRCCS - ISTITUTO DELLE SCIENZE NEUROLOGICHE DELL\u2019AZIENDA USL DI BOLOGNA", 
-      "Subject": [], 
-      "Title": "CONSULTAZIONE PRELIMINARE DI MERCATO RELATIVA AL MATERIALE DI CONSUMO DEDICATO ALLA STRUMENTAZIONE PER LA QUANTIFICAZIONE, CLASSIFICAZIONE E FENOTIPIZZAZIONE DELLE VESCICOLE EXTRACELLUL
+      "description": "AVVISO DI INDAGINE DI MERCATO (ART. 50 comma 1 lett. e) e art. 2 Allegato II.1 d.lgs. 36/2023) per la fornitura di Camere di

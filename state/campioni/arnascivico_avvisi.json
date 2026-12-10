@@ -1,16 +1,38 @@
 {
- "totale_dichiarato": 7,
+ "totale_dichiarato": 10,
  "voci": [
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",
-   "titolo": "Fornitura di sistemi di immobilizzazione per radioterapia dell'Arnas",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 30 (trenta) pezzi annui presunti di introduttori vascolari valvolati 3 Fr per accesso venoso e arterioso, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
    "avviso_per": "Forniture",
-   "pubblicazione": "23/11/2026",
+   "pubblicazione": "30/11/2026",
    "scadenza": "14/12/2026",
-   "codice": "A00514",
+   "codice": "A00518",
    "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00518"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 120 (centoventi) pezzi annui presunti di cateteri angiografici diagnostici 3 Fr di varie tipologie, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "14/12/2026",
+   "codice": "A00519",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00519"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Consultazione di mercato per la Fornitura di n. 10 (dieci) pezzi annui presunti di elettrocateteri bipolari 4 Fr per stimolazione cardiaca temporanea, destinati alla U.O.C. di Cardiochirurgia Pediatrica Emodinamica Pediatrica dellA.R.N.A.S. Civico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "30/11/2026",
+   "scadenza": "14/12/2026",
+   "codice": "A00521",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00521"
   },
   {
    "ente": "U.O.C. Provveditorato",
@@ -48,17 +70,6 @@
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",
-   "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI DISPOSITIVI SPECIALISTICI DA DESTINARE ALLA U.O.C. CARDIOCHIRURGIA PEDIATRICA",
-   "avviso_per": "Forniture",
-   "pubblicazione": "02/12/2026",
-   "scadenza": "16/12/2026",
-   "codice": "A00528",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00528"
-  },
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
    "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA, IN SOMMINISTRAZIONE E IN CONTO DEPOSITO, DI DISPOSITIVI PER NEUROCHIRURGIA",
    "avviso_per": "Forniture",
    "pubblicazione": "20/11/2026",
@@ -66,6 +77,28 @@
    "codice": "A00511",
    "stato": "In corso",
    "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00511"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI DISPOSITIVI SPECIALISTICI DA DESTINARE ALLA U.O.C. CARDIOCHIRURGIA PEDIATRICA",
+   "avviso_per": "Forniture",
+   "pubblicazione": "02/12/2026",
+   "scadenza": "18/12/2026",
+   "codice": "A00528",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00528"
+  },
+  {
+   "ente": "U.O.C. Provveditorato",
+   "tipologia": "Altro",
+   "titolo": "Fornitura di sistemi di immobilizzazione per radioterapia dell'Arnas",
+   "avviso_per": "Forniture",
+   "pubblicazione": "23/11/2026",
+   "scadenza": "22/12/2026",
+   "codice": "A00514",
+   "stato": "In corso",
+   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
   },
   {
    "ente": "U.O.C. Provveditorato",
