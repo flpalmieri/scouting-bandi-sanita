@@ -5,266 +5,14 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>52</afs:totRecord>
+<afs:totRecord>48</afs:totRecord>
 <item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1386134&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>04/12/2026</pubDate>
-	<description>Affidamento in concessione del servizio di gestione, accertamento e riscossione volontaria e coattiva del Canone Patrimoniale di concessione, autorizzazione o esposizione pubblicitaria e del servizio delle pubbliche affissioni. periodo 01/01/2027 -31/12/2028&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento in concessione del servizio di gestione, accertamento e riscossione volontaria e coattiva del Canone Patrimoniale di concessione, autorizzazione o esposizione pubblicitaria e del servizio delle pubbliche affissioni. periodo 01/01/2027 -31/12/2028]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI PONT-SAINT-MARTIN]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[18.826,81]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE07C8034E]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1386134]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PE200765-26]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T12:45:39]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[79940000-5 - Servizi di organismi di riscossione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T12:28:26]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1368860&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/11/2026</pubDate>
-	<description>Procedura negoziata per il rinnovo e ampliamento licenze software ESRI in modalit&#224; Small Enterprise Agreement triennale e ECW for ArcGIS Server Unlimited e Premium Technical Assistance.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura negoziata per il rinnovo e ampliamento licenze software ESRI in modalità Small Enterprise Agreement triennale e ECW for ArcGIS Server Unlimited e Premium Technical Assistance.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[IN.VA. S.P.A.]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[IN.VA. S.P.A.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[345.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDEE49536B]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1368860]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ESRI TRIENNALE]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T11:44:49]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[72250000-2 - Servizi di manutenzione di sistemi e di assistenza]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-23T14:38:25]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1368861&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
-	<description>LAVORI DI REALIZZAZIONE DELL’ALLACCIAMENTO IDRICO AL SISTEMA INTEGRATO DELLA FRAZIONE VERS-FEY, NEI COMUNI DI LILLIANES E PERLOZ, NELL’AMBITO DELLA STRATEGIA NAZIONALE PER LE AREE INTERNE 2014/2020&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[LAVORI DI REALIZZAZIONE DELL’ALLACCIAMENTO IDRICO AL SISTEMA INTEGRATO DELLA FRAZIONE VERS-FEY, NEI COMUNI DI LILLIANES E PERLOZ, NELL’AMBITO DELLA STRATEGIA NAZIONALE PER LE AREE INTERNE 2014/2020]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[271.231,44]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDF7BDC9F1]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1368861]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Vasca_Accumulo_Vers_Fey]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T18:39:36]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45332200-5 - Lavori idraulici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T13:20:14]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1371419&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>24/11/2026</pubDate>
-	<description>INDAGINE DI MERCATO PREORDINATA A CONOSCERE GLI OPERATORI ECONOMICI INTERESSATI A PARTECIPARE ALLA PROCEDURA DI AFFIDAMENTO AVENTE AD OGGETTO LA FORNITURA DI MICROPIPETTE PER BIOPSIA BLASTOCISTI OCCORRENTI ALLA SSD PROCREAZIONE MEDICO ASSISTITA (PMA) DELL&#39;AZIENDA USL DELLA VALLE D’AOSTA PER UN PERIODO DI ANNI 2.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO PREORDINATA A CONOSCERE GLI OPERATORI ECONOMICI INTERESSATI A PARTECIPARE ALLA PROCEDURA DI AFFIDAMENTO AVENTE AD OGGETTO LA FORNITURA DI MICROPIPETTE PER BIOPSIA BLASTOCISTI OCCORRENTI ALLA SSD PROCREAZIONE MEDICO ASSISTITA (PMA) DELL'AZIENDA USL DELLA VALLE D’AOSTA PER UN PERIODO DI ANNI 2.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1371419" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[17.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1371419]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[indagine micropipette biopsia]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T09:41:26]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T14:40:10]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1375570&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>26/11/2026</pubDate>
-	<description>INDAGINE DI MERCATO, CON CONTESTUALE RICHIESTA DI PREVENTIVI, PER L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI NOLEGGIO PULLMAN CON AUTISTA PER LE USCITE DIDATTICHE, VISITE E VIAGGIO DI ISTRUZIONE DELL’ANNO SCOLASTICO 2026/2027.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO, CON CONTESTUALE RICHIESTA DI PREVENTIVI, PER L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI NOLEGGIO PULLMAN CON AUTISTA PER LE USCITE DIDATTICHE, VISITE E VIAGGIO DI ISTRUZIONE DELL’ANNO SCOLASTICO 2026/2027.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1375570" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ISTITUZIONE SCOLASTICA LUIGI BARONE]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ISTITUZIONE SCOLASTICA LUIGI BARONE]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[15.200,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1375570]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso - indagine di mercato trasporti]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-26T17:01:31]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[60172000-4 - Noleggio di autobus e pullman con autista]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T17:01:31]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1376599&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>27/11/2026</pubDate>
-	<description>Rinnovo licenze TrendAI - Anno 2027&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Rinnovo licenze TrendAI - Anno 2027]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1376599" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[IN.VA. S.P.A.]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[IN.VA. S.P.A.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[16.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1376599]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Rinnovo licenze TrendAI - Anno 2027]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T16:29:47]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[48761000-0 - Pacchetti software antivirus]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T15:34:37]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378184&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Fornitura di parti accessorie per apparati IT&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura di parti accessorie per apparati IT]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1378184" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[IN.VA. S.P.A.]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[IN.VA. S.P.A.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.900,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1378184]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura di parti accessorie per apparati IT]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T12:35:31]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[30237000-9 - Parti, accessori e forniture per computer]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T11:54:29]]></afs:DtPubblicazioneTecnical>
-</item><item>
 	<title><![CDATA[Avviso ]]></title>
 	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1385116&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00]]></link>
 	<category>Avviso</category>
 	<pubDate>03/12/2026</pubDate>
 	<description>AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER LA STAMPA DELLA PRESENTAZIONE ISTITUZIONALE DI FONDATION GRAND PARADIS&lt;strong&gt;Scadenza : 13/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER LA STAMPA DELLA PRESENTAZIONE ISTITUZIONALE DI FONDATION GRAND PARADIS]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1385116" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER LA STAMPA DELLA PRESENTAZIONE ISTITUZIONALE DI FONDATION GRAND PARADIS]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1385116" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[FONDAZIONE GRAN PARADISO – GRAND PARADIS]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[FONDAZIONE GRAN PARADISO – GRAND PARADIS]]></afs:DenominazioneEnte>
@@ -296,11 +44,11 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T18:45:48]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1376780&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T09:00:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1376780&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T09:00:00]]></link>
 	<category>Avviso</category>
 	<pubDate>27/11/2026</pubDate>
 	<description>Indagine di mercato, con contestuale richiesta di preventivi, per l&#39;affidamento del servizio di trasporto alunni per uscite didattiche a.s. 2026/2027&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Indagine di mercato, con contestuale richiesta di preventivi, per l'affidamento del servizio di trasporto alunni per uscite didattiche a.s. 2026/2027]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1376780" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Indagine di mercato, con contestuale richiesta di preventivi, per l'affidamento del servizio di trasporto alunni per uscite didattiche a.s. 2026/2027]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1376780" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ISTITUZIONE SCOLASTICA ELIO REINOTTI]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ISTITUZIONE SCOLASTICA ELIO REINOTTI]]></afs:DenominazioneEnte>
@@ -318,7 +66,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -336,7 +84,7 @@
 	<category>Avviso</category>
 	<pubDate>30/11/2026</pubDate>
 	<description>AVVISO DI INDAGINE DI MERCATO CON CONTESTUALE RICHIESTA DI PREVENTIVO, FINALIZZATA ALL’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI CONSULENZA DEL LAVORO, ELABORAZIONE PAGHE E ADEMPIMENTI CONNESSI ALLA GESTIONE DEL PERSONALE, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AVVISO DI INDAGINE DI MERCATO CON CONTESTUALE RICHIESTA DI PREVENTIVO, FINALIZZATA ALL’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI CONSULENZA DEL LAVORO, ELABORAZIONE PAGHE E ADEMPIMENTI CONNESSI ALLA GESTIONE DEL PERSONALE, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1378386" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[AVVISO DI INDAGINE DI MERCATO CON CONTESTUALE RICHIESTA DI PREVENTIVO, FINALIZZATA ALL’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI CONSULENZA DEL LAVORO, ELABORAZIONE PAGHE E ADEMPIMENTI CONNESSI ALLA GESTIONE DEL PERSONALE, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1378386" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:DenominazioneEnte>
@@ -365,4 +113,237 @@
 	<afs:dataUltimaModifica><![CDATA[2026-12-10T14:59:01]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[79631000-6 - Servizi di personale e di foglio paga]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:34:13]]></afs:DtPubblicazio
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:34:13]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378481&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T10:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>30/11/2026</pubDate>
+	<description>Avviso di indagine di mercato con contestuale richiesta di preventivo, finalizzata all’eventuale affidamento diretto del servizio di consulenza contabile, fiscale e societaria, ai sensi dell’art. 50, comma 1, lett. b), del d.lgs. 36/2023&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Avviso di indagine di mercato con contestuale richiesta di preventivo, finalizzata all’eventuale affidamento diretto del servizio di consulenza contabile, fiscale e societaria, ai sensi dell’art. 50, comma 1, lett. b), del d.lgs. 36/2023]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1378481" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1378481]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Avviso di indagine di mercato con contestuale richiesta di preventivo, finalizzata all’eventuale affidamento diretto del servizio di consulenza contabile, fiscale e societaria, ai sensi dell’art. 50, comma 1, lett. b), del d.lgs. 36/2023]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T16:11:35]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79221000-9 - Servizi di consulenza fiscale]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T13:03:36]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1378879&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T10:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>30/11/2026</pubDate>
+	<description>Indagine di mercato, con contestuale richiesta di offerta, propedeutica all’affidamento diretto dell’attivit&#224; di supporto amministrativo al Direttore Generale e all&#39;Amministratore Unico del Centro Servizi Courmayeur S.r.l.&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Indagine di mercato, con contestuale richiesta di offerta, propedeutica all’affidamento diretto dell’attività di supporto amministrativo al Direttore Generale e all'Amministratore Unico del Centro Servizi Courmayeur S.r.l.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1378879" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1378879]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Indagine di mercato, con contestuale richiesta di offerta, propedeutica all’affidamento diretto dell’attività di supporto amministrativo al Direttore Generale e all'Amministratore Unico del Centro Servizi Courmayeur S.r.l.]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-30T15:21:35]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79111000-5 - Servizi di consulenza giuridica]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T15:21:35]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1356012&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>16/11/2026</pubDate>
+	<description>PROCEDURA APERTA PER L&#39;AFFIDAMENTO DEL RUOLO DI RESPONSABILE DEI SISTEMI INFORMATIVI E PER IL SERVIZIO DI ASSISTENZA INFORMATICA, TECNICA E MULTIMEDIALE NELL’AMBITO DELLE ATTIVITA’ DI FONDATION GRAND PARADIS&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[PROCEDURA APERTA PER L'AFFIDAMENTO DEL RUOLO DI RESPONSABILE DEI SISTEMI INFORMATIVI E PER IL SERVIZIO DI ASSISTENZA INFORMATICA, TECNICA E MULTIMEDIALE NELL’AMBITO DELLE ATTIVITA’ DI FONDATION GRAND PARADIS]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1356012" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[FONDAZIONE GRAN PARADISO – GRAND PARADIS]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IN.VA. S.P.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[251.712,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDC8DB0A38]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1356012]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FGPARADIS - RESPONSABILE SI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-10T14:24:47]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-16T14:17:57]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1369470&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>25/11/2026</pubDate>
+	<description>INDAGINE DI MERCATO PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI PER L’AFFIDAMENTO DELLA FORNITURA DI LAME E RASOI IN USO PRESSO L’AZIENDA USL DELLA VALLE D’AOSTA PER UN PERIODO DI ANNI QUATTRO.&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI PER L’AFFIDAMENTO DELLA FORNITURA DI LAME E RASOI IN USO PRESSO L’AZIENDA USL DELLA VALLE D’AOSTA PER UN PERIODO DI ANNI QUATTRO.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1369470" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[37.260,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1369470]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[INDAGINE DI MERCATO PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI PER L’AFFIDAMENTO DELLA FORNITURA DI LAME E RASOI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T09:36:58]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33721100-1 - Lame di rasoi]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T09:08:40]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1369564&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>26/11/2026</pubDate>
+	<description>lavori di sistemazione idraulica di un tratto del torrente Marmore a valle di Breuil e in localit&#224; Perr&#232;res del Comune di Valtournenche, a seguito degli eventi alluvionali del 29-30 giugno 2024&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[lavori di sistemazione idraulica di un tratto del torrente Marmore a valle di Breuil e in località Perrères del Comune di Valtournenche, a seguito degli eventi alluvionali del 29-30 giugno 2024]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[563.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDFD47895F]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1369564]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Torrente_Marmore_Breuil_Perreres]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T18:30:58]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45246000-3 - Lavori di regolazione di corsi d'acqua e di controllo delle piene]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T11:01:21]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1376793&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>27/11/2026</pubDate>
+	<description>INDAGINE DI MERCATO PER L’AFFIDAMENTO DEL SERVIZIO DI TRASPORTO ALUNNI (NOLEGGIO CON CONDUCENTE) PER VISITE D’ISTRUZIONE NELL’ANNO SCOLASTICO 2026/2027.&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO PER L’AFFIDAMENTO DEL SERVIZIO DI TRASPORTO ALUNNI (NOLEGGIO CON CONDUCENTE) PER VISITE D’ISTRUZIONE NELL’ANNO SCOLASTICO 2026/2027.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1376793" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ISTITUZIONE SCOLASTICA UNITÉ DES COMMUNES VALDÔTAINES MONT ROSE A]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ISTITUZIONE SCOLASTICA UNITÉ DES COMMUNES VALDÔTAINES MONT ROSE A]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[13.630,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1376793]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Servizio di trasporto per uscite didattiche a.s. 2026/2027]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-11-27T14:31:57]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[60170000-0 - Noleggio di veicoli per trasporto passeggeri con autista]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T14:31:57]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1374105&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T18:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>26/11/2026</pubDate>
+	<description>INDAGINE DI MERCATO PREORDINATO A CONOSCERE GLI
+OPERATORI ECONOMICI INTERESSATI A PARTECIPARE ALLA
+PROCEDURA DI AFFIDAMENTO AVENTE AD OGGETTO LA
+FORNITURA DI MATERIALE PER OTORINO: “SPECULUM PER
+OTOSCOPI TIPO HEINE” A VALERE PER IL PERIODO DI MESI 36
+OCCORRENTI ALLA AZIENDA USL DELLA VALLE D’AOSTA&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[INDAGINE DI MERCATO PREORDINATO A CONOSCERE GLI
+OPERATORI ECONOMICI INTERESSATI A PARTECIPARE ALLA
+PROCEDURA DI AFFIDAMENTO AVENTE AD OGGETTO LA
+FORNITURA DI MATERIALE PER OTORINO: “SPECULUM PER
+OTOSCOPI TIPO HEINE” A VALERE PER IL PERIODO DI MESI 36
+OCCORRENTI ALLA AZIENDA USL DELLA VALLE D’AOSTA]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_A

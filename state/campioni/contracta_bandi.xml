@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>82</afs:totRecord>
+<afs:totRecord>85</afs:totRecord>
 <item>
 	<title><![CDATA[Invito ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=1608646&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=]]></link>
@@ -151,120 +151,12 @@
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[]]></afs:DtPubblicazioneTecnical>
 </item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2998761&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>25/11/2026</pubDate>
-	<description>NT 4124/26 - Lavori di rifacimento dei giunti, dell&#39;impermeabilizzazione, della barriera spartitraffico e dell&#39;asfaltatura del viadotto Martincelli della S.S. 47 della Valsugana nel comune di Grigno, relativamente alla carreggiata dir. Bassano e al completamento della carreggiata dir. Trento.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[NT 4124/26 - Lavori di rifacimento dei giunti, dell'impermeabilizzazione, della barriera spartitraffico e dell'asfaltatura del viadotto Martincelli della S.S. 47 della Valsugana nel comune di Grigno, relativamente alla carreggiata dir. Bassano e al completamento della carreggiata dir. Trento.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Provincia Autonoma di Trento]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Provincia Autonoma di Trento]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[2.504.679,56]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDFAFBFB6B]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2998761]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[NT 4124/26 - Lavori di rifacimento dei giunti, dell'impermeabilizzazione, della barriera spartitraffico e dell'asfaltatura del viadotto Martincelli della S.S. 47 della Valsugana nel comune di Grigno.]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T16:46:47]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-25T16:04:22]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3035254&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>24/11/2026</pubDate>
-	<description>APP26-26  lavori di sistemazione di tratti di pavimentazione stradale pregiata in materiale lapideo nel centro storico di Lizzana. Appalto verde secondo quanto previsto dai criteri minimi ambientali DM 5 agosto 2024 integrato con Decreto correttivo 11 settembre 2025 (CAM infrastrutture stradali).&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[APP26-26  lavori di sistemazione di tratti di pavimentazione stradale pregiata in materiale lapideo nel centro storico di Lizzana. Appalto verde secondo quanto previsto dai criteri minimi ambientali DM 5 agosto 2024 integrato con Decreto correttivo 11 settembre 2025 (CAM infrastrutture stradali).]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Rovereto]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Rovereto]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[229.986,91]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDF3F66519]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3035254]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[APP26_26 Lav pavimentazione pregiata centro storico Lizzana a Rovereto]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T21:36:29]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T13:05:31]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3061311&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-12T20:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/12/2026</pubDate>
-	<description>&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; Servizio di recupero e smaltimento di rifiuti urbani pericolosi e non - anni 2027 - 2028&lt;strong&gt;Scadenza : 12/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> Servizio di recupero e smaltimento di rifiuti urbani pericolosi e non - anni 2027 - 2028]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comunita' Alto Garda e Ledro]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comunita' Alto Garda e Ledro]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[137.923,80]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-12T20:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE1A16251B]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3061311]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizio di recupero e smaltimento di rifiuti urbani pericolosi e non - anni 2027 - 2028]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T10:12:11]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[90500000-2 - Servizi connessi ai rifiuti urbani e domestici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T16:18:29]]></afs:DtPubblicazioneTecnical>
-</item><item>
 	<title><![CDATA[Avviso ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3017236&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T09:00:00]]></link>
 	<category>Avviso</category>
 	<pubDate>18/11/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio di supporto specialistico alla redazione del Piano per l&#39;invecchiamento attivo della Citt&#224; di Trento&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di supporto specialistico alla redazione del Piano per l'invecchiamento attivo della Città di Trento]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-10%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3017236" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di supporto specialistico alla redazione del Piano per l'invecchiamento attivo della Città di Trento]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3017236" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[Comune di Trento]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Comune di Trento]]></afs:DenominazioneEnte>
@@ -290,7 +182,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T12:08:33]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T16:39:02]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[79410000-1 - Servizi di consulenza commerciale e di gestione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-18T11:39:59]]></afs:DtPubblicazioneTecnical>
@@ -326,7 +218,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T10:38:19]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T18:52:38]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[32322000-6 - Attrezzature multimediali]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T10:18:53]]></afs:DtPubblicazioneTecnical>
@@ -362,7 +254,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-02T10:44:51]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T15:14:50]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[90911200-8 - Servizi di pulizia di edifici]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T11:48:14]]></afs:DtPubblicazioneTecnical>
@@ -404,4 +296,106 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T09:48:56]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3034080&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T11:00:00]]></link
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3034080&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T11:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>24/11/2026</pubDate>
+	<description>Servizi socio-assistenziali di trasporto pasti al domicilio anni 2027-2028&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Servizi socio-assistenziali di trasporto pasti al domicilio anni 2027-2028]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=3034080" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[A.P.S.P. Padre Odone Nicolini]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[139.722,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDEF1FC2C5]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3034080]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Servizi socio-assistenziali di trasporto pasti al domicilio anni 2027-2028]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-09T10:17:36]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[55521100-9 - Servizi di fornitura pasti a domicilio]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-24T09:22:17]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2857517&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>29/10/2026</pubDate>
+	<description>Piscina comunale: controsoffitti interni e copertura vasca esterna (CUP J32H25000480007) - Lotto 2: Potenziamento delle strutture esistenti con il rifacimento della piscina esterna. Procedura aperta per l&#39;appalto dei servizi tecnici inerenti la redazione del PFTE con opzione contrattuale per l&#39;affido del progetto esecutivo.&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Piscina comunale: controsoffitti interni e copertura vasca esterna (CUP J32H25000480007) - Lotto 2: Potenziamento delle strutture esistenti con il rifacimento della piscina esterna. Procedura aperta per l'appalto dei servizi tecnici inerenti la redazione del PFTE con opzione contrattuale per l'affido del progetto esecutivo.]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=2857517" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Pergine Valsugana]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Pergine Valsugana]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[276.744,82]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BD89B6303A]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2857517]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[6.5-2025-37 - Piscina comunale - Lotto 2: PFTE con opzione per Esecutivo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T20:59:46]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71221000-3 - Servizi di progettazione di edifici]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-10-29T09:15:21]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=2977892&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>09/11/2026</pubDate>
+	<description>Gara europea a procedura aperta ex art. 71 del D. Lgs. 36/2023, per l&#39;affidamento del servizio di gestione del canile e gattile del comune di Rovereto.&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Gara europea a procedura aperta ex art. 71 del D. Lgs. 36/2023, per l'affidamento del servizio di gestione del canile e gattile del comune di Rovereto.]]> <a href="https://contracta.provincia.tn.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-11%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=2977892" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Rovereto]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Rovereto]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.065.409,20]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-14T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDB14BA641]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[2977892]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Gestione del canile]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<af

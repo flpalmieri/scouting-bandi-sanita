@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19015157", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-11T00:00:00+01:00", 
+      "Description": "Procedura aperta per l\u2019affidamento della fornitura di arredi per uffici a ridotto impatto ambientale 6 a favore delle Amministrazioni della Regione Emilia-Romagna e Lazio.", 
+      "Subject": [], 
+      "Title": "Procedura aperta per l\u2019affidamento della fornitura di arredi per uffici a ridotto impatto ambientale 6 a favore delle Amministrazioni della Regione Emilia-Romagna e Lazio", 
+      "UID": "b28aadb7761c4befaea8ed3edec16c37", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Procedura aperta per l\u2019affidamento della fornitura di arredi per uffici a ridotto impatto ambientale 6 a favore delle Amministrazioni della Regione Emilia-Romagna e Lazio.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-10T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19015157", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-25T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Procedura aperta per l\u2019affidamento della fornitura di arredi per uffici a ridotto impatto ambientale 6 a favore delle Amministrazioni della Regione Emilia-Romagna e Lazio", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18535701", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-25T00:00:00+01:00", 
@@ -1077,40 +1106,4 @@
       "review_state": "published", 
       "scadenza_bando": "2026-07-27T14:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "Procedura aperta per l'affidamento dei servizi assicurativi di responsabilit\u00e0 civile verso terzi per danni da fauna selvatica e di responsabilit\u00e0 civile verso terzi e verso prestatori d\u2019opera (RCT/O) per la Regione Emilia-Romagna", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@15178963", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-07-13T00:00:00+02:00", 
-      "Description": "Appalto specifico per la fornitura di un vaccino antinfluenzale split/subunit\u00e0 2026-2027", 
-      "Subject": [], 
-      "Title": "VACCINO ANTINFLUENZALE SPLIT/SUBUNITA' 2026-2027", 
-      "UID": "e2101c0bd65745f7bc066d9535f49fbb", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Appalto specifico per la fornitura di un vaccino antinfluenzale split/subunit\u00e0 2026-2027", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-07-12T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@15178963", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-07-24T14:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "VACCINO ANTINFLUENZALE SPLIT/SUBUNITA' 2026-2027", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@14657889", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-06-24T23:00:00+01:00", 
-      "
+      "title": "Procedura aperta per l'affidamento dei servizi assicurativi di responsabilit\u00e0 civile verso terzi per danni da fauna selvatica e di responsabilit\u

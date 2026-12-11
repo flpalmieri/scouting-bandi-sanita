@@ -1,6 +1,17 @@
 {
- "totale_dichiarato": 11,
+ "totale_dichiarato": 14,
  "voci": [
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "ACQUISTO DI VIALS E INSERTI PER AUTOCAMPIONATORE GC/MS",
+   "avviso_per": "Forniture",
+   "pubblicazione": "11/12/2026",
+   "scadenza": "15/12/2026",
+   "codice": "A00510",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00510"
+  },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
    "tipologia": "Altro",
@@ -11,6 +22,28 @@
    "codice": "A00514",
    "stato": "In corso",
    "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Altro",
+   "titolo": "Fornitura e posa in opera di una Sterilizzatrice chimica a freddo da installare nella Centrale di Sterilizzazione del P.O. \"San Marco\"",
+   "avviso_per": "Forniture",
+   "pubblicazione": "11/12/2026",
+   "scadenza": "21/12/2026",
+   "codice": "A00518",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00518"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "ACQUISTO DI CARTA FILTRO 50X50 CM 67 GR AL M2",
+   "avviso_per": "Forniture",
+   "pubblicazione": "11/12/2026",
+   "scadenza": "22/12/2026",
+   "codice": "A00516",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00516"
   },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",

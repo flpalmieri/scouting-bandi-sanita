@@ -2,24 +2,6 @@
  "totale_dichiarato": 62,
  "righe": [
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8570 - Servizio di Assistenza e manutenzione correttiva, adeguativa e opzionali interventi di manutenzione evolutiva a richiesta sull’applicativo “ARAM – archivio regionale amianto”",
-   "tipologia": "Servizi",
-   "scadenza": "11/12/2026 12:00",
-   "id": "26380"
-  },
-  {
-   "procedura": "UE - Procedura Negoziata",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "24FAR001.88.CUC- Farmaci Esclusivi - ZIIHERA",
-   "tipologia": "Forniture",
-   "scadenza": "11/12/2026 12:00",
-   "id": "26420"
-  },
-  {
    "procedura": "Altro",
    "ente": "COMUNE DI VISCO",
    "protocollo": "",
@@ -27,51 +9,6 @@
    "tipologia": "Servizi",
    "scadenza": "12/12/2026 12:00",
    "id": "26375"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNE DI UDINE",
-   "protocollo": "",
-   "titolo": "Servizio di assistenza e manutenzione dell'impianto di videosorveglianza urbana e impianto di lettura targhe del Comune di Udine per gli anni 2027-2030.",
-   "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26257"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
-   "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26158"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26282"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
-   "protocollo": "",
-   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
-   "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26432"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26280"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -86,10 +23,28 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "25SER001 SERVIZIO DI NUTRIZIONE PARENTERALE DOMICILIARE",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26280"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
+   "protocollo": "",
+   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
    "tipologia": "Servizi",
-   "scadenza": "14/12/2026 13:00",
-   "id": "26239"
+   "scadenza": "14/12/2026 12:00",
+   "id": "26432"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
+   "tipologia": "Forniture",
+   "scadenza": "14/12/2026 12:00",
+   "id": "26282"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -146,15 +101,6 @@
    "id": "26125"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Comune di Gorizia",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26402"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
    "protocollo": "",
@@ -173,6 +119,15 @@
    "id": "26263"
   },
   {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "Comune di Gorizia",
+   "protocollo": "",
+   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26402"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -183,21 +138,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
-   "tipologia": "Forniture",
-   "scadenza": "23/12/2026 12:00",
-   "id": "26334"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
    "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
    "id": "26254"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
+   "tipologia": "Forniture",
+   "scadenza": "23/12/2026 12:00",
+   "id": "26334"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -216,6 +171,15 @@
    "tipologia": "Forniture",
    "scadenza": "28/12/2026 10:00",
    "id": "26416"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata previa pubblicazione di avviso",
+   "ente": "Fondazione Teatro Nuovo Giovanni da Udine",
+   "protocollo": "",
+   "titolo": "servizio manutenzione impianti Fondazione Teatro Nuovo Giovanni da Udine",
+   "tipologia": "Servizi",
+   "scadenza": "28/12/2026 12:00",
+   "id": "26476"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -255,6 +219,15 @@
   },
   {
    "procedura": "Avviso di preinformazione",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 12:00",
+   "id": "20343"
+  },
+  {
+   "procedura": "Avviso di preinformazione",
    "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
    "protocollo": "",
    "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
@@ -263,13 +236,13 @@
    "id": "23508"
   },
   {
-   "procedura": "Avviso di preinformazione",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
-   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
    "tipologia": "Altro",
-   "scadenza": "31/12/2026 12:00",
-   "id": "20343"
+   "scadenza": "31/12/2026 23:59",
+   "id": "24226"
   },
   {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
@@ -291,15 +264,6 @@
   },
   {
    "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24226"
-  },
-  {
-   "procedura": "Procedura non europea",
    "ente": "Comune di Treppo Ligosullo",
    "protocollo": "",
    "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
@@ -315,6 +279,15 @@
    "tipologia": "Servizi",
    "scadenza": "07/01/2027 12:00",
    "id": "26373"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
+   "tipologia": "Servizi",
+   "scadenza": "11/01/2027 12:00",
+   "id": "26158"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -417,6 +390,24 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "25SER001 SERVIZIO DI NUTRIZIONE PARENTERALE DOMICILIARE",
+   "tipologia": "Servizi",
+   "scadenza": "25/01/2027 13:00",
+   "id": "26239"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "CUC SACILE, BRUGNERA E CANEVA",
+   "protocollo": "",
+   "titolo": "BRUGNERA - SERVIZI TECNICI “DEMOLIZIONE E RICOSTRUZIONE PALESTRA POLIFUNZIONALE TAMAI”,",
+   "tipologia": "Servizi",
+   "scadenza": "25/01/2027 23:59",
+   "id": "26426"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
    "titolo": "ID 8503 - FORNITURA IN MODALITÀ SAAS DI UNA PIATTAFORMA PER LA GESTIONE DEI BENEFICI ECONOMICI E DEI SERVIZI AGLI STUDENTI UNIVERSITARI E DEGLI ITS DEL FRIULI VENEZIA GIULIA",
@@ -441,6 +432,15 @@
    "tipologia": "Servizi",
    "scadenza": "28/01/2027 12:00",
    "id": "26461"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNE DI UDINE",
+   "protocollo": "",
+   "titolo": "Servizio di assistenza e manutenzione dell'impianto di videosorveglianza urbana e impianto di lettura targhe del Comune di Udine per gli anni 2027-2030.",
+   "tipologia": "Servizi",
+   "scadenza": "29/01/2027 12:00",
+   "id": "26257"
   },
   {
    "procedura": "Altro",

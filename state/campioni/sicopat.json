@@ -1,23 +1,14 @@
 {
- "letti": 61,
+ "letti": 59,
  "voci": [
   {
-   "idAtto": 7191,
-   "codein": "SA00000070",
-   "stazioneAppaltante": "COMUNITA' DELLA PAGANELLA",
+   "idAtto": 7183,
+   "codein": "SA00000341",
+   "stazioneAppaltante": "COMUNE DI LAVIS",
    "tipologia": 101,
    "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-03T09:10:36.530+00:00",
-   "descri": "AVVISO MANIFESTAZIONE DI INTERESSE FINALIZZATA ALL'INDIVIDUAZIONE DEL REFERENTE TECNICO ORGANIZZATIVO DEL DISTRETTO FAMIGLIA DELLA PAGANELLA PER UN PERIODO DI TRE ANNI"
-  },
-  {
-   "idAtto": 7184,
-   "codein": "SA00000571",
-   "stazioneAppaltante": "A.P.S.P. GIACOMO CIS",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-11-27T15:50:23.168+00:00",
-   "descri": "Avviso di manifestazione di interesse finalizzato all'affidamento della fornitura di detersivi per i servizi cucina e lavanderia della Apsp Giacomo Cis."
+   "dataPrimaPubb": "2026-11-27T08:46:40.852+00:00",
+   "descri": "“MANUTENZIONE E GESTIONE VERDE CENTRO STORICO ANNO 2027-2029\" CONFORME AI CAM DM 10.03.2020"
   },
   {
    "idAtto": 7193,
@@ -27,15 +18,6 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-03T15:35:28.503+00:00",
    "descri": "AVVISO MANIFESTAZIONE DI INTERESSE FINALIZZATA ALL'INDIVIDUAZIONE DEL REFERENTE TECNICO ORGANIZZATIVO DEL PIANO GIOVANI DI ZONA DELLA PAGANELLA PER L’ANNO 2027."
-  },
-  {
-   "idAtto": 7183,
-   "codein": "SA00000341",
-   "stazioneAppaltante": "COMUNE DI LAVIS",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-11-27T08:46:40.852+00:00",
-   "descri": "“MANUTENZIONE E GESTIONE VERDE CENTRO STORICO ANNO 2027-2029\" CONFORME AI CAM DM 10.03.2020"
   },
   {
    "idAtto": 7181,
@@ -56,15 +38,6 @@
    "descri": "AVVISO PUBBLICO PER LA MANIFESTAZIONE DI INTERESSE - Affidamento in tre lotti del servizio di custodia, pulizia, piccola manutenzione e sicurezza antincendio dei bocciodromi comunali di Mattarello, via Fermi e Canova"
   },
   {
-   "idAtto": 7167,
-   "codein": "SA00000453",
-   "stazioneAppaltante": "COMUNE DI TRENTO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-11-18T10:45:39.632+00:00",
-   "descri": "AVVISO DI MANIFESTAZIONE DI INTERESSE PER SERVIZIO DI SUPPORTO SPECIALISTICO ALLA REDAZIONE DEL PIANO PER L’INVECCHIAMENTO ATTIVO DELLA CITTA’ DI TRENTO"
-  },
-  {
    "idAtto": 7190,
    "codein": "SA00000543",
    "stazioneAppaltante": "COMUNE DI VILLA LAGARINA",
@@ -74,13 +47,13 @@
    "descri": "AVVISO DI MANIFESTAZIONE DI INTERESSE  SERVIZIO DI CONTROLLO PERIODICO E MANUTENZIONE DEI PRESIDI E DEGLI IMPIANTI ANTINCENDIO, DI RIVELAZIONE E ALLARME INCENDIO E DEGLI IMPIANTI ANTINTRUSIONE DEGLI IMMOBILI COMUNALI, TRIENNIO 2027-2029"
   },
   {
-   "idAtto": 7187,
-   "codein": "SA00000248",
-   "stazioneAppaltante": "A.P.S.P. \"REDENTA FLORIANI\"",
+   "idAtto": 7167,
+   "codein": "SA00000453",
+   "stazioneAppaltante": "COMUNE DI TRENTO",
    "tipologia": 101,
    "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-11-30T16:01:10.082+00:00",
-   "descri": "Avviso esplorativo per manifestazione di interesse per l'incarico di estetista/callista per gli ospiti dell'A.P.S.P. \"Redenta Floriani\" di Castel Ivano. "
+   "dataPrimaPubb": "2026-11-18T10:45:39.632+00:00",
+   "descri": "AVVISO DI MANIFESTAZIONE DI INTERESSE PER SERVIZIO DI SUPPORTO SPECIALISTICO ALLA REDAZIONE DEL PIANO PER L’INVECCHIAMENTO ATTIVO DELLA CITTA’ DI TRENTO"
   },
   {
    "idAtto": 7157,
@@ -90,6 +63,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2026-11-16T15:46:22.496+00:00",
    "descri": "AVVISO DI ASTA PUBBLICA FINALIZZATO ALLA VENDITA DI N. 22 CONTAINER"
+  },
+  {
+   "idAtto": 7187,
+   "codein": "SA00000248",
+   "stazioneAppaltante": "A.P.S.P. \"REDENTA FLORIANI\"",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-11-30T16:01:10.082+00:00",
+   "descri": "Avviso esplorativo per manifestazione di interesse per l'incarico di estetista/callista per gli ospiti dell'A.P.S.P. \"Redenta Floriani\" di Castel Ivano. "
   },
   {
    "idAtto": 7180,
@@ -128,15 +110,6 @@
    "descri": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO  Art. 77 D.Lgs. n. 36/2023   propedeutica all’indizione di una procedura di gara per l’affidamento di sistemi di medicazione a pressione negativa per la gestione di ferite difficili per le diverse UU.OO. dell’Azienda Sanitaria Universitaria Integrata del Trentino"
   },
   {
-   "idAtto": 7197,
-   "codein": "SA00000745",
-   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
-   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
-  },
-  {
    "idAtto": 7194,
    "codein": "SA00000235",
    "stazioneAppaltante": "A.P.S.P. BEATO DE TSCHIDERER",
@@ -144,6 +117,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-04T08:41:44.253+00:00",
    "descri": "MANIFESTAZIONE DI INTERESSE DA PARTE DI COOPERATIVE SOCIALI DI TIPO “B” PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE"
+  },
+  {
+   "idAtto": 7197,
+   "codein": "SA00000745",
+   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
+   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
   },
   {
    "idAtto": 7195,
@@ -164,15 +146,6 @@
    "descri": "Avviso per manifestazione di interesse con presentazione preventivo per AD per 3 anni del  servizio raccolta/trasporto/recupero carta e cartone prodotti da Ospedale S. Chiara e  Ospedale S.M. del Carmine Rovereto"
   },
   {
-   "idAtto": 7201,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
-  },
-  {
    "idAtto": 7200,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -180,6 +153,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-09T08:53:40.565+00:00",
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di un sistema ad ultrasuoni a tecnologia piezolettrica per l’U.O. multizonale di Chirurgia Maxillo Facciale e Odontostomatologia di ASUIT"
+  },
+  {
+   "idAtto": 7201,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
   },
   {
    "idAtto": 7192,
@@ -191,15 +173,6 @@
    "descri": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea e Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea), con opzione di ulteriore acquisto nei successivi 24 mesi"
   },
   {
-   "idAtto": 206,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
-   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
-  },
-  {
    "idAtto": 1063,
    "codein": "SA00000634",
    "stazioneAppaltante": "COMUNE DI PALU' DEL FERSINA",
@@ -207,6 +180,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-12-04T10:06:52.572+00:00",
    "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
+  },
+  {
+   "idAtto": 206,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
+   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
   },
   {
    "idAtto": 6540,
@@ -263,15 +245,6 @@
    "descri": "de 240/2022 ADESIONE ALLA CONVENZIONE PER LA FORNITURA DI LICENZE GOOGLE WORKSPACE E SERVIZI ACCESSORI, SOTTOSCRITTA DALLA PROVINCIA AUTONOMA DI TRENTO, AGENZIA PROVINCIALE PER GLI APPALTI E CONTRATTI E TELECOM ITALIA S.P.A. - PERIODO 01.12.2022 - 31.03.2027"
   },
   {
-   "idAtto": 663,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
-  },
-  {
    "idAtto": 662,
    "codein": "SA00000800",
    "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
@@ -281,6 +254,15 @@
    "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER I SERVIZI DI ASSISTENZA DOMICILIARE E DI CONTESTO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
+   "idAtto": 663,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
+  },
+  {
    "idAtto": 4335,
    "codein": "SA00000166",
    "stazioneAppaltante": "COMUNE DI NAGO-TORBOLE",
@@ -288,33 +270,6 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2023-10-11T09:52:17.877+00:00",
    "descri": "Adesione alla convenzione A.P.A.C. sul portale Mercurio, per la fornitura di servizi di desktop outsourcing e la locazione operativa di apparecchiature hardware, stipulata fra la Provincia Autonoma di Trento tramite A.P.A.C. e la capogruppo Dedagroup S.p.A. e Dexit S.r.l.: affidamento dei servizi tramite il soggetto gestore Trentino Digitale S.p.A. di Trento (Sistema Informativo Elettronico Trentino SINET). CIG convenzione quadro APAC 95643027B0"
-  },
-  {
-   "idAtto": 5507,
-   "codein": "SA00000624",
-   "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-11-14T12:14:05.904+00:00",
-   "descri": "Avviso pubblico per  l’iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi di Intervento educativo domiciliare per minori, adulti, persone con disabilità e di Spazio Neutro a favore di cittadini residenti nei Comuni della Comunità Alto Garda e Ledro."
-  },
-  {
-   "idAtto": 5583,
-   "codein": "SA00000070",
-   "stazioneAppaltante": "COMUNITA' DELLA PAGANELLA",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-12-09T11:41:01.431+00:00",
-   "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI\nAVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI\nACCREDITATI PER L’EROGAZIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER\nMINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A\n\nFAVORE DI RESIDENTI NELLA COMUNITA’ DELLA PAGANELLA\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. b) della L.P. 27 luglio 2007 n.13"
-  },
-  {
-   "idAtto": 5586,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-12-12T09:59:17.310+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER: MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 5598,
@@ -344,6 +299,15 @@
    "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NELLA COMUNITA’ DELLA VALLE DI CEMBRA "
   },
   {
+   "idAtto": 5507,
+   "codein": "SA00000624",
+   "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2022-11-14T12:14:05.904+00:00",
+   "descri": "Avviso pubblico per  l’iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi di Intervento educativo domiciliare per minori, adulti, persone con disabilità e di Spazio Neutro a favore di cittadini residenti nei Comuni della Comunità Alto Garda e Ledro."
+  },
+  {
    "idAtto": 4133,
    "codein": "SA00000624",
    "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
@@ -351,6 +315,51 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2022-12-07T11:33:42.128+00:00",
    "descri": "Avviso pubblico per l'iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi socio assistenziali residenziali e semiresidenziali per persone con disabilità e interventi di accompagnamento al lavoro. "
+  },
+  {
+   "idAtto": 1109,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-12-31T07:54:26.979+00:00",
+   "descri": "L.P. 13/2007, ART. 22, COMMA 3, LETT. B) - ATTO DI INDIRIZZO ED APPROVAZIONE ATTI PROCEDURA DI ACCREDITAMENTO PER L'ISTITUZIONE DI UN ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI RESIDENZIALI E SEMI RESIDENZIALI PER PERSONE CON DISABILITÀ RESIDENTI IN UNO DEI COMUNI DELLA COMUNITÀ TERRITORIALE DELLA VAL DI FIEMME."
+  },
+  {
+   "idAtto": 5583,
+   "codein": "SA00000070",
+   "stazioneAppaltante": "COMUNITA' DELLA PAGANELLA",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2022-12-09T11:41:01.431+00:00",
+   "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI\nAVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI\nACCREDITATI PER L’EROGAZIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER\nMINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A\n\nFAVORE DI RESIDENTI NELLA COMUNITA’ DELLA PAGANELLA\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. b) della L.P. 27 luglio 2007 n.13"
+  },
+  {
+   "idAtto": 5586,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2022-12-12T09:59:17.310+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER: MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
+  },
+  {
+   "idAtto": 1625,
+   "codein": "SA00000381",
+   "stazioneAppaltante": "CONSORZIO BIM CHIESE",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2025-05-20T10:46:49.617+00:00",
+   "descri": "PROVVEDIMENTO DI NOMINA COMMISSIONE DI GARA E CV DEI COMPONENTI DELLA STESSA "
+  },
+  {
+   "idAtto": 1624,
+   "codein": "SA00000381",
+   "stazioneAppaltante": "CONSORZIO BIM CHIESE",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2025-05-20T10:36:34.262+00:00",
+   "descri": "AVVISO SUI RISULTATI PROCEDURA NEGOZIATA . AGGIUDICAZIONE"
   },
   {
    "idAtto": 4128,
@@ -371,31 +380,13 @@
    "descri": "Affido all'Azienda speciale ASIF - Chimelli dei servizi all'infanzia, ai giovani e alla famiglia per il periodo 2022-2027; approvazione schema di contratto di servizio."
   },
   {
-   "idAtto": 1109,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "idAtto": 5484,
+   "codein": "SA00000166",
+   "stazioneAppaltante": "COMUNE DI NAGO-TORBOLE",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-12-31T07:54:26.979+00:00",
-   "descri": "L.P. 13/2007, ART. 22, COMMA 3, LETT. B) - ATTO DI INDIRIZZO ED APPROVAZIONE ATTI PROCEDURA DI ACCREDITAMENTO PER L'ISTITUZIONE DI UN ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI RESIDENZIALI E SEMI RESIDENZIALI PER PERSONE CON DISABILITÀ RESIDENTI IN UNO DEI COMUNI DELLA COMUNITÀ TERRITORIALE DELLA VAL DI FIEMME."
-  },
-  {
-   "idAtto": 1624,
-   "codein": "SA00000381",
-   "stazioneAppaltante": "CONSORZIO BIM CHIESE",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2025-05-20T10:36:34.262+00:00",
-   "descri": "AVVISO SUI RISULTATI PROCEDURA NEGOZIATA . AGGIUDICAZIONE"
-  },
-  {
-   "idAtto": 1625,
-   "codein": "SA00000381",
-   "stazioneAppaltante": "CONSORZIO BIM CHIESE",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2025-05-20T10:46:49.617+00:00",
-   "descri": "PROVVEDIMENTO DI NOMINA COMMISSIONE DI GARA E CV DEI COMPONENTI DELLA STESSA "
+   "dataPrimaPubb": "2022-11-02T07:32:56.048+00:00",
+   "descri": "Approvazione convenzione di servizio per affidamento alla società in house Gestel srl per la gestione delle entrate comunali (IMIS,TARI Acquedotto e Fognatura)."
   },
   {
    "idAtto": 2819,
@@ -405,15 +396,6 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2022-11-02T13:28:42.461+00:00",
    "descri": "Istituzione di elenchi aperti di soggetti prestatori in possesso di idoneo accreditamento provinciale con i quali stipulare convenzioni per l'affidamento, mediante l'utilizzo dei buoni di servizio ai sensi dell'art. 22, co. 3, lett. b) della l.p. 13/2007, di interventi educativi domiciliari per minori, adulti e persone con disabilità e di interventi di spazio neutro a favore di residenti nell'ambito territoriale della Comunita' Alta Valsugana e Bersntol"
-  },
-  {
-   "idAtto": 5484,
-   "codein": "SA00000166",
-   "stazioneAppaltante": "COMUNE DI NAGO-TORBOLE",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-11-02T07:32:56.048+00:00",
-   "descri": "Approvazione convenzione di servizio per affidamento alla società in house Gestel srl per la gestione delle entrate comunali (IMIS,TARI Acquedotto e Fognatura)."
   },
   {
    "idAtto": 5511,
@@ -443,6 +425,15 @@
    "descri": "AVVISO PUBBLICO n. 1/2025  PER L’ISCRIZIONE ALL’ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI RESIDENZIALI E SEMIRESIDENZIALI PER PERSONE CON DISABILITÀ RESIDENTI NEI COMUNI DELLA COMUNITÀ DELLA VALLE DI SOLE – TRIENNIO 2026-2028"
   },
   {
+   "idAtto": 6400,
+   "codein": "SA00000619",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2025-11-26T14:04:41.500+00:00",
+   "descri": "AVVISO PUBBLICO 3/2025 PER L’ISCRIZIONE ALL’ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI DI ACCOMPAGNAMENTO AL LAVORO PER PERSONE CON FRAGILITA’, VULNERABILITA’ O PERSONE CON DISABILITA’ RESIDENTI NEI COMUNI DELLA COMUNITÀ DELLA VALLE DI SOLE – TRIENNIO 2026-2028"
+  },
+  {
    "idAtto": 6399,
    "codein": "SA00000619",
    "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
@@ -461,13 +452,13 @@
    "descri": "Avviso pubblico per l’iscrizione all'elenco aperto di soggetti prestatori accreditati per la realizzazione attraverso buoni di servizio del servizio di assistenza domiciliare e di contesto per persone residenti nell'ambito territoriale della Comunità delle Giudicarie"
   },
   {
-   "idAtto": 6400,
-   "codein": "SA00000619",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "idAtto": 1099,
+   "codein": "SA00000390",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DEI LAGHI",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2025-11-26T14:04:41.500+00:00",
-   "descri": "AVVISO PUBBLICO 3/2025 PER L’ISCRIZIONE ALL’ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI DI ACCOMPAGNAMENTO AL LAVORO PER PERSONE CON FRAGILITA’, VULNERABILITA’ O PERSONE CON DISABILITA’ RESIDENTI NEI COMUNI DELLA COMUNITÀ DELLA VALLE DI SOLE – TRIENNIO 2026-2028"
+   "dataPrimaPubb": "2024-12-20T18:02:03.537+00:00",
+   "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI\nAVVISO PUBBLICO  - avvalimento ELENCHI APERTI del Comune di Trento e del Comune di Rovereto  DI SOGGETTI ACCREDITATI PER LA GESTIONE DI SERVIZI RESIDENZIALI E SEMIRESIDENZIALI PER PERSONE CON DISABILITA' RESIDENTI IN VALLE DEI LAGHI ai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 1215,
@@ -477,15 +468,6 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2025-01-20T14:38:15.132+00:00",
    "descri": "RINNOVO CONTRATTO DI SERVIZIO CON LA SOCIETÀ DI SISTEMA TRENTINO RISCOSSIONI S.P.A.. AFFIDAMENTO DI ATTIVITÀ E FUNZIONI DI RISCOSSIONE STRAGIUDIZIALE E COATTIVA DELLE ENTRATE TRIBUTARIE, PATRIMONIALI ED ASSIMILATE DEL COMUNE DI FIEROZZO"
-  },
-  {
-   "idAtto": 1099,
-   "codein": "SA00000390",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DEI LAGHI",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-12-20T18:02:03.537+00:00",
-   "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI\nAVVISO PUBBLICO  - avvalimento ELENCHI APERTI del Comune di Trento e del Comune di Rovereto  DI SOGGETTI ACCREDITATI PER LA GESTIONE DI SERVIZI RESIDENZIALI E SEMIRESIDENZIALI PER PERSONE CON DISABILITA' RESIDENTI IN VALLE DEI LAGHI ai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 4023,
@@ -515,21 +497,21 @@
    "descri": "BANDO \nPER l’erogazione di un finanziamento a contributo ai sensi dell’art. 5, comma 1 ter della Legge Provinciale per il Volontariato (L.P. 13 febbraio 1992, n. 8) in favore di un ENTE DEL TERZO SETTORE per la gestione di un progetto di Attività DI AGGREGAZIONE per ragazzi dellA SCUOLA SECONDARIA DI PRIMO GRADO Di Vezzano mediante la stipula di una convenzione ai sensi dell’art. 56 del Codice del Terzo Settore (D. Lgs. 3 luglio 2017, n. 117). \nPERIODO 36 MESI"
   },
   {
-   "idAtto": 2980,
-   "codein": "SA00000390",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DEI LAGHI",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2023-02-28T16:34:05.371+00:00",
-   "descri": "Incarico DEL SERVIZIO DI COLONIA ESTIVA DIURNA 2023, EVENTUALMENTE RIPETIBILE PER L’ANNO 2024."
-  },
-  {
    "idAtto": 2981,
    "codein": "SA00000390",
    "stazioneAppaltante": "COMUNITA' DELLA VALLE DEI LAGHI",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2023-02-28T17:48:49.052+00:00",
+   "descri": "Incarico DEL SERVIZIO DI COLONIA ESTIVA DIURNA 2023, EVENTUALMENTE RIPETIBILE PER L’ANNO 2024."
+  },
+  {
+   "idAtto": 2980,
+   "codein": "SA00000390",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DEI LAGHI",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2023-02-28T16:34:05.371+00:00",
    "descri": "Incarico DEL SERVIZIO DI COLONIA ESTIVA DIURNA 2023, EVENTUALMENTE RIPETIBILE PER L’ANNO 2024."
   },
   {

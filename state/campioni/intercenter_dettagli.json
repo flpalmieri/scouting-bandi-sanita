@@ -92,6 +92,22 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19408522",
+  "title": "SOLVENTUM AUSL MODENA",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.999,99 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-16T17:00:00+00:00",
+  "pubdate": "2026-12-11T14:06:20+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135313",
   "title": "SOLVENTUM PER AOU",
   "type": "BANDO_GARA_PORTALE",
@@ -103,6 +119,22 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-16T17:00:00+00:00",
   "pubdate": "2026-12-09T13:24:25+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19406048",
+  "title": "Fornitura delle licenze software e servizio triennale di assistenza e manutenzione dei sistemi di videosorveglianza e lettura targhe",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "UNIONE TERRE D'ACQUA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.860,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-16T11:00:00+00:00",
+  "pubdate": "2026-12-11T10:40:27+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
@@ -144,6 +176,22 @@
     "descrizione": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE"
    }
   ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135298",
+  "title": "Licenze SAP",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DELLA ROMAGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.990,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-15T12:00:00+00:00",
+  "pubdate": "2026-12-11T07:51:06+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
  },
  {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19136257",
@@ -192,65 +240,5 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135259",
-  "title": "SERVIZIO TECNICO DI SUPPORTO GIS (SISTEMA INFORMATIVO GEOGRAFICO) E REDAZIONE MODELLO DATI REGIONALE",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "COMUNE DI SAN GIOVANNI IN PERSICETO",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "9.200,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-11T17:00:00+00:00",
-  "pubdate": "2026-12-10T08:04:31+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18994173",
-  "title": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": null,
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "12.000,00 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-11T17:00:00+00:00",
-  "pubdate": "2026-12-02T16:12:02+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE1B33067C",
-    "lotto": "1",
-    "descrizione": "RDO - AFFIDAMENTO SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE"
-   }
-  ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18500270",
-  "title": "MANUTENZIONE RIS CIS PACS ESTENSA EBIT  SRL Invito dall' Avviso PI499936-26",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI PARMA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "2.065.836,08 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-11T11:00:00+00:00",
-  "pubdate": "2026-11-13T14:43:50+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BD609BA853",
-    "lotto": "1",
-    "descrizione": "SERVIZIO TRIENNALE DI MANUTENZIONE ED ASSISTENZA TECNICA FULL RISK PER IL SISTEMA RIS/CIS/PACS ESTENSA in dotazione all’Azienda Ospedaliero Universitaria di Parma e Servizio di Reperibilità 24/h/7gg"
-   }
-  ]
  }
 ]
