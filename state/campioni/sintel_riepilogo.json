@@ -3,7 +3,7 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 263
+  "righe_lette": 261
  },
  "lombardia_ambito_4": {
   "righe_prima_pagina": 76,
@@ -18,10 +18,10 @@
   "righe_lette": 27
  },
  "lombardia_ambito_7": {
-  "righe_prima_pagina": 91,
+  "righe_prima_pagina": 90,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 91
+  "righe_lette": 90
  },
  "lombardia_ambito_8": {
   "righe_prima_pagina": 22,
@@ -42,7 +42,7 @@
   "righe_lette": 24
  },
  "lombardia": {
-  "righe_lette": 526,
+  "righe_lette": 523,
   "enti_sanitari": {
    "ASST DEI SETTE LAGHI": 14,
    "AZIENDA REGIONALE PER L'INNOVAZIONE E GLI ACQUISTI S.P.A.": 12,
@@ -64,13 +64,13 @@
    "ASST DI CREMONA": 4,
    "ASST DI LODI": 4,
    "ASST NORD MILANO": 4,
-   "ISTITUTO ZOOPROFILATTICO SPERIMENTALE DELLA LOMBARDIA E DELL'EMILIA ROMAGNA \"BRUNO UBERTINI\"": 4,
    "ASST DEGLI SPEDALI CIVILI DI BRESCIA": 3,
    "ASST DI BERGAMO OVEST": 3,
    "ASST DI LECCO": 3,
    "ASST FATEBENEFRATELLI SACCO": 3,
    "ATS DELLA CITTA METROPOLITANA DI MILANO": 3,
    "FONDAZIONE IRCCS CA' GRANDA - OSPEDALE MAGGIORE POLICLINICO": 3,
+   "ISTITUTO ZOOPROFILATTICO SPERIMENTALE DELLA LOMBARDIA E DELL'EMILIA ROMAGNA \"BRUNO UBERTINI\"": 3,
    "A.S.P. - ISTITUZIONI ASSISTENZIALI RIUNITE DI PAVIA": 2,
    "ASST CENTRO SPECIALISTICO ORTOPEDICO TRAUMATOLOGICO GAETANO PINI/CTO": 2,
    "ASST DI PAVIA": 2,
@@ -84,9 +84,9 @@
    "ATS DELLA VAL PADANA": 1,
    "ATS DI BERGAMO": 1
   },
-  "procedure_altri_enti": 348,
+  "procedure_altri_enti": 346,
   "altri_enti": {
-   "COMUNE DI MILANO": 21,
+   "COMUNE DI MILANO": 20,
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 18,
    "PROVINCIA DI BERGAMO": 8,
    "COMUNE DI CASTRO": 6,
@@ -170,7 +170,6 @@
    "COMUNE DI BINASCO": 1,
    "COMUNE DI BLEVIO": 1,
    "COMUNE DI BORGO VIRGILIO": 1,
-   "COMUNE DI BORNO": 1,
    "COMUNE DI BRUGHERIO": 1,
    "COMUNE DI CAMPARADA": 1,
    "COMUNE DI CANEGRATE": 1,
@@ -225,6 +224,7 @@
    "COMUNE DI ROBECCO SUL NAVIGLIO": 1,
    "COMUNE DI RONCELLO": 1,
    "COMUNE DI SALA COMACINA": 1,
+   "COMUNE DI SAN COLOMBANO AL LAMBRO": 1,
    "COMUNE DI SAN DONATO MILANESE": 1,
    "COMUNE DI SAN FERMO DELLA BATTAGLIA": 1,
    "COMUNE DI SAN GENESIO ED UNITI": 1,
@@ -247,7 +247,6 @@
    "COMUNE DI VALDISOTTO": 1,
    "COMUNE DI VERDELLINO": 1,
    "COMUNE DI VIADANA": 1,
-   "COMUNE DI VILLA D'ADDA": 1,
    "COMUNE DI VILLA D'OGNA": 1,
    "COMUNE DI VISANO": 1,
    "COMUNE DI VOGHERA": 1,

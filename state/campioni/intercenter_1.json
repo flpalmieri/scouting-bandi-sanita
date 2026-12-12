@@ -443,18 +443,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@15821625", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@15821625", 
       "@type": "BandoIntercenter", 
       "Date": "2026-08-10T23:00:00+01:00", 
       "Description": "BANDO RETTIFICATO - Procedura aperta per l\u2019affidamento del servizio di tesoreria per le Aziende Sanitarie della Regione Emilia-Romagna 3", 
       "Subject": [], 
       "Title": "Servizio di tesoreria per le Aziende Sanitarie della Regione Emilia-Romagna 3", 
-      "UID": "3306313de49d454bba3367ce057703fc", 
+      "UID": "0dd1af887f1a414c849d17d0609a3693", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "inProgress", 
-        "In corso"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "BANDO RETTIFICATO - Procedura aperta per l\u2019affidamento del servizio di tesoreria per le Aziende Sanitarie della Regione Emilia-Romagna 3", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -1106,4 +1106,4 @@
       "review_state": "published", 
       "scadenza_bando": "2026-07-27T14:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "Procedura aperta per l'affidamento dei servizi assicurativi di responsabilit\u00e0 civile verso terzi per danni da fauna selvatica e di responsabilit\u
+      "title": "Procedura aperta per l'affidamento dei servizi assicurativi di responsabilit\u00e0 civile verso terzi per danni da fauna selvatica e di responsabilit\u00e0 civ

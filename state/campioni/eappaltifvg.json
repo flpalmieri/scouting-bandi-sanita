@@ -1,14 +1,14 @@
 {
- "totale_dichiarato": 62,
+ "totale_dichiarato": 61,
  "righe": [
   {
-   "procedura": "Altro",
-   "ente": "COMUNE DI VISCO",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
    "protocollo": "",
-   "titolo": "Servizio di project management relativo al progetto sovracomunale di rigenerazione urbana denominato “Museo diffuso della resistenza del Friuli Venezia Giulia” tra i Comuni di Gonars, Palmanova e Visco",
+   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
    "tipologia": "Servizi",
-   "scadenza": "12/12/2026 12:00",
-   "id": "26375"
+   "scadenza": "14/12/2026 12:00",
+   "id": "26432"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -23,28 +23,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
+   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26280"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
-   "protocollo": "",
-   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
-   "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26432"
+   "id": "26282"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
+   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
    "tipologia": "Forniture",
    "scadenza": "14/12/2026 12:00",
-   "id": "26282"
+   "id": "26280"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -101,13 +92,13 @@
    "id": "26125"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "Comune di Gorizia",
    "protocollo": "",
-   "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
+   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
    "tipologia": "Servizi",
    "scadenza": "21/12/2026 12:00",
-   "id": "26260"
+   "id": "26402"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -119,22 +110,13 @@
    "id": "26263"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Comune di Gorizia",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
    "protocollo": "",
-   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
+   "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
    "tipologia": "Servizi",
    "scadenza": "21/12/2026 12:00",
-   "id": "26402"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
-   "tipologia": "Forniture",
-   "scadenza": "23/12/2026 12:00",
-   "id": "26338"
+   "id": "26260"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -144,6 +126,15 @@
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
    "id": "26254"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
+   "tipologia": "Forniture",
+   "scadenza": "23/12/2026 12:00",
+   "id": "26338"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -219,15 +210,6 @@
   },
   {
    "procedura": "Avviso di preinformazione",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 12:00",
-   "id": "20343"
-  },
-  {
-   "procedura": "Avviso di preinformazione",
    "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
    "protocollo": "",
    "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
@@ -236,22 +218,13 @@
    "id": "23508"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24226"
-  },
-  {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "procedura": "Avviso di preinformazione",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 23:59",
-   "id": "25341"
+   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 12:00",
+   "id": "20343"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -263,6 +236,15 @@
    "id": "24957"
   },
   {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
+  },
+  {
    "procedura": "Procedura non europea",
    "ente": "Comune di Treppo Ligosullo",
    "protocollo": "",
@@ -270,6 +252,15 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
    "id": "24227"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24226"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -311,19 +302,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "22PRO001 - IMPIANTI COCLEARI",
+   "titolo": "21PRE021.1 - ANESTESIA 3",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26413"
+   "id": "26414"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "21PRE021.1 - ANESTESIA 3",
+   "titolo": "22PRO001 - IMPIANTI COCLEARI",
    "tipologia": "Forniture",
    "scadenza": "13/01/2027 12:00",
-   "id": "26414"
+   "id": "26413"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -380,15 +371,6 @@
    "id": "26433"
   },
   {
-   "procedura": "Asta di Vendita",
-   "ente": "COMUNE DI TRIESTE",
-   "protocollo": "",
-   "titolo": "Asta vendita fabbricato ad uso commerciale ex \"Sacra Hosteria\" e area pertinenziale - Trieste via di Campo Marzio 13",
-   "tipologia": "Vendita/Locazione",
-   "scadenza": "25/01/2027 13:00",
-   "id": "26367"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -396,6 +378,15 @@
    "tipologia": "Servizi",
    "scadenza": "25/01/2027 13:00",
    "id": "26239"
+  },
+  {
+   "procedura": "Asta di Vendita",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Asta vendita fabbricato ad uso commerciale ex \"Sacra Hosteria\" e area pertinenziale - Trieste via di Campo Marzio 13",
+   "tipologia": "Vendita/Locazione",
+   "scadenza": "25/01/2027 13:00",
+   "id": "26367"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -462,21 +453,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "Comune di Muggia",
-   "protocollo": "",
-   "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 00:00",
-   "id": "23067"
-  },
-  {
-   "procedura": "Altro",
    "ente": "COMUNE DI REANA DEL ROJALE",
    "protocollo": "",
    "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
    "tipologia": "Lavori",
    "scadenza": "31/12/2030 00:00",
    "id": "23895"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "Comune di Muggia",
+   "protocollo": "",
+   "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 00:00",
+   "id": "23067"
   },
   {
    "procedura": "Procedura non europea",
@@ -498,21 +489,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
-   "protocollo": "",
-   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "20672"
-  },
-  {
-   "procedura": "Altro",
    "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
    "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "20166"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "protocollo": "",
+   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "20672"
   },
   {
    "procedura": "Altro",
