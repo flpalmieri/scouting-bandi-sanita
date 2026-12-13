@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>352</afs:totRecord>
+<afs:totRecord>353</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1140039&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T22:00:00]]></link>
@@ -38,7 +38,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T09:49:50]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-13T15:58:37]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[31500000-1 - Apparecchi di illuminazione e lampade elettriche]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T09:49:50]]></afs:DtPubblicazioneTecnical>
@@ -48,7 +48,7 @@
 	<category>Bando</category>
 	<pubDate>09/11/2026</pubDate>
 	<description>&lt;strong&gt;Procedura Ripristinata - &lt;/strong&gt; LLPP30 - L.R. 21/11/2024 N.18, ART. 5 COMMA 9 ATTUAZIONE DEGLI INTERVENTI SULLE STRADE RURALI DI CUI ALLA L.R. 17/2023, ART. 7, COMMA 20, TABELLA L. D.G.R. N. 51/59 DEL 18/12/2024 - SISTEMAZIONE DELLE STRADE RURALI NEL COMUNE DI NULVI &lt;strong&gt;Scadenza : 13/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Procedura Ripristinata - </strong> LLPP30 - L.R. 21/11/2024 N.18, ART. 5 COMMA 9 ATTUAZIONE DEGLI INTERVENTI SULLE STRADE RURALI DI CUI ALLA L.R. 17/2023, ART. 7, COMMA 20, TABELLA L. D.G.R. N. 51/59 DEL 18/12/2024 - SISTEMAZIONE DELLE STRADE RURALI NEL COMUNE DI NULVI ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-12%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1047083" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Procedura Ripristinata - </strong> LLPP30 - L.R. 21/11/2024 N.18, ART. 5 COMMA 9 ATTUAZIONE DEGLI INTERVENTI SULLE STRADE RURALI DI CUI ALLA L.R. 17/2023, ART. 7, COMMA 20, TABELLA L. D.G.R. N. 51/59 DEL 18/12/2024 - SISTEMAZIONE DELLE STRADE RURALI NEL COMUNE DI NULVI ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-13%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1047083" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[Unione dei Comuni dell'Anglona e Bassa Valle del Coghinas]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Unione dei Comuni dell'Anglona e Bassa Valle del Coghinas]]></afs:DenominazioneEnte>
@@ -74,7 +74,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-12T19:54:18]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-13T19:40:25]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-09T13:03:31]]></afs:DtPubblicazioneTecnical>
@@ -158,7 +158,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:02:14]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1148369&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1148369&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00]]></link>
 	<category>Bando</category>
 	<pubDate>10/12/2026</pubDate>
 	<description>Affidamento servizi Tecnici per la progettazione in DL., Misura e contabilit&#224;, Coord. Sicurezza, CRE per Lavori di “Restauro Edificio n. 2 in via Asproni/Via Mazzini – Stralcio funzionale n. 2&lt;strong&gt;Scadenza : 13/12/2026&lt;/strong&gt;</description>
@@ -180,7 +180,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -224,7 +224,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T12:46:24]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-12T22:38:05]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[71520000-9 - Servizi di controllo di costruzioni]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:46:24]]></afs:DtPubblicazioneTecnical>
@@ -260,7 +260,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T18:41:46]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-13T18:53:19]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[71240000-2 - Servizi architettonici, di ingegneria e pianificazione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T18:41:46]]></afs:DtPubblicazioneTecnical>
@@ -270,7 +270,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<category>Bando</category>
 	<pubDate>27/11/2026</pubDate>
 	<description>PLUS Trexenta 2026. Servizio integrato per la domiciliarit&#224;, l’autonomia e l’inclusione delle persone fragili. PROCEDURA APERTA AI SENSI DELL&#39;ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL&#39;ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL&#39;OFFERTA ECONOMICAMENTE PI&#217; VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT&#192;/PREZZO AI SENSI DELL&#39;ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[PLUS Trexenta 2026. Servizio integrato per la domiciliarità, l’autonomia e l’inclusione delle persone fragili. PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL'ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO AI SENSI DELL'ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-12%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1087709" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[PLUS Trexenta 2026. Servizio integrato per la domiciliarità, l’autonomia e l’inclusione delle persone fragili. PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL'ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO AI SENSI DELL'ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-13%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1087709" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Unione dei Comuni Trexenta]]></afs:DenominazioneEnte>
@@ -306,7 +306,7 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<category>Bando</category>
 	<pubDate>27/11/2026</pubDate>
 	<description>PLUS Trexenta 2026. Servizio socioeducativo, di Inclusione Sociale e di Sviluppo di Comunit&#224;. PROCEDURA APERTA AI SENSI DELL&#39;ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL&#39;ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL&#39;OFFERTA ECONOMICAMENTE PI&#217; VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT&#192;/PREZZO AI SENSI DELL&#39;ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT&lt;strong&gt;Scadenza : 14/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[PLUS Trexenta 2026. Servizio socioeducativo, di Inclusione Sociale e di Sviluppo di Comunità. PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL'ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO AI SENSI DELL'ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-12%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1093672" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[PLUS Trexenta 2026. Servizio socioeducativo, di Inclusione Sociale e di Sviluppo di Comunità. PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AI SENSI DELL'ART. 59 DEL D.LGS. 36/2023, CON AGGIUDICAZIONE SECONDO IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA, INDIVIDUATA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO AI SENSI DELL'ART. 108 DEL D.LGS. 36/2023, MEDIANTE PIATTAFORMA SARDEGNACAT]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-13%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1093672" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[Unione dei Comuni Trexenta]]></afs:DenominazioneEnte>
@@ -364,4 +364,4 @@ Piano straordinario edilizia scolastica Iscol@. Programma asse I - Scuole del nu
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<a
+	<afs

@@ -3,13 +3,13 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 261
+  "righe_lette": 259
  },
  "lombardia_ambito_4": {
-  "righe_prima_pagina": 76,
+  "righe_prima_pagina": 74,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 76
+  "righe_lette": 74
  },
  "lombardia_ambito_5": {
   "righe_prima_pagina": 27,
@@ -42,15 +42,15 @@
   "righe_lette": 24
  },
  "lombardia": {
-  "righe_lette": 523,
+  "righe_lette": 519,
   "enti_sanitari": {
    "ASST DEI SETTE LAGHI": 14,
    "AZIENDA REGIONALE PER L'INNOVAZIONE E GLI ACQUISTI S.P.A.": 12,
    "ASST DELLA VALTELLINA E DELL'ALTO LARIO": 10,
    "ASST LARIANA": 9,
+   "FONDAZIONE IRCCS ISTITUTO NAZIONALE DEI TUMORI": 9,
    "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA": 9,
    "ASST RHODENSE": 8,
-   "FONDAZIONE IRCCS ISTITUTO NAZIONALE DEI TUMORI": 8,
    "ASST DI CREMA": 7,
    "FONDAZIONE IRCCS SAN GERARDO DEI TINTORI DI MONZA": 7,
    "AGENZIA REGIONALE EMERGENZA URGENZA (AREU 118)": 6,
@@ -84,11 +84,11 @@
    "ATS DELLA VAL PADANA": 1,
    "ATS DI BERGAMO": 1
   },
-  "procedure_altri_enti": 346,
+  "procedure_altri_enti": 341,
   "altri_enti": {
    "COMUNE DI MILANO": 20,
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 18,
-   "PROVINCIA DI BERGAMO": 8,
+   "PROVINCIA DI BERGAMO": 7,
    "COMUNE DI CASTRO": 6,
    "COMUNE DI INVERUNO": 6,
    "COMUNE DI RHO": 6,
@@ -99,7 +99,6 @@
    "COMUNE DI ROSATE": 5,
    "PROVINCIA DI LECCO": 5,
    "PROVINCIA DI SONDRIO": 5,
-   "AZIENDA SPECIALE SERVIZI DI AGRATE BRIANZA": 4,
    "BRIANZACQUE S.R.L.": 4,
    "COMUNE DI CERNUSCO SUL NAVIGLIO": 4,
    "COMUNE DI LOMAZZO": 4,
