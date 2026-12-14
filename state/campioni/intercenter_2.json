@@ -3,15 +3,44 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=45000", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=45500", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19462967", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-14T00:00:00+01:00", 
+      "Description": "Procedura aperta per l'affidamento delle opere di urbanizzazione primaria funzionali all'attuazione del comparto P.I.P. \"Santa Caterina\", in Comune di Modena", 
+      "Subject": [], 
+      "Title": "OPERE URBANIZZAZIONE PIP SANTA CATERINA", 
+      "UID": "5296d426be994c2f96513fa47fb42773", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Procedura aperta per l'affidamento delle opere di urbanizzazione primaria funzionali all'attuazione del comparto P.I.P. \"Santa Caterina\", in Comune di Modena", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-13T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19462967", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-11T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "OPERE URBANIZZAZIONE PIP SANTA CATERINA", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18306593", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-11T00:00:00+01:00", 
-      "Description": "FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
+      "Description": "BANDO RETTIFICATO - FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
       "Subject": [], 
       "Title": "FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
       "UID": "1224a9440d33472994a23c794e89f3f2", 
@@ -21,7 +50,7 @@
         "open", 
         "Attivo"
       ], 
-      "description": "FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
+      "description": "BANDO RETTIFICATO - FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
       "design_italia_meta_type": "Bando Intercenter", 
       "effective": "2026-11-10T23:00:00+00:00", 
       "enhanced_links_enabled": null, 
@@ -31,7 +60,7 @@
       "image_scales": null, 
       "mime_type": "text/plain", 
       "review_state": "published", 
-      "scadenza_bando": "2027-02-10T12:00:00+00:00", 
+      "scadenza_bando": "2027-02-10T12:20:00+00:00", 
       "tipologia_bando": null, 
       "title": "FORNITURA DI SISTEMI DI PREPREANALITICA, PREANALITICA, CHIMICA/IMMUNOMETRIA E POSTANALITICA PER LE NECESSITA\u2019 DEI LABORATORI ANALISI", 
       "type_title": "Bando Intercenter"
@@ -237,6 +266,35 @@
       "scadenza_bando": "2027-01-21T07:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "procedura negoziata ai sensi dell\u201950 co 1 lett e) Codice Contratti Pubblici per l\u2019affidamento, tramite RDO Intercent-ER, del servizio Disaster Recovery Plan di durata 24 mesi occorrente al presidio ospedaliero Arcispedale Santa Maria Nuova dell\u2019Azien", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19407013", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-14T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
+      "Subject": [], 
+      "Title": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
+      "UID": "a5bf72852892477a8d7aca78949cb879", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-13T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19407013", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-20T17:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -849,56 +907,4 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18499939", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-26T00:00:00+01:00", 
-      "Description": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DI CONTRATTI PUBBLICI DI FORNITURE DI DISPOSITIVI PER CONTENIMENTO E POSIZIONAMENTO PAZIENTE SUDDIVISA IN 10 LOTTI AGGIUDICABILI SINGOLARMENTE CON IL CRITERIO DELL\u2019OFFERTA ECONOMICAMENTE PI\u00d9 VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT\u00c0/PREZZO E CON IL CRITERIO DEL  MINOR PREZZO", 
-      "Subject": [], 
-      "Title": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DI CONTRATTI PUBBLICI DI FORNITURE DI DISPOSITIVI PER CONTENIMENTO E POSIZIONAMENTO PAZIENTE SUDDIVISA IN 10 LOTTI", 
-      "UID": "bf92d5e80ddc4c6e982f26603ba48de3", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DI CONTRATTI PUBBLICI DI FORNITURE DI DISPOSITIVI PER CONTENIMENTO E POSIZIONAMENTO PAZIENTE SUDDIVISA IN 10 LOTTI AGGIUDICABILI SINGOLARMENTE CON IL CRITERIO DELL\u2019OFFERTA ECONOMICAMENTE PI\u00d9 VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT\u00c0/PREZZO E CON IL CRITERIO DEL  MINOR PREZZO", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-25T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18499939", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-12T15:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DI CONTRATTI PUBBLICI DI FORNITURE DI DISPOSITIVI PER CONTENIMENTO E POSIZIONAMENTO PAZIENTE SUDDIVISA IN 10 LOTTI", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18661791", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-26T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI RELATIVI ALL\u2019INTERVENTO PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021 - 2027 - IMPRONTA VERDE E NEUTRALIT\u00c0 CLIMATICA - BO2.2.7.2. A - BO2.2.7.2.A.4  RIQUALIFICAZIONE PIAZZETTA CEVENINI", 
-      "Subject": [], 
-      "Title": "PN Metro Plus BO2.2.7.2.A.4  RIQUALIFICAZIONE PIAZZETTA CEVENINI", 
-      "UID": "efcda1538a5b44d78725c62fddd4d6b2", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI RELATIVI ALL\u2019INTERVENTO PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021 - 2027 - IMPRONTA VERDE E NEUTRALIT\u00c0 CLIMATICA - BO2.2.7.2. A - BO2.2.7.2.A.4  RIQUALIFICAZIONE PIAZZETTA CEVENINI", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-25T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18661791", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "202
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18499

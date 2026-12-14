@@ -3,42 +3,6 @@
  "righe": [
   {
    "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
-   "protocollo": "",
-   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
-   "tipologia": "Servizi",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26432"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRE004 - VITRECTOMIA E FACOEMULSIFICAZIONE",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26281"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26PRE005 - PRODOTTI PER VIDEOLAPAROSCOPIA",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26282"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "24PRE002.1 - Materiale per neurochirurgia",
-   "tipologia": "Forniture",
-   "scadenza": "14/12/2026 12:00",
-   "id": "26280"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
    "ente": "COMUNE DI UDINE",
    "protocollo": "",
    "titolo": "Servizio di raccolta, trasporto e smaltimento spoglie animali d'affezione 2027-2029",
@@ -56,6 +20,15 @@
    "id": "26403"
   },
   {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
+   "protocollo": "",
+   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
+   "tipologia": "Servizi",
+   "scadenza": "16/12/2026 12:00",
+   "id": "26432"
+  },
+  {
    "procedura": "Affidamento diretto",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
@@ -63,15 +36,6 @@
    "tipologia": "Servizi",
    "scadenza": "17/12/2026 18:00",
    "id": "26443"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Comune di San Vito al Tagliamento",
-   "protocollo": "",
-   "titolo": "Gestione asilo nido 2027/2031",
-   "tipologia": "Servizi",
-   "scadenza": "18/12/2026 12:00",
-   "id": "26314"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -84,12 +48,30 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
+   "ente": "Comune di San Vito al Tagliamento",
+   "protocollo": "",
+   "titolo": "Gestione asilo nido 2027/2031",
+   "tipologia": "Servizi",
+   "scadenza": "18/12/2026 12:00",
+   "id": "26314"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
    "titolo": "24SER049 SERVIZIO DI ABBATTIMENTO ANIMALI",
    "tipologia": "Servizi",
    "scadenza": "18/12/2026 13:00",
    "id": "26125"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
+   "protocollo": "",
+   "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
+   "tipologia": "Servizi",
+   "scadenza": "21/12/2026 12:00",
+   "id": "26263"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -102,30 +84,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
-   "protocollo": "",
-   "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26263"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
    "protocollo": "",
    "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
    "tipologia": "Servizi",
    "scadenza": "21/12/2026 12:00",
    "id": "26260"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
-   "tipologia": "Forniture",
-   "scadenza": "23/12/2026 12:00",
-   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -144,6 +108,15 @@
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
    "id": "26334"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "tipologia": "Forniture",
+   "scadenza": "23/12/2026 12:00",
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -227,13 +200,13 @@
    "id": "20343"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
    "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
-   "id": "24957"
+   "id": "24227"
   },
   {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
@@ -245,13 +218,22 @@
    "id": "25341"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
    "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
    "scadenza": "31/12/2026 23:59",
-   "id": "24227"
+   "id": "24957"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "ASP \"Daniele Moro\"",
+   "protocollo": "",
+   "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "26489"
   },
   {
    "procedura": "Procedura non europea",
@@ -282,21 +264,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
-   "tipologia": "Forniture",
-   "scadenza": "12/01/2027 12:00",
-   "id": "26431"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
    "protocollo": "",
    "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
    "tipologia": "Lavori",
    "scadenza": "12/01/2027 12:00",
    "id": "26392"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
+   "tipologia": "Forniture",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26431"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -317,13 +299,13 @@
    "id": "26413"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
+   "procedura": "UE - Procedura Aperta",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
-   "tipologia": "Vendita/Locazione",
+   "titolo": "AVVISO PUBBLICO DI RICERCA DI MERCATO PER LA CONCESSIONE DI SPAZI DELL’IMMOBILE DI PROPRIETÀ REGIONALE SITO IN UDINE, VIALE UNGHERIA N. 43 DENOMINATO “CASA DELLO STUDENTE” A GESTORI DI INFRASTRUTTURE DI COMUNICAZIONE ELETTRONICA",
+   "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
-   "id": "26434"
+   "id": "26479"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -333,6 +315,15 @@
    "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
    "id": "26259"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
+   "protocollo": "",
+   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
+   "tipologia": "Vendita/Locazione",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26434"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -434,6 +425,15 @@
    "id": "26257"
   },
   {
+   "procedura": "Asta di Vendita",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Asta vendita fabbricato ad uso artigianale/officina-carrozzeria - Trieste via di Campo Marzio 11",
+   "tipologia": "Vendita/Locazione",
+   "scadenza": "22/02/2027 13:00",
+   "id": "26478"
+  },
+  {
    "procedura": "Altro",
    "ente": "COMUNITÀ DI MONTAGNA DEL GEMONESE",
    "protocollo": "",
@@ -453,21 +453,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "COMUNE DI REANA DEL ROJALE",
-   "protocollo": "",
-   "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2030 00:00",
-   "id": "23895"
-  },
-  {
-   "procedura": "Altro",
    "ente": "Comune di Muggia",
    "protocollo": "",
    "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 00:00",
    "id": "23067"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "COMUNE DI REANA DEL ROJALE",
+   "protocollo": "",
+   "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2030 00:00",
+   "id": "23895"
   },
   {
    "procedura": "Procedura non europea",
@@ -489,6 +489,24 @@
   },
   {
    "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "23766"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "COMUNE DI MERETO DI TOMBA",
+   "protocollo": "",
+   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "22095"
+  },
+  {
+   "procedura": "Altro",
    "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
    "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
@@ -504,24 +522,6 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "20672"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "COMUNE DI MERETO DI TOMBA",
-   "protocollo": "",
-   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "22095"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "23766"
   },
   {
    "procedura": "Altro",

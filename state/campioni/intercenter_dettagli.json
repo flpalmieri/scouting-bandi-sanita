@@ -124,6 +124,22 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017643",
+  "title": "RIA n. 1274/2026",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ART-ER ",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "59.100,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-16T13:10:00+00:00",
+  "pubdate": "2026-12-14T15:08:20+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19406048",
   "title": "Fornitura delle licenze software e servizio triennale di assistenza e manutenzione dei sistemi di videosorveglianza e lettura targhe",
   "type": "BANDO_GARA_PORTALE",
@@ -221,22 +237,6 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-15T11:00:00+00:00",
   "pubdate": "2026-12-09T14:58:27+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19016319",
-  "title": "INAZ- RINNOVO CANONE PROCEDURE INAZ",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "ACER - AZIENDA CASA EMILIA-ROMAGNA DELLA PROVINCIA DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "31.303,53 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-13T22:30:00+00:00",
-  "pubdate": "2026-12-03T15:24:30+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
