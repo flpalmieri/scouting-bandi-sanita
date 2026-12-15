@@ -84,10 +84,22 @@
     font: inherit; font-size: .9rem; color: var(--inchiostro); background: var(--superficie);
     border: 1px solid var(--linea); border-radius: 6px; padding: 7px 9px; width: 100%;
   }
-  .filtri input:focus-visible, .filtri select:focus-visible, .stato select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible {
+  .filtri input:focus-visible, .filtri select:focus-visible, .stato select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible, dialog input:focus-visible {
     outline: 2px solid var(--accento); outline-offset: 2px;
   }
-  .conteggio { font-size: .85rem; color: var(--tenue); margin: 8px 0 0; }
+  .barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin: 8px 0 0; }
+  .conteggio { font-size: .85rem; color: var(--tenue); margin: 0; }
+  .barra .azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: .82rem; color: var(--tenue); }
+
+  /* Pulsanti */
+  .bottone {
+    font: 500 .85rem var(--testo); color: var(--inchiostro); background: var(--superficie);
+    border: 1px solid var(--linea); border-radius: 6px; padding: 6px 12px; cursor: pointer;
+  }
+  .bottone:hover:not(:disabled) { border-color: var(--accento); color: var(--accento); }
+  .bottone:disabled { opacity: .55; cursor: default; }
+  .bottone.primario { background: var(--accento); border-color: var(--accento); color: var(--superficie); }
+  .bottone.primario:hover:not(:disabled) { color: var(--superficie); filter: brightness(1.08); }
 
   /* Gruppi */
   section.gruppo { margin-top: 30px; }
@@ -110,6 +122,7 @@
   }
   .riga.evidenziata { background: var(--evidenza); transition: background .6s; }
   .riga.scartata { opacity: .5; }
+  .riga.scartata:focus-within { opacity: 1; }
   .conto { font-family: var(--cifre); color: var(--colore); line-height: 1; text-align: right; padding-top: 2px; }
   .conto b { display: block; font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; }
   .conto small { font-size: .78rem; font-weight: 500; color: var(--tenue); }
@@ -128,6 +141,35 @@
   .motivo { font-size: .8rem; color: var(--tenue); margin: 6px 0 0; }
   .stato { display: grid; gap: 6px; font-size: .8rem; color: var(--tenue); }
   .stato .data { font: 500 .9rem var(--cifre); color: var(--inchiostro); }
+  .motivo-scarto {
+    font: inherit; font-size: .8rem; color: var(--tenue); background: none; border: 0; padding: 0;
+    text-align: left; cursor: pointer; text-decoration: underline; text-decoration-style: dotted;
+    text-underline-offset: 3px; overflow-wrap: anywhere;
+  }
+  .motivo-scarto:hover { color: var(--inchiostro); }
+  .motivo-scarto[hidden] { display: none; }
+
+  /* Finestra del motivo di scarto */
+  dialog.scarto {
+    width: min(520px, calc(100vw - 32px)); border: 1px solid var(--linea); border-radius: 10px;
+    background: var(--superficie); color: var(--inchiostro); padding: 20px 22px 18px;
+  }
+  dialog.scarto::backdrop { background: rgba(10, 25, 30, .45); }
+  dialog.scarto h2 { font: 600 1.1rem var(--testo); margin: 0 0 6px; }
+  dialog.scarto .voce { margin: 0 0 10px; font-size: .9rem; color: var(--tenue); overflow-wrap: anywhere; }
+  dialog.scarto .aiuto { margin: 0 0 10px; font-size: .82rem; color: var(--tenue); }
+  dialog.scarto .rapidi { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  dialog.scarto .rapido {
+    font: inherit; font-size: .82rem; color: var(--inchiostro); background: var(--sfondo);
+    border: 1px solid var(--linea); border-radius: 999px; padding: 4px 11px; cursor: pointer;
+  }
+  dialog.scarto .rapido[aria-pressed="true"] { background: var(--accento); border-color: var(--accento); color: var(--superficie); }
+  dialog.scarto label { display: grid; gap: 3px; font-size: .78rem; color: var(--tenue); margin: 0 0 6px; }
+  dialog.scarto input {
+    font: inherit; font-size: .9rem; color: var(--inchiostro); background: var(--superficie);
+    border: 1px solid var(--linea); border-radius: 6px; padding: 7px 9px; width: 100%;
+  }
+  dialog.scarto .pulsanti { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
 
   .avviso { background: var(--superficie); border: 1px solid var(--linea); border-left: 4px solid var(--urgente); border-radius: 8px; padding: 14px 18px; margin-top: 24px; }
   footer { margin-top: 48px; font-size: .82rem; color: var(--tenue); max-width: 75ch; }
@@ -137,6 +179,7 @@
     .filtri label:first-child { grid-column: 1 / -1; }
     .riga { grid-template-columns: 58px minmax(0, 1fr); }
     .stato { grid-column: 2; grid-template-columns: auto 1fr; align-items: center; }
+    .stato .motivo-scarto { grid-column: 1 / -1; }
     .conto b { font-size: 1.7rem; }
   }
   @media (max-width: 600px) {
@@ -181,15 +224,39 @@
       </select>
     </label>
   </div>
-  <p class="conteggio" id="conteggio"></p>
+  <div class="barra">
+    <p class="conteggio" id="conteggio"></p>
+    <div class="azioni">
+      <span id="esito-esporta" role="status" aria-live="polite"></span>
+      <button type="button" class="bottone" id="esporta-scarti" disabled
+        title="Scarica un file JSON con le voci scartate in questo browser e i motivi indicati">Esporta scarti</button>
+    </div>
+  </div>
 
   <div id="gruppi"></div>
 
   <footer>
     <p>I dati arrivano ogni mattina da TED, dalle piattaforme regionali EmPULIA (Puglia) e A.U.R.A. (Umbria), dai siti delle aziende sanitarie umbre e dell'IZS Umbria e Marche, da AreaCom e dalla piattaforma gare dell'IZS Abruzzo e Molise. Prima di partecipare verifica sempre il bando sulla piattaforma originale: importi e scadenze possono essere rettificati.</p>
-    <p>Lo stato di lavorazione che imposti qui resta salvato solo in questo browser. <a href="data/opportunita.csv">Scarica l'elenco completo in CSV</a>.</p>
+    <p>Lo stato di lavorazione che imposti qui, e il motivo degli scarti, restano salvati solo in questo browser. Con «Esporta scarti» scarichi l'elenco delle voci scartate con i motivi, da usare per migliorare i filtri. <a href="data/opportunita.csv">Scarica l'elenco completo in CSV</a>.</p>
   </footer>
 </div>
+
+<dialog class="scarto" id="dlg-scarto" aria-labelledby="dlg-titolo">
+  <form id="dlg-form" method="dialog">
+    <h2 id="dlg-titolo">Perché la scarti?</h2>
+    <p class="voce" id="dlg-voce"></p>
+    <p class="aiuto">Facoltativo: puoi scegliere uno o più motivi veloci, scrivere una nota, oppure lasciare tutto vuoto.</p>
+    <div class="rapidi" id="dlg-rapidi" role="group" aria-label="Motivi veloci"></div>
+    <label>Nota breve
+      <input id="dlg-testo" type="text" maxlength="200" autocomplete="off" placeholder="es. è una fornitura di reagenti, il software è accessorio">
+    </label>
+    <p class="aiuto">Non scrivere nomi di persone: l'elenco esportato viene salvato nel repository, che è pubblico.</p>
+    <div class="pulsanti">
+      <button type="button" class="bottone" id="dlg-annulla">Annulla</button>
+      <button type="submit" class="bottone primario" id="dlg-conferma">Scarta</button>
+    </div>
+  </form>
+</dialog>
 
 <script>
 (function () {
@@ -209,11 +276,28 @@
     { id: "senza", titolo: "Senza scadenza indicata", colore: "var(--neutro)", nota: "Programmazioni degli acquisti, preinformazioni o avvisi con termine indicato solo nel documento: aprili per i dettagli." },
     { id: "scadute", titolo: "Scadute di recente", colore: "var(--neutro)", chiuso: true }
   ];
+  // Motivi veloci proposti quando una voce passa a "Scartata" (se ne possono scegliere più d'uno).
+  var MOTIVI_RAPIDI = [
+    "Non è software o IT",
+    "Ente non sanitario",
+    "Solo hardware o forniture",
+    "Procedura non aperta (invito, adesione, esito)",
+    "Fornitore già individuato",
+    "Doppione",
+    "Fuori dal nostro ambito",
+    "Importo troppo basso",
+    "Tempi troppo stretti"
+  ];
   var GIORNO = 86400000;
   var CHIAVE_STATI = "scouting-bandi:stati";
+  // Motivo, data e fotografia delle voci scartate: chiave separata, così gli stati
+  // già salvati restano nel formato di sempre (id -> stato).
+  var CHIAVE_SCARTI = "scouting-bandi:scarti";
+  var FORMATO_SCARTI = "scouting-bandi/scarti/1";
 
   var tutte = [];
   var statiSalvati = leggiStati();
+  var scartiSalvati = leggiScarti();
   var oggi = new Date(); oggi.setHours(0, 0, 0, 0);
 
   function leggiStati() {
@@ -223,6 +307,75 @@
   function salvaStato(id, valore) {
     if (valore) statiSalvati[id] = valore; else delete statiSalvati[id];
     try { localStorage.setItem(CHIAVE_STATI, JSON.stringify(statiSalvati)); } catch (e) { /* storage non disponibile */ }
+  }
+
+  function leggiScarti() {
+    try {
+      var v = JSON.parse(localStorage.getItem(CHIAVE_SCARTI) || "{}");
+      return (v && typeof v === "object" && !Array.isArray(v)) ? v : {};
+    } catch (e) { return {}; }
+  }
+  function scriviScarti() {
+    try { localStorage.setItem(CHIAVE_SCARTI, JSON.stringify(scartiSalvati)); } catch (e) { /* storage non disponibile */ }
+  }
+  function isoOggi() {
+    var d = new Date();
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  function sigla(id) {
+    var i = String(id).indexOf(":");
+    return i > 0 ? String(id).slice(0, i) : null;
+  }
+  // I dati della voce al momento dello scarto: servono all'esportazione anche quando
+  // la voce, scaduta da più di 30 giorni, non è più in data/opportunita.json.
+  function fotografia(o) {
+    return {
+      titolo: o.titolo || null,
+      ente: o.ente || null,
+      fonti: (o.fonti || []).slice(),
+      regione: o.regione || null,
+      tipo: o.tipo || null,
+      cpv: (o.cpv || []).slice(),
+      motivo_match: o.motivo_match || null,
+      scadenza: o.scadenza || null,
+      importo: o.importo || null
+    };
+  }
+  function salvaScarto(o, esito) {
+    var prima = scartiSalvati[o.id];
+    var r = fotografia(o);
+    r.motivi_rapidi = esito.motivi;
+    r.motivo = esito.testo;
+    // Modificando il motivo la data dello scarto non cambia.
+    r.data_scarto = (prima && "data_scarto" in prima) ? prima.data_scarto : isoOggi();
+    scartiSalvati[o.id] = r;
+    scriviScarti();
+  }
+  function togliScarto(id) {
+    if (!(id in scartiSalvati)) return;
+    delete scartiSalvati[id];
+    scriviScarti();
+  }
+  // Voci scartate prima che esistesse il motivo: si fotografano finché sono in elenco,
+  // senza motivo e senza data (data_scarto null = non registrata).
+  function completaScarti() {
+    var cambiato = false;
+    tutte.forEach(function (o) {
+      if (statiSalvati[o.id] === "scartata" && !scartiSalvati[o.id]) {
+        var r = fotografia(o);
+        r.motivi_rapidi = []; r.motivo = ""; r.data_scarto = null;
+        scartiSalvati[o.id] = r;
+        cambiato = true;
+      }
+    });
+    if (cambiato) scriviScarti();
+  }
+  function testoMotivo(r) {
+    if (!r) return "";
+    return (r.motivi_rapidi || []).concat(r.motivo ? [r.motivo] : []).join("; ");
+  }
+  function idScartati() {
+    return Object.keys(statiSalvati).filter(function (id) { return statiSalvati[id] === "scartata"; });
   }
 
   function data(iso) {
@@ -350,6 +503,100 @@
   var SPIEGAZIONE_INFUNGIBILE = "L'ente intende affidare direttamente al fornitore attuale, ritenendo che non esistano alternative. " +
     "Se hai una soluzione equivalente puoi rispondere all'avviso entro la scadenza e chiedere che si faccia una gara.";
 
+  // ---- Motivo dello scarto ------------------------------------------------
+  var dlg = document.getElementById("dlg-scarto");
+  var dlgRapidi = document.getElementById("dlg-rapidi");
+  var dlgTesto = document.getElementById("dlg-testo");
+  var dlgFatto = null;
+  MOTIVI_RAPIDI.forEach(function (m) {
+    var b = el("button", { type: "button", classe: "rapido", "aria-pressed": "false", testo: m });
+    b.addEventListener("click", function () {
+      b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true");
+    });
+    dlgRapidi.appendChild(b);
+  });
+  document.getElementById("dlg-annulla").addEventListener("click", function () { dlg.close(""); });
+  document.getElementById("dlg-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    dlg.close("ok");
+  });
+  dlg.addEventListener("close", function () {
+    var fatto = dlgFatto; dlgFatto = null;
+    if (!fatto) return;
+    if (dlg.returnValue !== "ok") { fatto(null); return; }
+    var motivi = [];
+    [].forEach.call(dlgRapidi.children, function (b) {
+      if (b.getAttribute("aria-pressed") === "true") motivi.push(b.textContent);
+    });
+    fatto({ motivi: motivi, testo: dlgTesto.value.replace(/\s+/g, " ").trim() });
+  });
+  // Apre la finestra del motivo. fatto(null) = annullato; fatto({motivi, testo}) = confermato
+  // (anche con tutto vuoto: il motivo è facoltativo).
+  function chiediMotivo(o, attuale, fatto) {
+    if (typeof dlg.showModal !== "function") { fatto({ motivi: [], testo: "" }); return; }
+    var scelti = (attuale && attuale.motivi_rapidi) || [];
+    [].forEach.call(dlgRapidi.children, function (b) {
+      b.setAttribute("aria-pressed", scelti.indexOf(b.textContent) >= 0 ? "true" : "false");
+    });
+    dlgTesto.value = (attuale && attuale.motivo) || "";
+    document.getElementById("dlg-titolo").textContent = attuale ? "Motivo dello scarto" : "Perché la scarti?";
+    document.getElementById("dlg-conferma").textContent = attuale ? "Salva" : "Scarta";
+    document.getElementById("dlg-voce").textContent = formaFrase(o.titolo || "").slice(0, 160);
+    dlg.returnValue = "";
+    dlgFatto = fatto;
+    dlg.showModal();
+  }
+
+  // ---- Esportazione degli scarti ------------------------------------------
+  var btnEsporta = document.getElementById("esporta-scarti");
+  function aggiornaEsporta() {
+    var n = idScartati().length;
+    btnEsporta.textContent = n ? "Esporta scarti (" + n + ")" : "Esporta scarti";
+    btnEsporta.disabled = !n;
+  }
+  function datiEsportazione() {
+    var inElenco = {};
+    tutte.forEach(function (o) { inElenco[o.id] = o; });
+    var voci = idScartati().map(function (id) {
+      var r = scartiSalvati[id] || (inElenco[id] ? fotografia(inElenco[id]) : {});
+      var v = {
+        id: id,
+        sigla: sigla(id),
+        titolo: r.titolo || null,
+        ente: r.ente || null,
+        fonti: r.fonti || [],
+        regione: r.regione || null,
+        tipo: r.tipo || null,
+        cpv: r.cpv || [],
+        motivo_match: r.motivo_match || null,
+        motivi_rapidi: r.motivi_rapidi || [],
+        motivo_scarto: r.motivo || "",
+        data_scarto: r.data_scarto || null,
+        scadenza: r.scadenza || null,
+        importo: r.importo || null
+      };
+      if (!r.titolo) v.nota = "Voce non più in elenco al momento dell'esportazione: dati non disponibili.";
+      return v;
+    });
+    voci.sort(function (a, b) {
+      return (b.data_scarto || "").localeCompare(a.data_scarto || "") || a.id.localeCompare(b.id);
+    });
+    return { formato: FORMATO_SCARTI, esportato_il: isoOggi(), totale: voci.length, scarti: voci };
+  }
+  btnEsporta.addEventListener("click", function () {
+    var dati = datiEsportazione();
+    if (!dati.totale) return;
+    var nome = "scarti_" + dati.esportato_il + ".json";
+    var url = URL.createObjectURL(new Blob([JSON.stringify(dati, null, 2) + "\n"], { type: "application/json" }));
+    var a = el("a", { href: url, download: nome });
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    document.getElementById("esito-esporta").textContent =
+      "Scaricato " + nome + " (" + dati.totale + (dati.totale === 1 ? " voce)" : " voci)");
+  });
+
   function riga(o) {
     var g = giorni(o);
     var grp = gruppo(g);
@@ -387,6 +634,8 @@
     STATI.forEach(function (s) { select.appendChild(el("option", { value: s[0], testo: s[1] })); });
     select.value = statiSalvati[o.id] || "";
 
+    var motivoScarto = el("button", { type: "button", classe: "motivo-scarto", title: "Modifica il motivo dello scarto" });
+
     var li = el("li", { classe: "riga", id: "o-" + o.id.replace(/[^a-zA-Z0-9_-]/g, "_"), style: "--colore:" + colore }, [
       conto,
       el("div", { classe: "corpo" }, [
@@ -397,14 +646,46 @@
       ]),
       el("div", { classe: "stato" }, [
         el("span", { classe: "data", testo: o.scadenza ? dataLunga.format(data(o.scadenza)) : "Scadenza da verificare" }),
-        select
+        select,
+        motivoScarto
       ])
     ]);
-    if (select.value === "scartata") li.classList.add("scartata");
+
+    function mostraStato() {
+      var scartata = (statiSalvati[o.id] || "") === "scartata";
+      li.classList.toggle("scartata", scartata);
+      var t = scartata ? testoMotivo(scartiSalvati[o.id]) : "";
+      motivoScarto.hidden = !scartata;
+      motivoScarto.textContent = t ? "Motivo: " + t : "Aggiungi il motivo";
+    }
+    mostraStato();
+
     select.addEventListener("change", function () {
-      salvaStato(o.id, select.value);
-      li.classList.toggle("scartata", select.value === "scartata");
-      if (select.value === "scartata" && document.getElementById("f-stato").value === "attivi") disegna();
+      var nuovoStato = select.value;
+      var prima = statiSalvati[o.id] || "";
+      if (nuovoStato === "scartata") {
+        chiediMotivo(o, null, function (esito) {
+          if (!esito) { select.value = prima; return; }   // annullato: lo stato resta quello di prima
+          salvaStato(o.id, "scartata");
+          delete scartiSalvati[o.id];   // nuovo scarto: la data è quella di oggi
+          salvaScarto(o, esito);
+          mostraStato();
+          aggiornaEsporta();
+          if (document.getElementById("f-stato").value === "attivi") disegna();
+        });
+        return;
+      }
+      salvaStato(o.id, nuovoStato);
+      togliScarto(o.id);
+      mostraStato();
+      aggiornaEsporta();
+    });
+    motivoScarto.addEventListener("click", function () {
+      chiediMotivo(o, scartiSalvati[o.id] || { motivi_rapidi: [], motivo: "" }, function (esito) {
+        if (!esito) return;
+        salvaScarto(o, esito);
+        mostraStato();
+      });
     });
     return li;
   }
@@ -504,6 +785,9 @@
     document.getElementById("gruppi").replaceChildren(box);
   }
 
+  // Gli scarti si possono esportare anche se i dati del giorno non si caricano.
+  aggiornaEsporta();
+
   fetch("data/opportunita.json", { cache: "no-store" })
     .then(function (r) {
       if (!r.ok) throw new Error("Il file data/opportunita.json non è stato trovato (" + r.status + "). Avvia il workflow di scouting almeno una volta, poi ricarica la pagina.");
@@ -511,6 +795,8 @@
     })
     .then(function (dati) {
       tutte = (dati.opportunita || []).map(function (o) { o.fonti = o.fonti || []; return o; });
+      completaScarti();
+      aggiornaEsporta();
       opzioni(document.getElementById("f-fonte"), unici(function (o) { return o.fonti; }), "Tutte");
       opzioni(document.getElementById("f-regione"), unici(function (o) { return o.regione || "Non indicata"; }), "Tutte");
       opzioni(document.getElementById("f-tipo"), unici(etichettaTipo), "Tutti");
