@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=45500", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=45600", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -878,33 +878,38 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19015111", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19482087", 
       "@type": "BandoIntercenter", 
-      "Date": "2026-12-04T00:00:00+01:00", 
-      "Description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA URGENTE STRADE ALTO FERRARESE ANNO 2026 - CUP J17H26000520003", 
+      "Date": "2026-12-15T00:00:00+01:00", 
+      "Description": "FORNITURA DI PRODOTTI NUTRIZIONALI", 
       "Subject": [], 
-      "Title": "LAVORI DI MANUTENZIONE STRAORDINARIA STRADE ALTO FERRARESE ANNO 2026", 
-      "UID": "7eafb2e897784361bd966b6fb5f68d18", 
+      "Title": "FORNITURA DI PRODOTTI NUTRIZIONALI", 
+      "UID": "289848216ab54f6892746f683a743c85", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
         "open", 
         "Attivo"
       ], 
-      "description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA URGENTE STRADE ALTO FERRARESE ANNO 2026 - CUP J17H26000520003", 
+      "description": "FORNITURA DI PRODOTTI NUTRIZIONALI", 
       "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-03T23:00:00+00:00", 
+      "effective": "2026-12-14T23:00:00+00:00", 
       "enhanced_links_enabled": null, 
       "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19015111", 
+      "id": "BANDO_GARA_PORTALE@19482087", 
       "image_field": "", 
       "image_scales": null, 
       "mime_type": "text/plain", 
       "review_state": "published", 
-      "scadenza_bando": "2027-01-12T21:00:00+00:00", 
+      "scadenza_bando": "2027-01-13T09:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "LAVORI DI MANUTENZIONE STRAORDINARIA STRADE ALTO FERRARESE ANNO 2026", 
+      "title": "FORNITURA DI PRODOTTI NUTRIZIONALI", 
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18499
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19015111", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-04T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA URGENTE STRADE ALTO FERRARESE ANNO 2026 - CUP J17H26000520003", 
+      "Subject": [], 
+      "

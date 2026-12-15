@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>12</afs:totRecord>
+<afs:totRecord>13</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1078011&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
@@ -38,7 +38,7 @@ AVVISO ESPLORATIVO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL’ART. 
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-11-30T12:47:03.487]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T10:47:12.873]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:47:03]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -114,7 +114,7 @@ CUP H27H19000390002
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-14T18:04:01.690]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:26:06.420]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T21:38:00]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -224,7 +224,7 @@ INDAGINE DI MERCATO, per la selezione di COOPERATIVE SOCIALI DI TIPO B, da invit
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1130665&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T11:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1130665&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T11:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>03/12/2026</pubDate>
 	
@@ -246,7 +246,7 @@ RICHIESTA DI PREVENTIVI PER INDIVIDUARE L’OPERATORE A CUI AFFIDARE “LA GESTI
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -331,6 +331,41 @@ Consultazione preliminare di mercato per la fornitura oggetto la fornitura di �
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1161645&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T01:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>15/12/2026</pubDate>
+	
+	<description>
+AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI AI QUALI AFFIDARE IL SERVIZIO DI ALLONTANAMENTO CAPRE PRESENTI SUL PARCO NAZIONALE DELL’ASINARA – GENNAIO 2027 APRILE 2027. (art. 50, comma 1, lett. b) d.lgs. 36/2023)&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI AI QUALI AFFIDARE IL SERVIZIO DI ALLONTANAMENTO CAPRE PRESENTI SUL PARCO NAZIONALE DELL’ASINARA – GENNAIO 2027 APRILE 2027. (art. 50, comma 1, lett. b) d.lgs. 36/2023)]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[PARCO NAZIONALE DELL'ASINARA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-28T01:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1161645]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’INDIVIDUAZIONE DI OPERATORI ECONOMICI AI QUALI AFFIDARE IL SERVIZIO DI ALLONTANAMENTO CAPRE PRESENTI SUL PARCO NAZIONALE DELL’ASINARA – GENNAIO 2027 APRILE 2027. (art. 50, comma 1, lett. b) d.lgs. ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T09:20:04.110]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T09:20:04]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1151939&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T09:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>11/12/2026</pubDate>
@@ -343,38 +378,4 @@ Avviso pubblico per la manifestazione di interesse a partecipare alla procedura 
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI VILLAPUTZU]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-28T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1151939]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso pubblico per la manifestazione di interesse a partecipare alla procedura negoziata, ai sensi dell'art. 50, comma 1, lett. e) del D. Lgs. 36/2023 finalizzata all’affidamento del servizio di Mensa scolastica per gli aa.ss. 2026/2027 ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-12T18:04:38.487]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T13:40:03]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1144213&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-11T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>09/12/2026</pubDate>
-	
-	<description>
-CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura in Service di un sistema per la valutazione biomolecolare del linfonodo sentinella nel carcinoma mammario, colon, gastrico, cervice, endometrio, prostata e polmone con metodica OSNA e relativo materiale di consumo per le esigenze della S.C. di Anatomia Patologica dell’Azienda Ospedaliero Universitaria di Cagliari
-&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura in Service di un sistema per la valutazione biomolecolare del linfonodo sentinella nel carcinoma mammario, colon, gastrico, cervice, endometrio, prostata e polmone con metodica OSNA e relativo materiale di consumo per le esigenze della S.C. di Anatomia Patologica dell’Azienda Ospedaliero Universitaria di Cagliari
-]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[
+	<afs:a_bas

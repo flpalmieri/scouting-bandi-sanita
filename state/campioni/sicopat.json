@@ -1,24 +1,6 @@
 {
- "letti": 55,
+ "letti": 54,
  "voci": [
-  {
-   "idAtto": 7190,
-   "codein": "SA00000543",
-   "stazioneAppaltante": "COMUNE DI VILLA LAGARINA",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-02T12:42:54.517+00:00",
-   "descri": "AVVISO DI MANIFESTAZIONE DI INTERESSE  SERVIZIO DI CONTROLLO PERIODICO E MANUTENZIONE DEI PRESIDI E DEGLI IMPIANTI ANTINCENDIO, DI RIVELAZIONE E ALLARME INCENDIO E DEGLI IMPIANTI ANTINTRUSIONE DEGLI IMMOBILI COMUNALI, TRIENNIO 2027-2029"
-  },
-  {
-   "idAtto": 7167,
-   "codein": "SA00000453",
-   "stazioneAppaltante": "COMUNE DI TRENTO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-11-18T10:45:39.632+00:00",
-   "descri": "AVVISO DI MANIFESTAZIONE DI INTERESSE PER SERVIZIO DI SUPPORTO SPECIALISTICO ALLA REDAZIONE DEL PIANO PER L’INVECCHIAMENTO ATTIVO DELLA CITTA’ DI TRENTO"
-  },
   {
    "idAtto": 7157,
    "codein": "SA00000088",
@@ -74,15 +56,6 @@
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Soluzione antisettica sterile"
   },
   {
-   "idAtto": 7197,
-   "codein": "SA00000745",
-   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
-   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
-  },
-  {
    "idAtto": 7194,
    "codein": "SA00000235",
    "stazioneAppaltante": "A.P.S.P. BEATO DE TSCHIDERER",
@@ -90,6 +63,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-04T08:41:44.253+00:00",
    "descri": "MANIFESTAZIONE DI INTERESSE DA PARTE DI COOPERATIVE SOCIALI DI TIPO “B” PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE"
+  },
+  {
+   "idAtto": 7197,
+   "codein": "SA00000745",
+   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
+   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
   },
   {
    "idAtto": 7195,
@@ -101,6 +83,15 @@
    "descri": "AVVISO D’ASTA PER LA CONCESSIONE IN USO DI AREA ARTIGIANALE IN LOC. COLLUNGO FRAZIONE DI PIETRAMURATA"
   },
   {
+   "idAtto": 7207,
+   "codein": "SA00000015",
+   "stazioneAppaltante": "COMUNE DI COMANO TERME",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-15T07:59:44.082+00:00",
+   "descri": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE Finalizzata all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di accompagnamento anziani nell'ambito dei progetti di occupazione temporanea di soggetti deboli – Opportunità lavorative per persone disabili –  Intervento 3.3.F – Periodo gennaio/maggio 2027."
+  },
+  {
    "idAtto": 7204,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -110,15 +101,6 @@
    "descri": "Avviso per manifestazione di interesse con presentazione preventivo per AD per 3 anni del  servizio raccolta/trasporto/recupero carta e cartone prodotti da Ospedale S. Chiara e  Ospedale S.M. del Carmine Rovereto"
   },
   {
-   "idAtto": 7201,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
-  },
-  {
    "idAtto": 7200,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -126,6 +108,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-09T08:53:40.565+00:00",
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di un sistema ad ultrasuoni a tecnologia piezolettrica per l’U.O. multizonale di Chirurgia Maxillo Facciale e Odontostomatologia di ASUIT"
+  },
+  {
+   "idAtto": 7201,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
   },
   {
    "idAtto": 7192,
@@ -380,6 +371,15 @@
    "descri": "Impegno della spesa per  il quinquennio 2024-2028 per i servizi continuativi ICT erogati dalla società in-house Trentino Digitale."
   },
   {
+   "idAtto": 6400,
+   "codein": "SA00000619",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2025-11-26T14:04:41.500+00:00",
+   "descri": "AVVISO PUBBLICO 3/2025 PER L’ISCRIZIONE ALL’ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI DI ACCOMPAGNAMENTO AL LAVORO PER PERSONE CON FRAGILITA’, VULNERABILITA’ O PERSONE CON DISABILITA’ RESIDENTI NEI COMUNI DELLA COMUNITÀ DELLA VALLE DI SOLE – TRIENNIO 2026-2028"
+  },
+  {
    "idAtto": 6398,
    "codein": "SA00000619",
    "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
@@ -407,13 +407,13 @@
    "descri": "Avviso pubblico per l’iscrizione all'elenco aperto di soggetti prestatori accreditati per la realizzazione attraverso buoni di servizio del servizio di assistenza domiciliare e di contesto per persone residenti nell'ambito territoriale della Comunità delle Giudicarie"
   },
   {
-   "idAtto": 6400,
-   "codein": "SA00000619",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "idAtto": 1215,
+   "codein": "SA00000023",
+   "stazioneAppaltante": "COMUNE DI FIEROZZO",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2025-11-26T14:04:41.500+00:00",
-   "descri": "AVVISO PUBBLICO 3/2025 PER L’ISCRIZIONE ALL’ELENCO APERTO DI SOGGETTI PRESTATORI PER LA REALIZZAZIONE DI SERVIZI DI ACCOMPAGNAMENTO AL LAVORO PER PERSONE CON FRAGILITA’, VULNERABILITA’ O PERSONE CON DISABILITA’ RESIDENTI NEI COMUNI DELLA COMUNITÀ DELLA VALLE DI SOLE – TRIENNIO 2026-2028"
+   "dataPrimaPubb": "2025-01-20T14:38:15.132+00:00",
+   "descri": "RINNOVO CONTRATTO DI SERVIZIO CON LA SOCIETÀ DI SISTEMA TRENTINO RISCOSSIONI S.P.A.. AFFIDAMENTO DI ATTIVITÀ E FUNZIONI DI RISCOSSIONE STRAGIUDIZIALE E COATTIVA DELLE ENTRATE TRIBUTARIE, PATRIMONIALI ED ASSIMILATE DEL COMUNE DI FIEROZZO"
   },
   {
    "idAtto": 1099,
@@ -423,15 +423,6 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-12-20T18:02:03.537+00:00",
    "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI\nAVVISO PUBBLICO  - avvalimento ELENCHI APERTI del Comune di Trento e del Comune di Rovereto  DI SOGGETTI ACCREDITATI PER LA GESTIONE DI SERVIZI RESIDENZIALI E SEMIRESIDENZIALI PER PERSONE CON DISABILITA' RESIDENTI IN VALLE DEI LAGHI ai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
-  },
-  {
-   "idAtto": 1215,
-   "codein": "SA00000023",
-   "stazioneAppaltante": "COMUNE DI FIEROZZO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2025-01-20T14:38:15.132+00:00",
-   "descri": "RINNOVO CONTRATTO DI SERVIZIO CON LA SOCIETÀ DI SISTEMA TRENTINO RISCOSSIONI S.P.A.. AFFIDAMENTO DI ATTIVITÀ E FUNZIONI DI RISCOSSIONE STRAGIUDIZIALE E COATTIVA DELLE ENTRATE TRIBUTARIE, PATRIMONIALI ED ASSIMILATE DEL COMUNE DI FIEROZZO"
   },
   {
    "idAtto": 4023,
