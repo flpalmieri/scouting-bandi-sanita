@@ -5,64 +5,64 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>338</afs:totRecord>
+<afs:totRecord>370</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1155896&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T11:59:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1155805&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T08:02:00]]></link>
 	<category>Bando</category>
 	<pubDate>14/12/2026</pubDate>
-	<description>Affidamento SIA relativi al COMPLETAMENTO DEI LAVORI DI RIQUALIFICAZIONE DI UN FABBRICATO SITO IN VICO FERMI A SANTA GIUSTA – IMPIANTO DI CLIMATIZZAZIONE E SISTEMAZIONI ESTERNE. CUP E13C24002800006&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento SIA relativi al COMPLETAMENTO DEI LAVORI DI RIQUALIFICAZIONE DI UN FABBRICATO SITO IN VICO FERMI A SANTA GIUSTA – IMPIANTO DI CLIMATIZZAZIONE E SISTEMAZIONI ESTERNE. CUP E13C24002800006]]>  </afs:Oggetto>
+	<description>Affidamento diretto secondo l&#39;art. 50 comma 1 lettera b) del D.Lgs. 36/2023 per incarico professionale di D.L. e C.S.E. per i Lavori di “INTERVENTI URGENTI DI POTENZIAMENTO RETI DI DRENAGGIO DEL CENTRO ABITATO A RISCHIO IDRAULICO HI4-P3” – CUP: F87H25001940002&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento diretto secondo l'art. 50 comma 1 lettera b) del D.Lgs. 36/2023 per incarico professionale di D.L. e C.S.E. per i Lavori di “INTERVENTI URGENTI DI POTENZIAMENTO RETI DI DRENAGGIO DEL CENTRO ABITATO A RISCHIO IDRAULICO HI4-P3” – CUP: F87H25001940002]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SANTA GIUSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SANTA GIUSTA]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI VIDDALBA]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[16.939,96]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T11:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[35.207,09]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T08:02:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1155896]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1155805]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizi tecnici – Completamento riqualificazione fabbricato in Vico Fermi (climatizzazione e sistemazioni esterne)]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Affidamento diretto Incarico Professionale di D.L. e C.S.E. ]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-14T16:43:28]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71322000-1 - Servizi di progettazione tecnica per la costruzione di opere di ingegneria civile]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-14T19:15:42]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T11:35:44]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T10:51:19]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1109838&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1103380&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T08:59:00]]></link>
 	<category>Bando</category>
-	<pubDate>29/11/2026</pubDate>
-	<description>CUC - AFFIDAMENTO DI INTERVENTI PER L&#39;EFFICIENTAMENTO ENERGETICO DI EDIFICI E IMPIANTI PUBBLICI PER LA TRASFORMAZIONE IN NZEB DI TRE EDIFICI COMUNALI: EDIFICIO SCOLASTICO, MUNICIPIO, LOCALE BARRACELLI (VECCHIO COMUNE) COMUNE SANTA MARIA COGHINAS.&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[CUC - AFFIDAMENTO DI INTERVENTI PER L'EFFICIENTAMENTO ENERGETICO DI EDIFICI E IMPIANTI PUBBLICI PER LA TRASFORMAZIONE IN NZEB DI TRE EDIFICI COMUNALI: EDIFICIO SCOLASTICO, MUNICIPIO, LOCALE BARRACELLI (VECCHIO COMUNE) COMUNE SANTA MARIA COGHINAS.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-15%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1109838" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<pubDate>30/11/2026</pubDate>
+	<description>Procedura aperta per l’affidamento del servizio di pianificazione e gestione del cantiere L.R. N. 12/2025, Art. 5, commi 9-11 – Prosecuzione sino al 31-12-2027 Progetti di utilizzo di cui all’art. 29, comma 36, della L.R. N. 5 /2015 e s.m.i. – DGR N. 54/43 del 22/10/2025. Annualit&#224; 2027 - Comune di Bottidda&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Procedura aperta per l’affidamento del servizio di pianificazione e gestione del cantiere L.R. N. 12/2025, Art. 5, commi 9-11 – Prosecuzione sino al 31-12-2027 Progetti di utilizzo di cui all’art. 29, comma 36, della L.R. N. 5 /2015 e s.m.i. – DGR N. 54/43 del 22/10/2025. Annualità 2027 - Comune di Bottidda]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-16%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1103380" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[UNIONE DEI COMUNI ALTA GALLURA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[COMUNE DI BOTTIDDA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNITA MONTANA NUORESE GENNARGENTU SUPRAMONTE BARBAGIA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[2.081.003,45]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE08640F0E]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[952.363,65]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T08:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE0B442694]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1109838]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1103380]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -70,35 +70,35 @@
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[CUC - AFFIDAMENTO DI INTERVENTI PER L'EFFICIENTAMENTO ENERGETICO DI EDIFICI E IMPIANTI PUBBLICI PER LA TRASFORMAZIONE IN NZEB DI TRE EDIFICI COMUNALI: EDIFICIO SCOLASTICO, MUNICIPIO, LOCALE BARRACELLI (VECCHIO COMUNE) COMUNE SANTA MARIA COGHINAS.]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Procedura aperta per l’affidamento del servizio di pianificazione e gestione del cantiere L.R. N. 12/2025, Art. 5, commi 9-11.  Annualità 2027 - Comune di Bottidda]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:20:51]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45262500-6 - Lavori edili e di muratura]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-16T00:50:22]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79421000-1 - Servizi di gestione di progetti, esclusi i progetti di costruzione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-29T09:44:51]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T13:47:19]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1110873&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1120014&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>02/12/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Procedura negoziata senza pubblicazione di un bando, ai sensi dell&#39;art. 76, comma 2, lett. c) del D.Lgs. 36/2023, per l&#39;affidamento della fornitura annuale, in regime di service, di un sistema diagnostico per analisi sierologiche, per esami di routine mediante test CLIA, per le esigenze della S.S. di Microbiologia e Virologia dell&#39;Azienda Ospedaliero Universitaria di Sassari&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Procedura negoziata senza pubblicazione di un bando, ai sensi dell'art. 76, comma 2, lett. c) del D.Lgs. 36/2023, per l'affidamento della fornitura annuale, in regime di service, di un sistema diagnostico per analisi sierologiche, per esami di routine mediante test CLIA, per le esigenze della S.S. di Microbiologia e Virologia dell'Azienda Ospedaliero Universitaria di Sassari]]>  </afs:Oggetto>
+	<description>Affidamento dei lavori di “RISTRUTTURAZIONE ED ADEGUAMENTO LOCALE EX ASILO INFANTILE SAN GIUSEPPE PER LA CREAZIONE DI UN MUSEO DI ARTE CONTEMPORANEA NEL COMUNE DI BENETUTTI&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento dei lavori di “RISTRUTTURAZIONE ED ADEGUAMENTO LOCALE EX ASILO INFANTILE SAN GIUSEPPE PER LA CREAZIONE DI UN MUSEO DI ARTE CONTEMPORANEA NEL COMUNE DI BENETUTTI]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA OSPEDALIERO UNIVERSITARIA DI SASSARI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[COMUNE DI BENETUTTI]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI BENETUTTI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[516.900,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE18506DF4]]></afs:CIG>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[288.660,12]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE18B0D749]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1110873]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1120014]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -106,185 +106,71 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Procedura negoziata TEST CLIA]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Affidamento dei lavori di “RISTRUTTURAZIONE ED ADEGUAMENTO LOCALE EX ASILO INFANTILE SAN GIUSEPPE PER LA CREAZIONE DI UN MUSEO DI ARTE CONTEMPORANEA NEL COMUNE DI BENETUTTI]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-14T10:38:51]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-14T17:13:09]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45454100-5 - Lavori di restauro]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T12:32:50]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T12:51:58]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1122452&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>02/12/2026</pubDate>
-	<description>Affidamento diretto all’operatore economico AGILENT TECHNOLOGIES Italia S.p.A. per la fornitura e installazione apparecchiatura denominata HPLC - High Performance Liquid Chromatography con manutenzione programmata per 36 mesi
-Fascicolo del procedimento: 2026 - V.4/310.1
-RUP: Maria Battistina Cocco
-DEC: Fabio Zoccheddu&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento diretto all’operatore economico AGILENT TECHNOLOGIES Italia S.p.A. per la fornitura e installazione apparecchiatura denominata HPLC - High Performance Liquid Chromatography con manutenzione programmata per 36 mesi
-Fascicolo del procedimento: 2026 - V.4/310.1
-RUP: Maria Battistina Cocco
-DEC: Fabio Zoccheddu]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[LAORE SARDEGNA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[104.946,09]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1122452]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura e installazione apparecchiatura denominata HPLC - High Performance Liquid Chromatography con manutenzione programmata per 36 mesi]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T10:55:50]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[38432200-4 - Cromatografi]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T13:15:07]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1126265&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>Servizi di architettura e ingegneria relativi a Progettazione, Direzione Lavori, Contabilit&#224;, Coordinamento della sicurezza e CRE per i lavori denominati Intervento di riqualificazione della rete di dreno urbana dell&#39;abitato di villaspeciosa in aree a elevato rischio idraulico&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizi di architettura e ingegneria relativi a Progettazione, Direzione Lavori, Contabilità, Coordinamento della sicurezza e CRE per i lavori denominati Intervento di riqualificazione della rete di dreno urbana dell'abitato di villaspeciosa in aree a elevato rischio idraulico]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE VILLASPECIOSA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1126265]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizi architettura e ingegneria - Rete dreno urbana]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-14T20:38:08]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71240000-2 - Servizi architettonici, di ingegneria e pianificazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T11:38:37]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1131655&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>04/12/2026</pubDate>
-	<description>LAVORI DI MANUTENZIONE STRAORDINARIA STRADA COMUNALE CONCA DI SORIGU E VIA L. DA VINCI&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[LAVORI DI MANUTENZIONE STRAORDINARIA STRADA COMUNALE CONCA DI SORIGU E VIA L. DA VINCI]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SEDINI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[39.474,55]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1131655]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[LAVORI DI MANUTENZIONE STRAORDINARIA STRADA COMUNALE CONCA DI SORIGU E VIA L. DA VINCI]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-14T12:42:34]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T09:36:10]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1140857&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>11/12/2026</pubDate>
-	<description>Affidamento del servizio di “Redazione della proposta progettuale per il potenziamento dei servizi di Trasporto Pubblico Locale (TPL)&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento del servizio di “Redazione della proposta progettuale per il potenziamento dei servizi di Trasporto Pubblico Locale (TPL)]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SESTU]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SESTU]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[21.017,24]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1140857]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[servizio di “Redazione della proposta progettuale per il potenziamento dei servizi di Trasporto Pubblico Locale (TPL)]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T10:44:01]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71000000-8 - Servizi architettonici, di costruzione, ingegneria e ispezione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T16:43:45]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1141946&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1130182&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>09/12/2026</pubDate>
-	<description>LAVORI DI MANUTENZIONE STRAORDINARIA DELLA PAVIMENTAZIONE SPORTIVA E DELLA FASCIA LATERALE DELLA PALESTRA COMUNALE DI SUELLI&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[LAVORI DI MANUTENZIONE STRAORDINARIA DELLA PAVIMENTAZIONE SPORTIVA E DELLA FASCIA LATERALE DELLA PALESTRA COMUNALE DI SUELLI]]>  </afs:Oggetto>
+	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Richiesta di Offerta tramite RDO sulla PAD SARDEGNACAT per l’affidamento diretto ai sensi dell’art. 50, comma 1 lett. b), del D.Lgs. 36/2023 dei servizi tecnici di Progettazione PFTE, Esecutiva, Coordinamento della Sicurezza in fase di Progettazione, Coordinamento della sicurezza in fase di esecuzione, Direzione dei lavori, liquidazione e redazione del Certificato di regolare esecuzione relativi ai lavori di COMPENDIO SPORTIVO IS ARENAS -  RIFUNZIONALIZZAZIONE PALAVALERI, CAMPO POLIVALENTE E SPOGLIATOI.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Richiesta di Offerta tramite RDO sulla PAD SARDEGNACAT per l’affidamento diretto ai sensi dell’art. 50, comma 1 lett. b), del D.Lgs. 36/2023 dei servizi tecnici di Progettazione PFTE, Esecutiva, Coordinamento della Sicurezza in fase di Progettazione, Coordinamento della sicurezza in fase di esecuzione, Direzione dei lavori, liquidazione e redazione del Certificato di regolare esecuzione relativi ai lavori di COMPENDIO SPORTIVO IS ARENAS -  RIFUNZIONALIZZAZIONE PALAVALERI, CAMPO POLIVALENTE E SPOGLIATOI.]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SUELLI]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SUELLI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI QUARTU SANT'ELENA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[31.500,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[139.800,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1141946]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1130182]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[COMPENDIO IS ARENAS:  RIFUNZIONALIZZAZIONE PALAVALERI, CAMPO POLIVALENTE E SPOGLIATOI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-03T15:10:00]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T13:28:07]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1132502&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>09/12/2026</pubDate>
+	<description>SERVIZIO GESTIONE LAVORAS “CANTIERI DI NUOVA ATTIVAZIONE” – ANNUALIT&#192; 2026&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO GESTIONE LAVORAS “CANTIERI DI NUOVA ATTIVAZIONE” – ANNUALITÀ 2026]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI ILBONO]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI ILBONO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[66.393,43]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1132502]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -296,31 +182,31 @@ DEC: Fabio Zoccheddu]]>  </afs:Oggetto>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-09T12:16:00]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45210000-2 - Lavori generali di costruzione di edifici]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T09:03:37]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79630000-9 - Servizi di gestione del personale, esclusi i servizi di collocamento e messa a disposizione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T12:33:57]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T13:30:51]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1144411&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1140931&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>11/12/2026</pubDate>
-	<description>Fornitura di GPL da riscaldamento, con comodato d&#39;uso gratuito di un serbatorio da 5000 litri.&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura di GPL da riscaldamento, con comodato d'uso gratuito di un serbatorio da 5000 litri.]]>  </afs:Oggetto>
+	<pubDate>09/12/2026</pubDate>
+	<description>Interventi di manutenzione ordinaria dei corsi d’acqua di competenza del Comune di Sanluri&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Interventi di manutenzione ordinaria dei corsi d’acqua di competenza del Comune di Sanluri]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA OSPEDALIERA G BROTZU]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI SANLURI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[115.275,96]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[87.065,95]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1144411]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1140931]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -328,35 +214,41 @@ DEC: Fabio Zoccheddu]]>  </afs:Oggetto>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura per due anni, con eventuale opzione proroga di un anno, di GPL da riscaldamento, con comodato d’uso gratuito di un serbatoio da 5000 litri, a servizio della centrale termica dei corpi separati del PO San Michele dell’ARNAS G. Brotzu]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Interventi di manutenzione ordinaria dei corsi d’acqua di competenza del Comune di Sanluri]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-11T15:29:06]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[09133000-0 - Gas di petrolio liquefatto (GPL)]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T19:08:24]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45246000-3 - Lavori di regolazione di corsi d'acqua e di controllo delle piene]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T15:29:06]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T11:33:19]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1146289&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1149798&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>STUDIO SUL SERVIZIO DI TRASPORTO PUBBLICO LOCALE&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[STUDIO SUL SERVIZIO DI TRASPORTO PUBBLICO LOCALE]]>  </afs:Oggetto>
+	<pubDate>11/12/2026</pubDate>
+	<description>&lt;strong&gt;Bando Revocato - &lt;/strong&gt; Programma Nazionale Just Transition Fund (PN JTF) Italia 2021-2027 Piano Territoriale Sulcis Iglesiente - Azione 4.1 “Potenziamento e riqualificazione di alloggi accessibili e sostenibili (Sulcis Iglesiente)” - Priorit&#224; 4 &quot;Abitare accessibile e sostenibile&quot;. 
+26ERP01.03-C - Progetto CASA: CArbonia per la Sostenibilit&#224; Abitativa. Rifunzionalizzazione dell&#39;Albergo Sud-Est di via Mazzini da destinare al cohousing intergenerazionale. Blocco C
+Servizio di ingegneria e architettura di progettazione, direzione dei lavori, contabilit&#224; e misura, coordinamento della sicurezza in fase di progettazione e di esecuzione  
+&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Bando Revocato - </strong> Programma Nazionale Just Transition Fund (PN JTF) Italia 2021-2027 Piano Territoriale Sulcis Iglesiente - Azione 4.1 “Potenziamento e riqualificazione di alloggi accessibili e sostenibili (Sulcis Iglesiente)” - Priorità 4 "Abitare accessibile e sostenibile". 
+26ERP01.03-C - Progetto CASA: CArbonia per la Sostenibilità Abitativa. Rifunzionalizzazione dell'Albergo Sud-Est di via Mazzini da destinare al cohousing intergenerazionale. Blocco C
+Servizio di ingegneria e architettura di progettazione, direzione dei lavori, contabilità e misura, coordinamento della sicurezza in fase di progettazione e di esecuzione  
+]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNITA' MONTANA SARCIDANO BARBAGIA DI SEULO]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNITA' MONTANA SARCIDANO BARBAGIA DI SEULO]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI CARBONIA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI CARBONIA]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[30.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[139.705,06]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1146289]]></afs:IdMsg>
+	<afs:statoFunzionale><![CDATA[Revocato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1149798]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -364,29 +256,128 @@ DEC: Fabio Zoccheddu]]>  </afs:Oggetto>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[STUDIO SUL SERVIZIO DI TRASPORTO PUBBLICO LOCALE]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[26ERP01.03-C - Progetto CASA: CArbonia per la Sostenibilità Abitativa. Rifunzionalizzazione dell'Albergo Sud-Est di via Mazzini da destinare al cohousing intergenerazionale. Blocco C Servizio di ingegneria e architettura ]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T15:59:57]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71000000-8 - Servizi architettonici, di costruzione, ingegneria e ispezione]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-14T10:03:26]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:20:10]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T14:57:33]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1147032&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1152461&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>AFFIDAMENTO DIRETTO DELLA FORNITURA DI ATTREZZATURE SPORTIVE - GIOCHI E ARREDI PER IL COMUNE DI GIBA, AI SENSI DELL’ART. 50, COMMA 1 LETTERA B) DEL  D. LGS 36/2023&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AFFIDAMENTO DIRETTO DELLA FORNITURA DI ATTREZZATURE SPORTIVE - GIOCHI E ARREDI PER IL COMUNE DI GIBA, AI SENSI DELL’ART. 50, COMMA 1 LETTERA B) DEL  D. LGS 36/2023]]>  </afs:Oggetto>
+	<pubDate>11/12/2026</pubDate>
+	<description>OPERE DI COMPLETAMENTO “MANUTENZIONE DELLE STRADE, DEI MARCIAPIEDI E DELLE PERTINENZE STRADALI”&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[OPERE DI COMPLETAMENTO “MANUTENZIONE DELLE STRADE, DEI MARCIAPIEDI E DELLE PERTINENZE STRADALI”]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI GIBA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI GIBA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI MONSERRATO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[40.983,60]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[33.440,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento D
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1152461]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[OPERE DI COMPLETAMENTO “MANUTENZIONE DELLE STRADE, DEI MARCIAPIEDI E DELLE PERTINENZE STRADALI” ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:53:03]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T13:22:04]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1146643&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:30:00]]></link>
+	<category>Bando</category>
+	<pubDate>10/12/2026</pubDate>
+	<description>SERVIZIO DI FORNITURA PER LA PROMOZIONE ALL’ EDUCAZIONE STRADALE&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[SERVIZIO DI FORNITURA PER LA PROMOZIONE ALL’ EDUCAZIONE STRADALE]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLBIA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[4.964,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:30:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1146643]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Servizio fornitura promozione all'educazione stradale]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:33:24]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[32322000-6 - Attrezzature multimediali]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T10:57:08]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1152084&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T09:30:00]]></link>
+	<category>Bando</category>
+	<pubDate>14/12/2026</pubDate>
+	<description>Programma Nazionale &quot;Scuola e competenze 2021-2027&quot; - Fondo Europeo di Sviluppo
+Regionale (FESR) - Obiettivo specifico RSO4.2 - D.M. 14 novembre 2024, n. 228. Intervento di messa
+in sicurezza e riqualificazione della palestra scolastica di Via Umberto nel Comune di San Vero Milis -
+CUP I45F22000160006. Affidamento dei servizi tecnici di progettazione, direzione lavori, contabilit&#224;,
+coordinamento della sicurezza e prestazioni professionali connesse.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Programma Nazionale "Scuola e competenze 2021-2027" - Fondo Europeo di Sviluppo
+Regionale (FESR) - Obiettivo specifico RSO4.2 - D.M. 14 novembre 2024, n. 228. Intervento di messa
+in sicurezza e riqualificazione della palestra scolastica di Via Umberto nel Comune di San Vero Milis -
+CUP I45F22000160006. Affidamento dei servizi tecnici di progettazione, direzione lavori, contabilità,
+coordinamento della sicurezza e prestazioni professionali connesse.]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI SAN VERO MILIS]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[60.828,54]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T09:30:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1152084]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[pn professionista]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:40:43]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[98300000-6 - Servizi vari]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T08:13:51]]></afs:DtPubblicazioneTecnical>
+</item><item>

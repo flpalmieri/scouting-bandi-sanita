@@ -1,28 +1,6 @@
 {
- "totale_dichiarato": 16,
+ "totale_dichiarato": 15,
  "voci": [
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Avviso di preinformazione",
-   "titolo": "ACQUISTO DI VIALS E INSERTI PER AUTOCAMPIONATORE GC/MS",
-   "avviso_per": "Forniture",
-   "pubblicazione": "11/12/2026",
-   "scadenza": "15/12/2026",
-   "codice": "A00510",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00510"
-  },
-  {
-   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
-   "tipologia": "Altro",
-   "titolo": "Avviso di manifestazione di interesse per la fornitura di anse/elettrodi dedicati al resettore Tontarra, in dotazione alla U.O.C. di Ostetricia e Ginecologia del P.O. G. Rodolico.",
-   "avviso_per": "Forniture",
-   "pubblicazione": "04/12/2026",
-   "scadenza": "15/12/2026",
-   "codice": "A00514",
-   "stato": "In corso",
-   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
-  },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
    "tipologia": "Altro",
@@ -77,6 +55,17 @@
    "codice": "A00515",
    "stato": "In corso",
    "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00515"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "Avviso di indagine di mercato, ai sensi dell'art.50, c. 1, lett. e) del d.lgs. 36/2023, propedeutica all'acquisto del dispositivo medico sacche sodio cloruro da 5000 ml",
+   "avviso_per": "Forniture",
+   "pubblicazione": "15/12/2026",
+   "scadenza": "30/12/2026",
+   "codice": "A00513",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00513"
   },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",

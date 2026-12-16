@@ -8,6 +8,35 @@
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19466627", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-15T00:00:00+01:00", 
+      "Description": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE PROPEDEUTICO ALL\u2019AFFIDAMENTO DEL SERVIZIO DI LAVAGGIO DELLA BIANCHERIA DEGLI OSPITI E DELLA BIANCHERIA DI PROPRIET\u00c0 DELL' ENTE, NONCH\u00c9 SERVIZIO DI GUARDAROBA PRESSO LE STRUTTURE DELLA VALLATA DEL MONTONE DELL\u2019AZIENDA SERVIZI ALLA PERSONA DEL FORLIVESE", 
+      "Subject": [], 
+      "Title": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE PROPEDEUTICO ALL\u2019AFFIDAMENTO DEL SERVIZIO DI LAVAGGIO DELLA BIANCHERIA DEGLI OSPITI E DELLA BIANCHERIA DI PROPRIET\u00c0 DELL'ENTE, NONCH\u00c9 SERVIZIO DI GUARDAROBA PRESSO LE STRUTTURE DELLA VALLATA DEL MONT", 
+      "UID": "dd1b248a845d4db1884cea9be2c25f9a", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE PROPEDEUTICO ALL\u2019AFFIDAMENTO DEL SERVIZIO DI LAVAGGIO DELLA BIANCHERIA DEGLI OSPITI E DELLA BIANCHERIA DI PROPRIET\u00c0 DELL' ENTE, NONCH\u00c9 SERVIZIO DI GUARDAROBA PRESSO LE STRUTTURE DELLA VALLATA DEL MONTONE DELL\u2019AZIENDA SERVIZI ALLA PERSONA DEL FORLIVESE", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-14T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19466627", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-04T09:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE PROPEDEUTICO ALL\u2019AFFIDAMENTO DEL SERVIZIO DI LAVAGGIO DELLA BIANCHERIA DEGLI OSPITI E DELLA BIANCHERIA DI PROPRIET\u00c0 DELL'ENTE, NONCH\u00c9 SERVIZIO DI GUARDAROBA PRESSO LE STRUTTURE DELLA VALLATA DEL MONT", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19160136", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-10T00:00:00+01:00", 
@@ -788,32 +817,4 @@
       "scadenza_bando": "2026-10-28T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE PER SERVIZI ASSICURATIVI VARI", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17192575", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-09-29T00:00:00+02:00", 
-      "Description": "Procedura negoziata, previa indagine di mercato, art. 50, comma 1, lett. c) e comma 2, D.Lgs. 36/2023, per l'affidamento dell'appalto di esecuzione dei lavori previsti nel progetto esecutivo ad oggetto \u00abVALMARECCHIA GEOPARK GLOBALE - COMUNE DI NOVAFELTRIA \u201cREALIZZAZIONE CENTRO STUDI GEOLOGICI\u201d CUP H93D21002430006 \u2013 LOTTO 1 \u201cPROGETTO DI RECUPERO E RIUSO EX DOPOLAVORO MINIERA DI PERTICARA\u00bb.", 
-      "Subject": [], 
-      "Title": "AVVISO indagine mercato appalto lavori \u00abVALMARECCHIA GEOPARK GLOBALE - COMUNE DI NOVAFELTRIA \u201cREALIZZAZIONE CENTRO STUDI GEOLOGICI\u201d CUP H93D21002430006 \u2013 LOTTO 1 \u201cPROGETTO DI RECUPERO E RIUSO EX DOPOLAVORO MINIERA DI PERTICARA\u00bb", 
-      "UID": "6882c0b3638f4f88b7c30f9d99116dac", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Procedura negoziata, previa indagine di mercato, art. 50, comma 1, lett. c) e comma 2, D.Lgs. 36/2023, per l'affidamento dell'appalto di esecuzione dei lavori previsti nel progetto esecutivo ad oggetto \u00abVALMARECCHIA GEOPARK GLOBALE - COMUNE DI NOVAFELTRIA \u201cREALIZZAZIONE CENTRO STUDI GEOLOGICI\u201d CUP H93D21002430006 \u2013 LOTTO 1 \u201cPROGETTO DI RECUPERO E RIUSO EX DOPOLAVORO MINIERA DI PERTICARA\u00bb.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-09-28T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@17192575", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-10-19T10:30:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AVVISO indagine mercato appalto lavori \u00abVALMARECCHIA GEOPARK GLOBALE - COMUNE DI NOVAFELTRIA \u201cREAL
+      "type_title": "Bando Inte

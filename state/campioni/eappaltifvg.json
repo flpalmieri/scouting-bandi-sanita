@@ -3,12 +3,12 @@
  "righe": [
   {
    "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI UDINE",
+   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
    "protocollo": "",
-   "titolo": "Servizio di raccolta, trasporto e smaltimento spoglie animali d'affezione 2027-2029",
+   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
    "tipologia": "Servizi",
-   "scadenza": "15/12/2026 12:00",
-   "id": "26404"
+   "scadenza": "16/12/2026 12:00",
+   "id": "26432"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -18,15 +18,6 @@
    "tipologia": "Servizi",
    "scadenza": "16/12/2026 12:00",
    "id": "26403"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
-   "protocollo": "",
-   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
-   "tipologia": "Servizi",
-   "scadenza": "16/12/2026 12:00",
-   "id": "26432"
   },
   {
    "procedura": "Affidamento diretto",
@@ -93,12 +84,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Centrale unica di committenza FVG",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26338"
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -111,12 +102,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26254"
+   "id": "26338"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -183,15 +174,6 @@
   },
   {
    "procedura": "Avviso di preinformazione",
-   "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
-   "protocollo": "",
-   "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 12:00",
-   "id": "23508"
-  },
-  {
-   "procedura": "Avviso di preinformazione",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
    "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
@@ -200,22 +182,13 @@
    "id": "20343"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
+   "procedura": "Avviso di preinformazione",
+   "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
    "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24227"
-  },
-  {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
    "tipologia": "Lavori",
-   "scadenza": "31/12/2026 23:59",
-   "id": "25341"
+   "scadenza": "31/12/2026 12:00",
+   "id": "23508"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -236,6 +209,15 @@
    "id": "26489"
   },
   {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
+  },
+  {
    "procedura": "Procedura non europea",
    "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
@@ -243,6 +225,15 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
    "id": "24226"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24227"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -264,21 +255,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
-   "protocollo": "",
-   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
-   "tipologia": "Lavori",
-   "scadenza": "12/01/2027 12:00",
-   "id": "26392"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
    "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
    "tipologia": "Forniture",
    "scadenza": "12/01/2027 12:00",
    "id": "26431"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
+   "protocollo": "",
+   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
+   "tipologia": "Lavori",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26392"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -300,21 +291,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "AVVISO PUBBLICO DI RICERCA DI MERCATO PER LA CONCESSIONE DI SPAZI DELL’IMMOBILE DI PROPRIETÀ REGIONALE SITO IN UDINE, VIALE UNGHERIA N. 43 DENOMINATO “CASA DELLO STUDENTE” A GESTORI DI INFRASTRUTTURE DI COMUNICAZIONE ELETTRONICA",
-   "tipologia": "Servizi",
-   "scadenza": "15/01/2027 12:00",
-   "id": "26479"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
    "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
    "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
    "id": "26259"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "AVVISO PUBBLICO DI RICERCA DI MERCATO PER LA CONCESSIONE DI SPAZI DELL’IMMOBILE DI PROPRIETÀ REGIONALE SITO IN UDINE, VIALE UNGHERIA N. 43 DENOMINATO “CASA DELLO STUDENTE” A GESTORI DI INFRASTRUTTURE DI COMUNICAZIONE ELETTRONICA",
+   "tipologia": "Servizi",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26479"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -333,6 +324,15 @@
    "tipologia": "Servizi",
    "scadenza": "18/01/2027 12:00",
    "id": "26325"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI UDINE",
+   "protocollo": "",
+   "titolo": "Servizi di ingegneria ed architettura per la redazione del PFTE e del Progetto Esecutivo, DL, misura e contabilità, CSP e CSE dell’intervento di Riqualificazione Urbana di Borgo Stazione - Quartiere Magnolie (Opera 8309)",
+   "tipologia": "Servizi",
+   "scadenza": "19/01/2027 12:00",
+   "id": "26496"
   },
   {
    "procedura": "UE - Procedura Ristretta",

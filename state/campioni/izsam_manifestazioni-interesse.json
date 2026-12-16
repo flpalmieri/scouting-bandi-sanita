@@ -1,6 +1,29 @@
 {
  "data": [
   {
+   "id": "10507",
+   "uuid": "f9ec596d-f7a7-11f1-a093-02001701360f",
+   "tipologia": "Manifestazione di interesse",
+   "tipologia_rec": "manifestazione_interesse",
+   "title": "CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALL'ACQUISTO DI PRODOTTI DI LABORATORIO MARCHI “APPLIED BIOSYSTEMS, INVITROGEN, GIBCO E THERMO SCIENTIFIC\"",
+   "oggetto": "CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALL'ACQUISTO DI PRODOTTI DI LABORATORIO MARCHI “APPLIED BIOSYSTEMS, INVITROGEN, GIBCO E THERMO SCIENTIFIC\"",
+   "description": "Tutte le informazioni sono riportate all'interno degli allegati alla presente procedura",
+   "stato": "in_corso",
+   "is_public": true,
+   "publish_date": "2026-12-15 12:00:00",
+   "data_pubblicazione": "15-12-2026",
+   "expiring_date": "2027-01-08 12:00:00",
+   "data_scadenza": "08-01-2027",
+   "cat_prevalente": "[category]beni:33696500-0[/category]",
+   "cat_secondaria": "",
+   "cig_number": "M-00000105",
+   "cig": "M-00000105",
+   "importo_complessivo_gara": null,
+   "importo_gara": "",
+   "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
+   "url_tender": "/tender/10507"
+  },
+  {
    "id": "10460",
    "uuid": "b9043980-efc7-11f1-a093-02001701360f",
    "tipologia": "Manifestazione di interesse",
@@ -1126,34 +1149,11 @@
    "importo_gara": "",
    "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
    "url_tender": "/tender/771"
-  },
-  {
-   "id": "758",
-   "uuid": "7c97f097-63b6-11ef-908c-089204b6b0c0",
-   "tipologia": "Manifestazione di interesse",
-   "tipologia_rec": "manifestazione_interesse",
-   "title": "MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEL SERVIZIO DI PRELIEVO, TRASPORTO, SMALTIMENTO O RECUPERO DI RIFIUTI SPECIALI CONFERITI DALL'ISTITUTO E SVUOTAMENTO DELLE MOSSE IMHOFF",
-   "oggetto": "MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEL SERVIZIO DI PRELIEVO, TRASPORTO, SMALTIMENTO O RECUPERO DI RIFIUTI SPECIALI CONFERITI DALL'ISTITUTO E SVUOTAMENTO DELLE MOSSE IMHOFF",
-   "description": null,
-   "stato": "conclusa",
-   "is_public": true,
-   "publish_date": "2022-04-27 09:10:00",
-   "data_pubblicazione": "27-04-2022",
-   "expiring_date": "2022-05-12 18:00:00",
-   "data_scadenza": "12-05-2022",
-   "cat_prevalente": "[category]servizi:90520000-8[/category]",
-   "cat_secondaria": "",
-   "cig_number": "M-00000054",
-   "cig": "M-00000054",
-   "importo_complessivo_gara": null,
-   "importo_gara": "",
-   "nome_ente": "IZSAM - Istituto Zooprofilattico Sperimentale dell Abruzzo e del Molise G. Caporale",
-   "url_tender": "/tender/758"
   }
  ],
  "meta": {
-  "nb_total": 103,
-  "nb_filtered": 103,
+  "nb_total": 104,
+  "nb_filtered": 104,
   "limit": "50",
   "offset": "0",
   "sort": "t.publish_date DESC"

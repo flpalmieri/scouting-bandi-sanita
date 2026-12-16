@@ -22,6 +22,44 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19482720",
+  "title": "AFFIDAMENTO DIRETTO DELLA FORNITURA E POSA DI INFISSI IN PVC IN N. 3 FABBRICATI ERP SITI NEL COMUNE SOCIO DI MONTERENZIO (BO) GESTITI DA SOLARIS SRL (COD. MZ1MN1106101001 - MZ1MN1106101002 - MZ1MN11059010)",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "SOLARIS SRL",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "11.770,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2027-01-31T17:00:00+00:00",
+  "pubdate": "2026-12-15T14:37:48+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18745741",
+  "title": "PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76, COMMA 2, LETT. B) DEL D.LGS. 36/2023 PER LA FORNITURA DI UN SERVIZIO TRIENNALE DI MANUTENZIONE SU SW CIS PACS SUITESTENSA - AUSLFE E AOUFE",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DI BOLOGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "466.108,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2027-01-07T15:00:00+00:00",
+  "pubdate": "2026-12-15T19:14:28+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE4EC71BDF",
+    "lotto": "1",
+    "descrizione": "Servizi di manutenzione su SW CIS PACS SUITESTENSA"
+   }
+  ]
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135081",
   "title": "AFFIDAMENTO DIRETTO DELLA FORNITURA DEL SERVIZIO DI MANUTENZIONE DEL SISTEMA DI TRACCIABILITA’ INFORMATICA DEL PROCESSO DI STERILIZZAZIONE DENOMINATA ITINERISTM INSTALLATO PRESSO LE CENTRALI DI STERILIZZAZIONE DEGLI AMBITI DI RIMINI E DI FORLI’ DELL’",
   "type": "BANDO_GARA_PORTALE",
@@ -60,6 +98,44 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-chiusi/BANDO_GARA_PORTALE@18061656",
+  "title": "SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": null,
+  "stato_procedura": "Revocato",
+  "importo_appalto": "12.000,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-23T11:00:00+00:00",
+  "pubdate": "2026-12-15T14:03:39+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE074161C5",
+    "lotto": "1",
+    "descrizione": "SERVIZI DI ASSISTENZA TECNICO-INFORMATICA PER FORMAZIONE DEL PERSONALE E GESTIONE / RIORGANIZZAZIONE DEL SISTEMA INFORMATIVO TERRITORIALE DELL'ENTE"
+   }
+  ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19446549",
+  "title": "QLIK CLOUD ANALYTICS PREMIUM",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DI MODENA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "139.999,99 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-22T17:00:00+00:00",
+  "pubdate": "2026-12-15T11:28:12+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18127286",
   "title": "APP FIRSTLINE AOU",
   "type": "BANDO_GARA_PORTALE",
@@ -71,6 +147,22 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-21T22:30:00+00:00",
   "pubdate": "2026-12-10T13:12:06+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19483226",
+  "title": "Servizio di manutenzione ed assistenza software piattaforma MBIOLIMS e modulo eCRF .",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ISTITUTO ORTOPEDICO RIZZOLI ",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "17.347,20 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-21T18:00:00+00:00",
+  "pubdate": "2026-12-15T10:18:50+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
@@ -140,6 +232,22 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19014836",
+  "title": "SERVIZI SOFTWARE SVILUPPO, SUPPORTO, ASSISTENZA, HOSTING E MANUTENZIONE DEL SOFTWARE NEMPOS AΝΝΟ 2027",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ER.GO - AZIENDA REGIONALE PER IL DIRITTO AGLI STUDI SUPERIORI",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "18.665,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-16T12:00:00+00:00",
+  "pubdate": "2026-12-09T14:58:27+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19406048",
   "title": "Fornitura delle licenze software e servizio triennale di assistenza e manutenzione dei sistemi di videosorveglianza e lettura targhe",
   "type": "BANDO_GARA_PORTALE",
@@ -151,92 +259,6 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-16T11:00:00+00:00",
   "pubdate": "2026-12-11T10:40:27+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19017236",
-  "title": "DOMARC-SERVIZIO DI POSTA ELETTRONICA, ANTISPAM ASSISTENZA E MANUTENZIONE",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "ACER - AZIENDA CASA EMILIA-ROMAGNA DELLA PROVINCIA DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "29.008,50 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-15T22:30:00+00:00",
-  "pubdate": "2026-12-04T08:06:11+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18469073",
-  "title": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE DELLA PROVINCIA DI FERRARA",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "PROVINCIA DI FERRARA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "108.196,73 €",
-  "procedura_gara": "Aperta",
-  "tipo_bando_gara": "Bando",
-  "criterio": "Offerta economicamente più vantaggiosa",
-  "scadenza": "2026-12-15T21:00:00+00:00",
-  "pubdate": "2026-11-13T07:52:59+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BDC8C45EA8",
-    "lotto": "1",
-    "descrizione": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE"
-   }
-  ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135298",
-  "title": "Licenze SAP",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DELLA ROMAGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.990,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-15T12:00:00+00:00",
-  "pubdate": "2026-12-11T07:51:06+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19136257",
-  "title": "AFFIDAMENTO DIRETTO PER L’ACQUISTO DI MODULI SOFTWARE DA INTEGRARE ALLA PIATTAFORMA MIM MAESTRO IN DOTAZIONE ALLA U.O DI FISICA SANITARIA DELL’IRCCS AZIENDA OSPEDALIERO - UNIVERSITARIA DI BOLOGNA POLICLINICO DI SANT’ORSOLA",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI BOLOGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "4.999,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-15T12:00:00+00:00",
-  "pubdate": "2026-12-09T14:37:40+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19014836",
-  "title": "SERVIZI SOFTWARE SVILUPPO, SUPPORTO, ASSISTENZA, HOSTING E MANUTENZIONE DEL SOFTWARE NEMPOS AΝΝΟ 2027",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "ER.GO - AZIENDA REGIONALE PER IL DIRITTO AGLI STUDI SUPERIORI",
-  "stato_procedura": "Pubblicato",
-  "importo_appalto": "18.665,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-15T11:00:00+00:00",
-  "pubdate": "2026-12-09T14:58:27+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
