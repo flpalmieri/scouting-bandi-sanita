@@ -5,10 +5,10 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>5</afs:totRecord>
+<afs:totRecord>7</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368395&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368395&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>04/12/2026</pubDate>
 	
@@ -33,7 +33,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -117,8 +117,82 @@ fornitura quadriennale di materiale da destinare alle esigenze della UOC Risorse
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-11T09:48:39.107]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-16T11:20:55.070]]></afs:dataUltimaModifica>
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T09:48:39]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371326&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>16/12/2026</pubDate>
+	
+	<description>
+La presente indagine &#232; necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura pi&#249; opportuna per garantire alla ASL di Teramo la fornitura di kit diagnostici per la tipizzazione HLA-DQ2 e HLA-DQ8, per la valutazione della predisposizione genetica alla malattia celiaca. Per le condizioni della fornitura vedi documento &quot;avviso indagine di mercato&quot;&lt;strong&gt;Scadenza : 31/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI060020-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE012779]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[La presente indagine è necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura più opportuna per garantire alla ASL di Teramo la fornitura di kit diagnostici per la tipizzazione HLA-DQ2 e HLA-DQ8, per la valutazione della predisposizione genetica alla malattia celiaca. Per le condizioni della fornitura vedi documento "avviso indagine di mercato"]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[ASL 4 - TERAMO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-31T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[371326]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Fornitura di kit diagnostici in vitro per la determinazione dei principali alleli HLA (HLA-DQA1, HLA-DQB1,e HLA-DRB1) associati alla predisposizione genetica alla malattia celiaca]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:40:51.197]]></afs:dataUltimaModifica>
+<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:40:51]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371327&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>16/12/2026</pubDate>
+	
+	<description>
+La presente indagine &#232; necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura pi&#249; opportuna per garantire alla ASL di Teramo la fornitura di Kit sterili attacco stacco per accessi vascolari.&lt;strong&gt;Scadenza : 31/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI060026-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE012780]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[La presente indagine è necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura più opportuna per garantire alla ASL di Teramo la fornitura di Kit sterili attacco stacco per accessi vascolari.]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[ASL 4 - TERAMO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-31T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[371327]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Fornitura di Kit sterili attacco stacco per accessi vascolari]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:44:17.963]]></afs:dataUltimaModifica>
+<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:44:17]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368595&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-02-26T12:00:00]]></link>

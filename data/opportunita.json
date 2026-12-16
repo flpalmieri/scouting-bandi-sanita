@@ -1,6 +1,6 @@
 {
- "aggiornato_il": "2026-12-16T00:56:58+00:00",
- "totale": 205,
+ "aggiornato_il": "2026-12-16T15:49:38+00:00",
+ "totale": 211,
  "opportunita": [
   {
    "id": "sintel:226065903",
@@ -2838,26 +2838,6 @@
    "ultimo_rilevamento": "2026-12-16"
   },
   {
-   "id": "sintel:227521033",
-   "fonti": [
-    "Sintel"
-   ],
-   "titolo": "AVVISO PER MANIFESTAZIONE DI INTERESSE ART. 50 COMMA 2 - ALLEGATO II.1 DEL D.LGS. 31 MARZO 2023, n.36 - SERVIZIO DI MANUTENZONE E ALTRE ATTIVITA’ RELATIVE ALL’APPLICATIVO LINFA IQVIA Solutions Italy S.r.l.",
-   "ente": "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA",
-   "scadenza": "2026-12-16",
-   "pubblicazione": "2026-12-02",
-   "importo": null,
-   "cpv": [],
-   "cig": [],
-   "tipo": "avviso esplorativo",
-   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227521033",
-   "regione": "Lombardia",
-   "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
-   "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
-   "primo_rilevamento": "2026-12-03",
-   "ultimo_rilevamento": "2026-12-16"
-  },
-  {
    "id": "sintel:227522477",
    "fonti": [
     "Sintel"
@@ -2955,6 +2935,26 @@
    "cig": [],
    "tipo": "bando",
    "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228150999",
+   "regione": "Piemonte",
+   "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
+   "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
+   "primo_rilevamento": "2026-12-16",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
+   "id": "sintel:228151992",
+   "fonti": [
+    "Sintel"
+   ],
+   "titolo": "PROCEDURA NEGOZIATA SENZA PUBBLICAZIONE DI UN BANDO, AI SENSI DELL’ART. 76, COMMA 2, LETTERA B), PUNTI 2) E 3) DEL D. LGS. 31 MARZO 2023, N. 36, PER L’AFFIDAMENTO FORNITURA DEL servizio DI ASSISTENZA, MANUTENZIONE DEL SOFTWARE DI CONTROLLO ACCESSI IN USO PRESSO L’A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO",
+   "ente": "A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO",
+   "scadenza": "2026-12-18",
+   "pubblicazione": "2026-12-16",
+   "importo": 47880.0,
+   "cpv": [],
+   "cig": [],
+   "tipo": "bando",
+   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228151992",
    "regione": "Piemonte",
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
@@ -3088,26 +3088,6 @@
    "ultimo_rilevamento": "2026-12-16"
   },
   {
-   "id": "sintel:228060690",
-   "fonti": [
-    "Sintel"
-   ],
-   "titolo": "RICHIESTA DI OFFERTA AI SENSI DELL’ART. 50, COMMA 1, LETT. B) D. LGS. 36/2023, TRAMITE PIATTAFORMA SINTEL DI ARIA SPA, PER L’AFFIDAMENTO DELLA FORNITURA DI N°.1 ACQUISTO DI COMUNICATORE DINAMICO, SOFTWARE DI SIMBOLI PER LA COMUNICAZIONE E SOFTWARE PER LA COMUNICAZIONE AUMENTATIVA.",
-   "ente": "ASST OVEST MILANESE",
-   "scadenza": "2026-12-18",
-   "pubblicazione": "2026-12-14",
-   "importo": null,
-   "cpv": [],
-   "cig": [],
-   "tipo": "bando",
-   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228060690",
-   "regione": "Lombardia",
-   "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
-   "descrizione": "Tipo Sintel: Affidamento diretto previa richiesta di preventivi; Ambito: dispositivi medici",
-   "primo_rilevamento": "2026-12-14",
-   "ultimo_rilevamento": "2026-12-16"
-  },
-  {
    "id": "sintel:226611250",
    "fonti": [
     "Sintel"
@@ -3190,26 +3170,6 @@
    "ultimo_rilevamento": "2026-12-16"
   },
   {
-   "id": "startsan-cons:629667",
-   "fonti": [
-    "START Sanità Toscana"
-   ],
-   "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO PER LA GARA PER LA FORNITURA DI LICENZE MODULI AI PER ELABORAZIONI IMMAGINI PACS (RADIO TERAPIA, FRATTURE OSSEE, POLMONE, ONCOLOGIA, ENCEFALO, SCREENING MAMMOGRAFICO ORGANIZZATO ED OPPORTUNISTICO) PER LE AA.SS DELLA REGIONE TOSCANA CON PREVISIONE DI PRIMO CONTRATTO ATTUATIVO PER L' AOU SENESE, L'AZIENDA USL TOSCANA SUD EST E PER L'AZIENDA OSPEDALIERA MEYER. (CUI2026-021-0006 EX DETERMINA 16/2026",
-   "ente": "ESTAR",
-   "scadenza": "2026-12-18",
-   "pubblicazione": "2026-11-27",
-   "importo": null,
-   "cpv": [],
-   "cig": [],
-   "tipo": "consultazione di mercato",
-   "link": "https://www.sanita.start.toscana.it/portalegare/index.php/?getdettaglio=yes&bando=629667&tipobando=Consultazione%20Preliminare%20di%20Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T13:00:00",
-   "regione": "Toscana",
-   "motivo_match": "Ente sanitario + oggetto IT ('LICENZE')",
-   "descrizione": "CPM PER FORNITURA DI LICENZE MODULI AI PER ELABORAZIONI IMMAGINI",
-   "primo_rilevamento": "2026-11-27",
-   "ultimo_rilevamento": "2026-12-16"
-  },
-  {
    "id": "sintel:227284148",
    "fonti": [
     "Sintel"
@@ -3227,6 +3187,28 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-30",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
+   "id": "empulia:3021499",
+   "fonti": [
+    "EmPULIA"
+   ],
+   "titolo": "PNRR - Richiesta di preventivo finalizzato all’affidamento ex articolo 50 comma 1 lett. e) del D. Lgs. n.36/2023 e s.m.i. per la fornitura di kit per n. 1000 test per la analisi con panello di geni customizzati di DBS da neonati e del software dedicato all’analisi stessa, compatibili con tecnologia library preparation, necessari allo svolgimento delle attività previste dal Progetto della sezione Malattie Rare cod. PNRR-MR1-2023-12377278, dal titolo “Progettazione, impostazione e validazione di uno studio di screening genetico neonatale multiregionale per più malattie rare per testare un approccio a livello nazionale utilizzando una doppia strategia digitale e genomica” da destinare alla UOC di Genetica Medica del PO Di Venere",
+   "ente": "ASL BA",
+   "scadenza": "2026-12-21",
+   "pubblicazione": "2026-12-16",
+   "importo": 146136.36,
+   "cpv": [
+    "33696500"
+   ],
+   "cig": [],
+   "tipo": "bando",
+   "link": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio%20Bando%20di%20Gara.aspx?getdettaglio=yes&bando=3021499&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T10:00:00",
+   "regione": "Puglia",
+   "motivo_match": "Ente sanitario + oggetto IT ('software')",
+   "descrizione": "Invito dall' Avviso PE305356-26",
+   "primo_rilevamento": "2026-12-16",
    "ultimo_rilevamento": "2026-12-16"
   },
   {
@@ -3426,6 +3408,26 @@
    "ultimo_rilevamento": "2026-12-16"
   },
   {
+   "id": "sintel:228060690",
+   "fonti": [
+    "Sintel"
+   ],
+   "titolo": "RICHIESTA DI OFFERTA AI SENSI DELL’ART. 50, COMMA 1, LETT. B) D. LGS. 36/2023, TRAMITE PIATTAFORMA SINTEL DI ARIA SPA, PER L’AFFIDAMENTO DELLA FORNITURA DI N°.1 ACQUISTO DI COMUNICATORE DINAMICO, SOFTWARE DI SIMBOLI PER LA COMUNICAZIONE E SOFTWARE PER LA COMUNICAZIONE AUMENTATIVA.",
+   "ente": "ASST OVEST MILANESE",
+   "scadenza": "2026-12-22",
+   "pubblicazione": "2026-12-14",
+   "importo": null,
+   "cpv": [],
+   "cig": [],
+   "tipo": "bando",
+   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228060690",
+   "regione": "Lombardia",
+   "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
+   "descrizione": "Tipo Sintel: Affidamento diretto previa richiesta di preventivi; Ambito: dispositivi medici",
+   "primo_rilevamento": "2026-12-14",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
    "id": "stella-cons:26978427",
    "fonti": [
     "STELLA Lazio"
@@ -3466,6 +3468,26 @@
    "ultimo_rilevamento": "2026-12-16"
   },
   {
+   "id": "sintel:227521033",
+   "fonti": [
+    "Sintel"
+   ],
+   "titolo": "AVVISO PER MANIFESTAZIONE DI INTERESSE ART. 50 COMMA 2 - ALLEGATO II.1 DEL D.LGS. 31 MARZO 2023, n.36 - SERVIZIO DI MANUTENZONE E ALTRE ATTIVITA’ RELATIVE ALL’APPLICATIVO LINFA IQVIA Solutions Italy S.r.l.",
+   "ente": "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA",
+   "scadenza": "2026-12-23",
+   "pubblicazione": "2026-12-02",
+   "importo": null,
+   "cpv": [],
+   "cig": [],
+   "tipo": "avviso esplorativo",
+   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227521033",
+   "regione": "Lombardia",
+   "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
+   "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
+   "primo_rilevamento": "2026-12-03",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
    "id": "sintel:228106624",
    "fonti": [
     "Sintel"
@@ -3482,6 +3504,26 @@
    "regione": "Piemonte",
    "motivo_match": "Ente sanitario + oggetto IT ('INFORMATIC')",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: forniture/servizi",
+   "primo_rilevamento": "2026-12-16",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
+   "id": "sintel:228207766",
+   "fonti": [
+    "Sintel"
+   ],
+   "titolo": "AVVISO PUBBLICO ESPLORATIVO PER “INDAGINE DI MERCATO” FINALIZZATO A VERIFICARE LA PRESENZA DI OPERATORI ECONOMICI IDONEI A FORNIRE UN SOFTWARE DIPENDENZE PER LA GESTIONE DELLE CARTELLE CLINICHE DEI PAZIENTI IN CARICO AI DIPARTIMENTI DELLE DIPENDENZE PATOLOGICHE OCCORRENTE AL DIPARTIMENTO FUNZIONALE INTERAZIENDALE - PRESTAZIONI EROGATE NELL’AREA DELLE DIPENDENZE, NONCHÉ AD ACQUISIRE LORO MANIFESTAZIONI DI INTERESSE E PREVENTIVI",
+   "ente": "ASST SANTI PAOLO E CARLO",
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-16",
+   "importo": 0.01,
+   "cpv": [],
+   "cig": [],
+   "tipo": "avviso esplorativo",
+   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228207766",
+   "regione": "Lombardia",
+   "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
+   "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-16",
    "ultimo_rilevamento": "2026-12-16"
   },
@@ -3549,6 +3591,46 @@
    "motivo_match": "Ente sanitario + CPV IT (72268000)",
    "descrizione": "Procedura negoziata, ex art. 50, comma 1, lett. e) D.Lgs. 36/2023, finalizzata all'affidamento della fornitura di una soluzione software per la gestione dei sistemi ALPI e delle prestazioni aggiuntive\nProcedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-11",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
+   "id": "stella-cons:26982329",
+   "fonti": [
+    "STELLA Lazio"
+   ],
+   "titolo": "MASCHERE PER TRATTAMENTI CYBERKNIFE MODELLO DSPS-FOS, SET 5 OCCORRENTE ALLA UOC DI RADIOTERAPIA E PROTONTERAPIA SPERIMENTALE DEGLI IFO.",
+   "ente": "I.F.O.",
+   "scadenza": "2026-12-30",
+   "pubblicazione": null,
+   "importo": null,
+   "cpv": [],
+   "cig": [],
+   "tipo": "consultazione di mercato",
+   "link": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_CONSULTAZIONE_PORTALE&id_doc=26982329",
+   "regione": "Lazio",
+   "motivo_match": "Ente sanitario + oggetto IT ('CYBER')",
+   "descrizione": null,
+   "primo_rilevamento": "2026-12-16",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
+   "id": "sintel:228221796",
+   "fonti": [
+    "Sintel"
+   ],
+   "titolo": "Affidamento Servizio di manutenzione e assistenza Software QUANI",
+   "ente": "ASL NO DI NOVARA",
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-16",
+   "importo": 48000.0,
+   "cpv": [],
+   "cig": [],
+   "tipo": "bando",
+   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228221796",
+   "regione": "Piemonte",
+   "motivo_match": "Ente sanitario + oggetto IT ('Software')",
+   "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
+   "primo_rilevamento": "2026-12-16",
    "ultimo_rilevamento": "2026-12-16"
   },
   {
@@ -3795,6 +3877,26 @@
    "ultimo_rilevamento": "2026-12-13"
   },
   {
+   "id": "startsan-cons:629667",
+   "fonti": [
+    "START Sanità Toscana"
+   ],
+   "titolo": "Bando Rettificato - CONSULTAZIONE PRELIMINARE DI MERCATO PER LA GARA PER LA FORNITURA DI LICENZE MODULI AI PER ELABORAZIONI IMMAGINI PACS (RADIO TERAPIA, FRATTURE OSSEE, POLMONE, ONCOLOGIA, ENCEFALO, SCREENING MAMMOGRAFICO ORGANIZZATO ED OPPORTUNISTICO) PER LE AA.SS DELLA REGIONE TOSCANA CON PREVISIONE DI PRIMO CONTRATTO ATTUATIVO PER L' AOU SENESE, L'AZIENDA USL TOSCANA SUD EST E PER L'AZIENDA OSPEDALIERA MEYER. (CUI2026-021-0006 EX DETERMINA 16/2026",
+   "ente": "ESTAR",
+   "scadenza": "2027-01-15",
+   "pubblicazione": "2026-11-27",
+   "importo": null,
+   "cpv": [],
+   "cig": [],
+   "tipo": "consultazione di mercato",
+   "link": "https://www.sanita.start.toscana.it/portalegare/index.php/?getdettaglio=yes&bando=629667&tipobando=Consultazione%20Preliminare%20di%20Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-15T13:00:00",
+   "regione": "Toscana",
+   "motivo_match": "Ente sanitario + oggetto IT ('LICENZE')",
+   "descrizione": "CPM PER FORNITURA DI LICENZE MODULI AI PER ELABORAZIONI IMMAGINI",
+   "primo_rilevamento": "2026-11-27",
+   "ultimo_rilevamento": "2026-12-16"
+  },
+  {
    "id": "ted:744682-2026",
    "fonti": [
     "Appalti Villa Sofia-Cervello",
@@ -3862,6 +3964,26 @@
    "descrizione": null,
    "primo_rilevamento": "2026-11-18",
    "ultimo_rilevamento": "2026-11-28"
+  },
+  {
+   "id": "aoupct:G07214",
+   "fonti": [
+    "Appalti AOU Policlinico Catania"
+   ],
+   "titolo": "GARA MEDIANTE PROCEDURA APERTA, AI SENSI DEGLI ARTT. 25 E 71 D. LGS 36/2023, SUDDIVISA IN 3 LOTTI UNICI ED INSCINDIBILI, DA SVOLGERSI SU PIATTAFORMA TELEMATICA APPALTI & CONTRATTI di E-PROCUREMENT, COMPRENSIVA DEL QUINTO DOBBLIGO, PER LA FORNITURA DI N. 406 APPARECCHIATURE INFORMATICHE (WORKSTATION GRAFICHE, PERSONAL COMPUTER DESKTOP ULTRACOMPATTI E PERSONAL COMPUTER ALL-IN-ONE) CORREDATE DI MONITOR E ACCESSORI, DESTINATE ALLE POSTAZIONI DI LAVORO DELL'AZIENDA OSPEDALIERO UNIVERSITARIA POLICLINICO \"G. RODOLICO SAN MARCO\" DI CATANIA.",
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "scadenza": "2027-01-25",
+   "pubblicazione": "2026-12-16",
+   "importo": 793800.0,
+   "cpv": [],
+   "cig": [],
+   "tipo": "bando",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_bandi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/view.action&currentFrame=7&codice=G07214",
+   "regione": "Sicilia",
+   "motivo_match": "Ente sanitario + oggetto IT ('INFORMATIC')",
+   "descrizione": "Tipologia: Forniture; Riferimento: G07214",
+   "primo_rilevamento": "2026-12-16",
+   "ultimo_rilevamento": "2026-12-16"
   },
   {
    "id": "ted:864508-2026",

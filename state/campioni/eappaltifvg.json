@@ -1,24 +1,6 @@
 {
- "totale_dichiarato": 61,
+ "totale_dichiarato": 62,
  "righe": [
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI PALAZZOLO DELLO STELLA",
-   "protocollo": "",
-   "titolo": "01 2026 AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO IN GESTIONE DEL CAMPO DA TENNIS SCOPERTO, CAMPO DA TENNIS COPERTO E CAMPO PADEL A PALAZZOLO DELLO STELLA",
-   "tipologia": "Servizi",
-   "scadenza": "16/12/2026 12:00",
-   "id": "26432"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8593 - Servizi di formazione specialistica in ambito Artificial Intelligence per analisti IT e sistemi documentali",
-   "tipologia": "Servizi",
-   "scadenza": "16/12/2026 12:00",
-   "id": "26403"
-  },
   {
    "procedura": "Affidamento diretto",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
@@ -84,12 +66,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26254"
+   "id": "26338"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -102,12 +84,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Centrale unica di committenza FVG",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "25FAR003.2 CUC - VACCINI – LOTTI DESERTI",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26338"
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -155,6 +137,15 @@
    "id": "26382"
   },
   {
+   "procedura": "Procedura aziendale",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Fornitura di contenitori per garze e sacche conta garze ripartite, per 48 mesi.",
+   "tipologia": "Forniture",
+   "scadenza": "29/12/2026 14:00",
+   "id": "26504"
+  },
+  {
    "procedura": "Asta di Vendita",
    "ente": "COMUNE DI MOSSA",
    "protocollo": "",
@@ -191,33 +182,6 @@
    "id": "23508"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24957"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "ASP \"Daniele Moro\"",
-   "protocollo": "",
-   "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 23:59",
-   "id": "26489"
-  },
-  {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 23:59",
-   "id": "25341"
-  },
-  {
    "procedura": "Procedura non europea",
    "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
@@ -234,6 +198,33 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
    "id": "24227"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "ASP \"Daniele Moro\"",
+   "protocollo": "",
+   "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "26489"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "protocollo": "",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24957"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -344,6 +335,15 @@
    "id": "26296"
   },
   {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Procedura negoziata senza previa pubblicazione del bando di gara ai sensi dell'art. 50, comma 1, lett. e) del D.Lgs. 36/2023 del servizio di monitoraggio delle acque potabili, reflue e legionella nelle acque destinate al consumo umano per AS FO",
+   "tipologia": "Servizi",
+   "scadenza": "22/01/2027 12:00",
+   "id": "26500"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -362,15 +362,6 @@
    "id": "26433"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "25SER001 SERVIZIO DI NUTRIZIONE PARENTERALE DOMICILIARE",
-   "tipologia": "Servizi",
-   "scadenza": "25/01/2027 13:00",
-   "id": "26239"
-  },
-  {
    "procedura": "Asta di Vendita",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
@@ -378,6 +369,15 @@
    "tipologia": "Vendita/Locazione",
    "scadenza": "25/01/2027 13:00",
    "id": "26367"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "25SER001 SERVIZIO DI NUTRIZIONE PARENTERALE DOMICILIARE",
+   "tipologia": "Servizi",
+   "scadenza": "25/01/2027 13:00",
+   "id": "26239"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -425,6 +425,15 @@
    "id": "26257"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Progetto SCINTILLE – Redazione del Progetto di Fattibilità Tecnico – Economica (PFTE), comprensivo di prestazioni specialistiche, con opzione di affidamento della progettazione esecutiva per l'intervento di: “Riqualificazione del Giardino Basevi e dello sp",
+   "tipologia": "Servizi",
+   "scadenza": "29/01/2027 12:30",
+   "id": "26512"
+  },
+  {
    "procedura": "Asta di Vendita",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
@@ -453,21 +462,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "Comune di Muggia",
-   "protocollo": "",
-   "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 00:00",
-   "id": "23067"
-  },
-  {
-   "procedura": "Altro",
    "ente": "COMUNE DI REANA DEL ROJALE",
    "protocollo": "",
    "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
    "tipologia": "Lavori",
    "scadenza": "31/12/2030 00:00",
    "id": "23895"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "Comune di Muggia",
+   "protocollo": "",
+   "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 00:00",
+   "id": "23067"
   },
   {
    "procedura": "Procedura non europea",
@@ -489,21 +498,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "23766"
-  },
-  {
-   "procedura": "Altro",
    "ente": "COMUNE DI MERETO DI TOMBA",
    "protocollo": "",
    "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "22095"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "23766"
   },
   {
    "procedura": "Altro",
