@@ -1,15 +1,6 @@
 {
- "letti": 53,
+ "letti": 54,
  "voci": [
-  {
-   "idAtto": 7180,
-   "codein": "SA00000044",
-   "stazioneAppaltante": "COMUNE DI MEZZOLOMBARDO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2026-11-25T09:29:57.556+00:00",
-   "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
-  },
   {
    "idAtto": 7188,
    "codein": "SA00000845",
@@ -38,15 +29,6 @@
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Soluzione antisettica sterile"
   },
   {
-   "idAtto": 7197,
-   "codein": "SA00000745",
-   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
-   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
-  },
-  {
    "idAtto": 7194,
    "codein": "SA00000235",
    "stazioneAppaltante": "A.P.S.P. BEATO DE TSCHIDERER",
@@ -54,6 +36,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-04T08:41:44.253+00:00",
    "descri": "MANIFESTAZIONE DI INTERESSE DA PARTE DI COOPERATIVE SOCIALI DI TIPO “B” PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE"
+  },
+  {
+   "idAtto": 7197,
+   "codein": "SA00000745",
+   "stazioneAppaltante": "TRENTINO SVILUPPO S.P.A.",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-04T14:21:43.476+00:00",
+   "descri": "FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO (ANCHE CON LA FORMULA DEL PARZIALE O TOTALE NOLEGGIO DI 3 ANNI CON POSSIBILE OPZIONE DI RISCATTO A TERMINE) DI DUE MACCHINARI PER LA STAMPA 3D - CONSULTAZIONE PRELIMINARE DI MERCATO - INVITO A PRESENTARE EVENTUALI OSSERVAZIONI IN MERITO AL POSSIBILE RICORSO AD UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO DI GARA – VERIFICA DELLA SUSSISTENZA DEI RELATIVI PRESUPPOSTI"
   },
   {
    "idAtto": 7195,
@@ -83,15 +74,6 @@
    "descri": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE Finalizzata all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di accompagnamento anziani nell'ambito dei progetti di occupazione temporanea di soggetti deboli – Opportunità lavorative per persone disabili –  Intervento 3.3.F – Periodo gennaio/maggio 2027."
   },
   {
-   "idAtto": 7201,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
-  },
-  {
    "idAtto": 7200,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -99,6 +81,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-09T08:53:40.565+00:00",
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di un sistema ad ultrasuoni a tecnologia piezolettrica per l’U.O. multizonale di Chirurgia Maxillo Facciale e Odontostomatologia di ASUIT"
+  },
+  {
+   "idAtto": 7201,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-09T09:19:29.845+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
   },
   {
    "idAtto": 7192,
@@ -110,15 +101,6 @@
    "descri": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea e Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea), con opzione di ulteriore acquisto nei successivi 24 mesi"
   },
   {
-   "idAtto": 1063,
-   "codein": "SA00000634",
-   "stazioneAppaltante": "COMUNE DI PALU' DEL FERSINA",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-12-04T10:06:52.572+00:00",
-   "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
-  },
-  {
    "idAtto": 206,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -128,6 +110,15 @@
    "descri": "AVVISO AGLI OPERATORI ECONOMICI "
   },
   {
+   "idAtto": 1063,
+   "codein": "SA00000634",
+   "stazioneAppaltante": "COMUNE DI PALU' DEL FERSINA",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-12-04T10:06:52.572+00:00",
+   "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
+  },
+  {
    "idAtto": 6540,
    "codein": "SA00000619",
    "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
@@ -135,6 +126,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2026-06-03T14:48:44.106+00:00",
    "descri": "AFFIDAMENTO INCARICO PER RISCOSSIONE ORDINARIA TARIFFA RIFIUTI 2025 - SOLLECITI BONARI"
+  },
+  {
+   "idAtto": 7180,
+   "codein": "SA00000044",
+   "stazioneAppaltante": "COMUNE DI MEZZOLOMBARDO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2026-11-25T09:29:57.556+00:00",
+   "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
   },
   {
    "idAtto": 7198,
@@ -162,6 +162,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2026-09-28T06:45:07.037+00:00",
    "descri": "Asta pubblica per la vendita dell’immobile di Via Budapest n. 20 a Gardolo, identificato catastalmente dalla p.ed. 1390 del C.C. di Gardolo."
+  },
+  {
+   "idAtto": 7209,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-17T07:39:59.952+00:00",
+   "descri": "Avviso di consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023 per la fornitura di una stazione per microtomia a totale automazione da destinare alla U.O. di Anatomia Patologica del Presidio Ospedaliero S. Chiara di Trento."
   },
   {
    "idAtto": 480,

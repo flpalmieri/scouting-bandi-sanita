@@ -38,6 +38,44 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19463433",
+  "title": "PROCEDURA TELEMATICA APERTA SOPRA SOGLIA COMUNITARIA PER L’AFFIDAMENTO DELLA GESTIONE INTEGRATA DEI SOFTWARE UTILIZZATI DAGLI UFFICI COMUNALI",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "CENTRALE UNICA DI COMMITTENZA DEI COMUNI DI SALSOMAGGIORE TERME E FIDENZA",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "1.020.199,60 €",
+  "procedura_gara": "Aperta",
+  "tipo_bando_gara": "Bando",
+  "criterio": "Offerta economicamente più vantaggiosa",
+  "scadenza": "2027-01-22T08:30:00+00:00",
+  "pubdate": "2026-12-16T15:58:15+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE562E6CDA",
+    "lotto": "1",
+    "descrizione": "Gestione integrata software in modalità SaaS"
+   }
+  ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19507838",
+  "title": "RIA n. 1284/2026",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "ART-ER ",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "60.000,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2027-01-11T16:00:00+00:00",
+  "pubdate": "2026-12-16T15:42:08+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18745741",
   "title": "PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76, COMMA 2, LETT. B) DEL D.LGS. 36/2023 PER LA FORNITURA DI UN SERVIZIO TRIENNALE DI MANUTENZIONE SU SW CIS PACS SUITESTENSA - AUSLFE E AOUFE",
   "type": "BANDO_GARA_PORTALE",
@@ -74,6 +112,28 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19484391",
+  "title": "IOR - PN ai sensi dell’art. 76 comma 2 lettera b) del D.lgs 36/2023 per all’acquisizione di servizi di manutenzione, assistenza ordinaria e straordinaria dei software controllo somministrazione antiblastici.",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DI BOLOGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "140.000,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2026-12-30T11:00:00+00:00",
+  "pubdate": "2026-12-17T08:22:40+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE55146172",
+    "lotto": "1",
+    "descrizione": "manutenzione e assistenza software antiblastici"
+   }
+  ]
  },
  {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18845173",
@@ -211,38 +271,6 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-18T10:00:00+00:00",
   "pubdate": "2026-12-09T15:47:51+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19408522",
-  "title": "SOLVENTUM AUSL MODENA",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.999,99 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-16T17:00:00+00:00",
-  "pubdate": "2026-12-11T14:06:20+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19135313",
-  "title": "SOLVENTUM PER AOU",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.999,99 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-16T17:00:00+00:00",
-  "pubdate": "2026-12-09T13:24:25+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []

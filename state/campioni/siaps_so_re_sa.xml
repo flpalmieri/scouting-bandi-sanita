@@ -5,144 +5,8 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>52</afs:totRecord>
+<afs:totRecord>51</afs:totRecord>
 <item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4818517&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-17T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>06/11/2026</pubDate>
-	
-	<description>
-PROCEDURA TELEMATICA APERTA, AI SENSI DELL’ART. 71 DEL D. LGS. N. 36/2023 E S.M.I., PER L’AFFIDAMENTO, PER LA DURATA DI ANNI 3 (TRE), DEL “SERVIZIO ACCALAPPIAMENTO CANI E GATTI RANDAGI, SINANTROPI E FAUNA SELVATICA E DI CUSTODIA E GESTIONE DEGLI ANIMALI PRESSO CANILI SANITARI DEL TERRITORIO DELL’ASL SALERNO” DA AGGIUDICARSI CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PI&#217; VANTAGGIOSA&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[PROCEDURA TELEMATICA APERTA, AI SENSI DELL’ART. 71 DEL D. LGS. N. 36/2023 E S.M.I., PER L’AFFIDAMENTO, PER LA DURATA DI ANNI 3 (TRE), DEL “SERVIZIO ACCALAPPIAMENTO CANI E GATTI RANDAGI, SINANTROPI E FAUNA SELVATICA E DI CUSTODIA E GESTIONE DEGLI ANIMALI PRESSO CANILI SANITARI DEL TERRITORIO DELL’ASL SALERNO” DA AGGIUDICARSI CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. SALERNO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[2.211.340,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4818517]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Servizi Sanitari e Non Sanitari]]></afs:ambito>
-	<afs:CPV><![CDATA[98380000-0 - Servizi di canile]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-06T13:34:50]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4820238&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-17T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>06/11/2026</pubDate>
-	
-	<description>
-FORNITURA TRIENNALE DI DISPOSITIVI MEDICI PER LE UU.OO.CC. DI UROLOGIA E GINECOLOGIA DELL’A.O.U. “LUIGI VANVITELLI”. &lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[FORNITURA TRIENNALE DI DISPOSITIVI MEDICI PER LE UU.OO.CC. DI UROLOGIA E GINECOLOGIA DELL’A.O.U. “LUIGI VANVITELLI”. ]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[781.931,50]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4820238]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-06T15:01:39]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4825849&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-17T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>06/11/2026</pubDate>
-	
-	<description>
-Fornitura in noleggio quinquennale di sistemi per stampanti per vetrini di cito/istologia e di immunoistochimica, comprensiva di materiale di consumo, da destinare alle attivit&#224; della U.O.C. di Anatomia Patologica dell’A.O.U. Luigi Vanvitelli&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Fornitura in noleggio quinquennale di sistemi per stampanti per vetrini di cito/istologia e di immunoistochimica, comprensiva di materiale di consumo, da destinare alle attività della U.O.C. di Anatomia Patologica dell’A.O.U. Luigi Vanvitelli]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[630.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4825849]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-06T13:33:36]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4865108&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-17T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>07/12/2026</pubDate>
-	
-	<description>
-AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI MARCATORI TISSUTALI PER MAMMELLA PER LE ESIGENZE DELLA U.O.C. RADIOLOGIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO &lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO PER L’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE FINALIZZATE ALL’INDIVIDUAZIONE DI OPERATORI ECONOMICI CUI EVENTUALMENTE AFFIDARE, TRAMITE SUCCESSIVO “AFFIDAMENTO DIRETTO” MEDIANTE PIATTAFORMA M.E.P.A./SIAPS, AI SENSI DEL COMBINATO DISPOSTO DELL’ART. 50, COMMA 1, LETT B) NONCHE’ DELL’ART. 2, ALL. II.1 DEL D.LGS 36/2023, LA FORNITURA DI MARCATORI TISSUTALI PER MAMMELLA PER LE ESIGENZE DELLA U.O.C. RADIOLOGIA DELL’A.O.R.N. S.G. MOSCATI DI AVELLINO ]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[4865108]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:ambito><![CDATA[]]></afs:ambito>
-	<afs:CPV><![CDATA[]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-07T14:35:12]]></afs:DtPubblicazioneTecnical>
-
-</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4863159&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-18T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -427,4 +291,159 @@ INDAGINE ESPLORATIVA DI MERCATO  PER L’INDIVIDUAZIONE DELL’O.E. A CUI  AFFID
 	<afs:Oggetto><![CDATA[INDAGINE ESPLORATIVA DI MERCATO  PER L’INDIVIDUAZIONE DELL’O.E. A CUI  AFFIDARE, AI SENSI DELL’ART. 50, CO. 1, LETT. B), DEL D.LGS. 36/2023 LA FORNITURA DI “DISPOSITIVI MONOUSO COMPATIBILI CON ASPIRATORI GIMA HOSPI”]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:EnteProponente>																	   
-	<afs:DenominazioneEnte><![CDATA[A.S.L. NAP
+	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4874284]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T13:01:37]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4861347&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-21T15:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>01/12/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; COPERTE TERMICHE MONOUSO CON RISCALDATORE AD ARIA&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> COPERTE TERMICHE MONOUSO CON RISCALDATORE AD ARIA]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O. SAN GIUSEPPE MOSCATI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T15:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4861347]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T17:08:03]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4866609&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-22T11:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>10/12/2026</pubDate>
+	
+	<description>
+manifestazione d&#39;interesse per la fornitura biennale di accessori monouso per colonna artroscopica CONMED in uso presso l’UOSD di Ortopedia dell’AOU Luigi Vanvitelli&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[manifestazione d'interesse per la fornitura biennale di accessori monouso per colonna artroscopica CONMED in uso presso l’UOSD di Ortopedia dell’AOU Luigi Vanvitelli]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4866609]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T11:51:07]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4866633&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-22T11:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>10/12/2026</pubDate>
+	
+	<description>
+manifestazione d&#39;interesse per la fornitura annuale di tamponi dissettori per il Complesso Operatorio Cappella Cangiani dell’AOU Luigi Vanvitelli&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[manifestazione d'interesse per la fornitura annuale di tamponi dissettori per il Complesso Operatorio Cappella Cangiani dell’AOU Luigi Vanvitelli]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.O.U. "LUIGI VANVITELLI"]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4866633]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[]]></afs:ambito>
+	<afs:CPV><![CDATA[]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:12:37]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4801550&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-22T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>12/10/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Procedura Ripristinata - &lt;/strong&gt; Riapertura termini - PA – PROCEDURA APERTA (ART. 71, DEL D. LGS. 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DI SENSORI PER SATURIMETRIA TRANSCUTANEA ED APPARECCHIATURE IN NOLEGGIO PER LE ESIGENZE DELLA ASL NAPOLI 3 SUD.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[<strong>Procedura Ripristinata - </strong> Riapertura termini - PA – PROCEDURA APERTA (ART. 71, DEL D. LGS. 36/2023) PER L’AFFIDAMENTO DELLA FORNITURA DI SENSORI PER SATURIMETRIA TRANSCUTANEA ED APPARECCHIATURE IN NOLEGGIO PER LE ESIGENZE DELLA ASL NAPOLI 3 SUD.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:EnteProponente>																	   
+	<afs:DenominazioneEnte><![CDATA[A.S.L. NAPOLI 3 SUD]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.195.174,80]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:statoFunzionale><![CDATA[InAttesaValutazione]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[4801550]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:ambito><![CDATA[Altri Beni]]></afs:ambito>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2

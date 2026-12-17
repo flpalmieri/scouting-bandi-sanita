@@ -182,6 +182,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19527869", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-17T00:00:00+01:00", 
+      "Description": "AVVISO CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI LACCIO EMOSTATICO LATEX FREE TIPO TOURNIQUET NON STERILE", 
+      "Subject": [], 
+      "Title": "AVVISO CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI LACCIO EMOSTATICO LATEX FREE TIPO TOURNIQUET NON STERILE", 
+      "UID": "6a30ded5e53e4cdc856d5d7ad0355504", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI LACCIO EMOSTATICO LATEX FREE TIPO TOURNIQUET NON STERILE", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-16T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19527869", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-15T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI LACCIO EMOSTATICO LATEX FREE TIPO TOURNIQUET NON STERILE", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19408257", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-11T00:00:00+01:00", 
@@ -675,18 +704,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18991561", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18991561", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-02T00:00:00+01:00", 
       "Description": "Consultazione noleggio triennale, con assistenza tecnica, di trapani ortopedici", 
       "Subject": [], 
       "Title": "Consultazione noleggio triennale, con assistenza tecnica, di trapani ortopedici", 
-      "UID": "66594608f69d4a33ab83e7f718b1bfd9", 
+      "UID": "5e05cd8411b543b3aa5351172617b3bc", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Consultazione noleggio triennale, con assistenza tecnica, di trapani ortopedici", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -704,18 +733,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18969984", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18969984", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-01T00:00:00+01:00", 
       "Description": "AVVISO DI INDAGINE DI MERCATO (ART. 50 comma 1 lett. e) e art. 2 Allegato II.1 d.lgs. 36/2023) per la fornitura triennale di Guida teflonata extra-rigida per diagnostica e interventistica vascolare ed extra-vascolare Super Stiff occorrente all\u2019Unione d\u2019Acquisto tra le Aziende Sanitarie associate all\u2019Area Vasta Emilia Nord (AVEN).", 
       "Subject": [], 
       "Title": "Avviso di indagine Guide Super Stiff", 
-      "UID": "3e566a8405c84d9e8a7c370b5b4e6059", 
+      "UID": "775e3e1e504548ec9e5b6ed181b609f7", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "AVVISO DI INDAGINE DI MERCATO (ART. 50 comma 1 lett. e) e art. 2 Allegato II.1 d.lgs. 36/2023) per la fornitura triennale di Guida teflonata extra-rigida per diagnostica e interventistica vascolare ed extra-vascolare Super Stiff occorrente all\u2019Unione d\u2019Acquisto tra le Aziende Sanitarie associate all\u2019Area Vasta Emilia Nord (AVEN).", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -926,28 +955,3 @@
       "enhanced_links_enabled": null, 
       "getObjSize": "0 KB", 
       "id": "BANDO_CONSULTAZIONE_PORTALE@18499345", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-11T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Consultazione preliminare di mercato relativa a FORNITURA DI TERRENI, REAGENTI E MATERIALE DI CONSUMO PER LE ATTIVIT\u00c0 DI PROCREAZIONE MEDICALMENTE ASSISTITA (PMA), PER LE ESIGENZE DELL\u2019IRCCS AZIENDA OSPEDALIERO-UNIVERSITARIA DI BOLOGNA.", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19157716", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-10T00:00:00+01:00", 
-      "Description": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio per l'Unit\u00e0 Operativa di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
-      "Subject": [], 
-      "Title": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio", 
-      "UID": "82f6b4a9ef864c759fbf2e5f95cf0c9d", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Indagine di mercato fornitura valvole endobronchiali unidirezionali e relativi sistemi di rilascio per l'Unit\u00e0 Operativa di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
-      "de

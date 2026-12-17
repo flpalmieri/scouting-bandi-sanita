@@ -5,172 +5,390 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>371</afs:totRecord>
+<afs:totRecord>373</afs:totRecord>
 <item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1123679&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T17:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
-	<description>&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL&#39;AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 6-8-10 - CUP DERIVATO: J62D26000060001 - IMPORTO DEL FINANZIAMENTO € 1.430.000,00. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE E IN FASE DI ESECUZIONE&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL'AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 6-8-10 - CUP DERIVATO: J62D26000060001 - IMPORTO DEL FINANZIAMENTO € 1.430.000,00. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE E IN FASE DI ESECUZIONE]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175852&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:46:38.297]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>Servizio di ANSC e Gestione Cartellini Personale anno 2027&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Servizio di ANSC e Gestione Cartellini Personale anno 2027]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI CALANGIANUS]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.347,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:46:38.297]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175852]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Servizio di ANSC e Gestione Cartellini Personale 2027]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:46:38]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[72500000-0 - Servizi informatici]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:46:38]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175468&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:49:21.457]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>Determinazione a contrattare, procedura ai sensi dell’art.50, comma 1, lett. b) del D.Lgs. n.36/2023. Affidamento diretto per la &quot;Fornitura di una torre mobile professionale&quot;. Impegno di spesa&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Determinazione a contrattare, procedura ai sensi dell’art.50, comma 1, lett. b) del D.Lgs. n.36/2023. Affidamento diretto per la "Fornitura di una torre mobile professionale". Impegno di spesa]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI GESTURI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.778,69]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:49:21.457]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175468]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Fornitura di una torre mobile professionale]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:49:21]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[44212310-5 - Impalcature]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:49:21]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175874&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:49:49.633]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>MAN - Servizio Raccolta ramaglie&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[MAN - Servizio Raccolta ramaglie]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI CARBONIA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[4.931,25]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:49:49.633]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175874]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[MAN - Servizio Raccolta ramaglie]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:49:49]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[90511000-2 - Servizi di raccolta di rifiuti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:49:49]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175817&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:52:37.980]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>Cittadinanza digitale - cittadino attivo e cittadino informato, appio, ansc, estensione spid e cie, scarico timbrature e calcolo cartellino&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Cittadinanza digitale - cittadino attivo e cittadino informato, appio, ansc, estensione spid e cie, scarico timbrature e calcolo cartellino]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI ALES]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[127.895,23]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T17:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[6.021,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:52:37.980]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175817]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Affidamento diretto]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:52:37]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[72253000-3 - Servizi di assistenza informatica e di supporto]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:52:37]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1171149&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:54:12.707]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>ASSISTENZA SOFTWARE CONCILIA MAGGIOLI 2027/2028&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[ASSISTENZA SOFTWARE CONCILIA MAGGIOLI 2027/2028]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI SINNAI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[15.412,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:54:12.707]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1171149]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[ASSISTENZA SOFTWARE CONCILIA MAGGIOLI 2027/2028]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:54:12]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[72261000-2 - Servizi di assistenza software]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:54:12]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175938&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:54:21.627]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>Fornitura energia elettrica presso la mensa scolastica 2026-2027&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Fornitura energia elettrica presso la mensa scolastica 2026-2027]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Isili]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:54:21.627]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175938]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Fornitura energia elettrica presso la mensa scolastica]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:54:21]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[09300000-2 - Elettricità, riscaldamento, energia solare e nucleare]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:54:21]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175839&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:54:41.587]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>Determinazione a contrattare, procedura ai sensi dell&#39;art.50, comma 1, lett. b) del d.lgs. n.36/2023.Sostituzione di n. 1 palo di illuminazione Pubblica nell’abitato di Gesturi. Affidamento lavori alla ditta Emi impianti s.r.l.
+&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Determinazione a contrattare, procedura ai sensi dell'art.50, comma 1, lett. b) del d.lgs. n.36/2023.Sostituzione di n. 1 palo di illuminazione Pubblica nell’abitato di Gesturi. Affidamento lavori alla ditta Emi impianti s.r.l.
+]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI GESTURI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.250,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:54:41.587]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175839]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Sostituzione palo illuminazione]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:54:41]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[34928510-6 - Pali di illuminazione stradale]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:54:41]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175945&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:55:13.877]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>FORNITURA CARTA E MATERIALE VARIO DI CANCELLERIA PER GLI UFFICI COMUNALI&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[FORNITURA CARTA E MATERIALE VARIO DI CANCELLERIA PER GLI UFFICI COMUNALI]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI DESULO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1.106,91]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:55:13.877]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175945]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FORNITURA CARTA E MATERIALE VARIO DI CANCELLERIA PER GLI UFFICI COMUNALI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:55:13]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[30192700-8 - Cancelleria]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:55:13]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Invito ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1175949&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-17T11:55:35.100]]></link>
+	<category>Invito</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>FORNITURA ARREDI PER UFFICI COMUNALI&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[FORNITURA ARREDI PER UFFICI COMUNALI]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Invito]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLMEDO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:55:35.100]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Pubblicato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1175949]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FORNITURA ARREDI PER UFFICIO]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:55:35]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[44115800-7 - Arredi interni per edifici]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:55:35]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1067816&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-17T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>17/11/2026</pubDate>
+	<description>“FORNITURA, TRASPORTO DI UNA N. 1 TRATTRICE AGRICOLA DOPPIA TRAZIONE DA FRUTTETO NUOVA GOMMATA CON PIATTAFORMA E TELAIO DI SICUREZZA E SCARICO PRESSO L’AZIENDA SU PADRU IN COMUNE DI OZIERI (SS)”. INDIZIONE DI UNA PROCEDURA APERTA TELEMATICA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, SULLA PIATTAFORMA DELLA CENTRALE REGIONALE DI COMMITTENZA SARDEGNACAT. APPROVAZIONE PROCEDURA DI AFFIDAMENTO, ATTI DOCUMENTALI E PRENOTAZIONE DELLA SPESA.&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[“FORNITURA, TRASPORTO DI UNA N. 1 TRATTRICE AGRICOLA DOPPIA TRAZIONE DA FRUTTETO NUOVA GOMMATA CON PIATTAFORMA E TELAIO DI SICUREZZA E SCARICO PRESSO L’AZIENDA SU PADRU IN COMUNE DI OZIERI (SS)”. INDIZIONE DI UNA PROCEDURA APERTA TELEMATICA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, SULLA PIATTAFORMA DELLA CENTRALE REGIONALE DI COMMITTENZA SARDEGNACAT. APPROVAZIONE PROCEDURA DI AFFIDAMENTO, ATTI DOCUMENTALI E PRENOTAZIONE DELLA SPESA.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-17%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1067816" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASVI SARDEGNA - Agenzia per lo sviluppo e la valorizzazione ippica]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[40.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BDD2DAE1D7]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1123679]]></afs:IdMsg>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1067816]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Prog. D.L., CSP e CSE RinnovAREA Ottana Via Soru 6-8-10]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[PROCEDURA APERTA TRATTRICE AGRICOLA]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T11:07:01]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71356000-8 - Servizi tecnici]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T10:11:03]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[16700000-2 - Trattori]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T17:32:44]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T09:05:44]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1124288&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T17:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1104434&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-17T12:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
-	<description>&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL&#39;AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 13-15-19 - CUP DERIVATO: J62D26000070001 - IMPORTO DEL FINANZIAMENTO € 1.790.239,47. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL'AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 13-15-19 - CUP DERIVATO: J62D26000070001 - IMPORTO DEL FINANZIAMENTO € 1.790.239,47. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE]]>  </afs:Oggetto>
+	<pubDate>03/12/2026</pubDate>
+	<description>PROCEDURA NEGOZIATA ai sensi dell’art. 50 comma 1 lett. c) del D. Lgs. n. 36/2023, per l’affidamento dei seguenti lavori di “Messa in sicurezza della viabilit&#224; del comparto San Gemiliano - € 900.000,00”&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[PROCEDURA NEGOZIATA ai sensi dell’art. 50 comma 1 lett. c) del D. Lgs. n. 36/2023, per l’affidamento dei seguenti lavori di “Messa in sicurezza della viabilità del comparto San Gemiliano - € 900.000,00”]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[129.490,31]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T17:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1124288]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Prog. D.L. e  CSP RinnovAREA Ottana Via Soru 13-15-17-19]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T11:00:33]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71356000-8 - Servizi tecnici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T17:43:34]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1124903&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T17:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
-	<description>&lt;strong&gt;Procedura Sospesa - &lt;/strong&gt; PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL&#39;AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 6-8-10 - CUP DERIVATO: J62D26000060001 - IMPORTO DEL FINANZIAMENTO € 1.430.000,00. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE E IN FASE DI ESECUZIONE&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Procedura Sospesa - </strong> PROGRAMMA STRAORDINARIO SULLE MANUTENZIONI DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA DELL'AZIENDA REGIONALE EDILIZIA ABITATIVA FONDO DI ROTAZIONE DI CUI ALLA L. 183/87 (ACCORDO PER LO SVILUPPO E LA COESIONE - REGIONE SARDEGNA - FSC 2021-2027) - CUP MASTER: J72D24000030006 - FABBRICATI DI OTTANA, VIA G. SORU 6-8-10 - CUP DERIVATO: J62D26000060001 - IMPORTO DEL FINANZIAMENTO € 1.430.000,00. SERVIZI DI INGEGNERIA E ARCHITETTURA INERENTI LA PROGETTAZIONE ESECUTIVA, LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE E IN FASE DI ESECUZIONE]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA REGIONALE EDILIZIA ABITATIVA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[39.159,87]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T17:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[Sospeso]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1124903]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Prog. D.L., CSP e CSE RinnovAREA Orani Via Caduti sul lavoro snc]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T11:12:23]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71356000-8 - Servizi tecnici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T17:19:05]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1157124&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T17:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>14/12/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; LAVORI DI IMPERMEABILIZZAZIONE DEL SOLAIO DELLA CHIESA PARROCCHIALE DI SANTO STEFANO PROTOMARTIRE&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> LAVORI DI IMPERMEABILIZZAZIONE DEL SOLAIO DELLA CHIESA PARROCCHIALE DI SANTO STEFANO PROTOMARTIRE]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI QUARTU SANT'ELENA]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI TORTOLI]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI TORTOLI]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[61.564,05]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T17:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1157124]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[IMPERMEABILIZZAZIONE S.STEFANO]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T12:53:29]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45261420-4 - Lavori di impermeabilizzazione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T18:17:53]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1155288&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T18:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>14/12/2026</pubDate>
-	<description>Servizio di gestione dell’attivit&#224; formativa, organizzativa e amministrativa della Scuola Civica di Musica del Sarrabus per l’A.S. 2026/2027.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizio di gestione dell’attività formativa, organizzativa e amministrativa della Scuola Civica di Musica del Sarrabus per l’A.S. 2026/2027.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[UNIONE DEI COMUNI DEL SARRABUS]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[130.827,87]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE455B580D]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[738.512,74]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BD86EFAA38]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1155288]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1104434]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -178,166 +396,14 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizio di gestione dell’attività formativa, organizzativa e amministrativa della Scuola Civica di Musica del Sarrabus per l’A.S. 2026/2027]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[PROCEDURA NEGOZIATA per affidamento lavori di "Messa in sicurezza della viabilità del comparto San Gemiliano" - Invito dall' Avviso PI371212-26]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T16:21:47]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[92500000-6 - Servizi di biblioteche, archivi, musei e altri servizi culturali]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T10:56:09]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T12:44:04]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T12:51:39]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1165341&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T20:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>15/12/2026</pubDate>
-	<description>Affidamento diretto, ai sensi dell&#39;art. 50, comma 1, lett. b), del D.Lgs. 36/2023, dei servizi tecnici di aggiornamento catastale degli immobili Nuova Biblioteca Comunale e Scuole di Via Grazia Deledda.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023, dei servizi tecnici di aggiornamento catastale degli immobili Nuova Biblioteca Comunale e Scuole di Via Grazia Deledda.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI ABBASANTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[6.180,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T20:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1165341]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento diretto – Aggiornamento catastale Biblioteca e Scuole]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T15:40:22]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71354300-7 - Servizi catastali]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T15:40:22]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1031878&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>27/11/2026</pubDate>
-	<description>Riapertura termini - Affidamento diretto art. 50, comma 1, lett b del &quot;Servizio di Ingegneria per la Progettazione di Fattibilit&#224; Tecnico Economica, della Progettazione Esecutiva, del Coordinamento per la Sicurezza in fase di Progettazione e della procedura espropriativa relativa all’intervento denominato “Lavori di realizzazione di uno stradello carrabile al piede dell’argine destro del Rio Posada, lato campagna” CUP: I51B25000270002”.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Riapertura termini - Affidamento diretto art. 50, comma 1, lett b del "Servizio di Ingegneria per la Progettazione di Fattibilità Tecnico Economica, della Progettazione Esecutiva, del Coordinamento per la Sicurezza in fase di Progettazione e della procedura espropriativa relativa all’intervento denominato “Lavori di realizzazione di uno stradello carrabile al piede dell’argine destro del Rio Posada, lato campagna” CUP: I51B25000270002”.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[CONSORZIO DI BONIFICA DELLA SARDEGNA CENTRALE]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[80.796,65]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1031878]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento servizio progettazione PFTE/PE]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T14:27:17]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71300000-1 - Servizi di ingegneria]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T08:33:02]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1114444&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>Riapertura termini - Affidamento diretto, ai sensi dell&#39;art. 50, comma 1, lett. b), del D.Lgs. 36/2023, dei servizi di ingegneria e architettura relativi alla realizzazione del parcheggio pubblico Sa Tanca, viabilit&#224; di accesso e Centro Ambientale Mobile (CAM) – Flumini, comprendenti PFTE, progettazione esecutiva, direzione lavori, contabilit&#224;, certificato di regolare esecuzione e coordinamento della sicurezza in fase di progettazione ed esecuzione – CUP E41J26000670005.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Riapertura termini - Affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023, dei servizi di ingegneria e architettura relativi alla realizzazione del parcheggio pubblico Sa Tanca, viabilità di accesso e Centro Ambientale Mobile (CAM) – Flumini, comprendenti PFTE, progettazione esecutiva, direzione lavori, contabilità, certificato di regolare esecuzione e coordinamento della sicurezza in fase di progettazione ed esecuzione – CUP E41J26000670005.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI QUARTU SANT'ELENA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[67.340,68]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1114444]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Affidamento diretto servizi tecnici – Sa Tanca, viabilità e CAM – CUP E41J26000670005]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T18:24:26]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71340000-3 - Servizi di ingegneria integrati]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T13:26:04]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1148697&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>11/12/2026</pubDate>
-	<description>Fornitura con posa in opera di pellicole oscuranti e solari, da installare presso alcuni reparti al piano piastra e 3&#176; del Presidio Ospedaliero “San Michele” dell&#39;ARNAS “G.Brotzu&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura con posa in opera di pellicole oscuranti e solari, da installare presso alcuni reparti al piano piastra e 3° del Presidio Ospedaliero “San Michele” dell'ARNAS “G.Brotzu]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA OSPEDALIERA G BROTZU]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[15.110,79]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-16T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1148697]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura con posa in opera di pellicole oscuranti e solari, da installare presso alcuni reparti al piano piastra e 3° del Presidio Ospedaliero “San Michele” dell'ARNAS “G.Brotzu]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-13T07:43:19]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[44115900-8 - Dispositivi di protezione solare]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T17:33:39]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1148972&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>Richiesta di preventivo propedeutica ad l&#39;affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs 36/2023, del Servizio tecnico per l&#39;attuazione delle misure non strutturali del PGRA – attivit&#224; di ricognizione, censimento, verifica, studio, progettazione e formazione – Finanziamenti regionali PGRA – DGR 57/4 del 18/11/2020, DGR n. 37/1 del 14.12.2022, DGR n. 41/2 del 01.12.2023, DGR n. 49/25 del 11.12.2024 e DGR n. 65/14 del 12.12.2025.&lt;strong&gt;Scadenza : 16/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta di preventivo propedeutica ad l'affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs 36/2023, del Servizio tecnico per l'attuazione delle misure non strutturali del PGRA – attività di ricognizione, censimento, verifica, studio, progettazione e formazione – Finanziamenti regionali PGRA – DGR 57/4 del 18/11/2020, DGR n. 37/1 del 14.12.2022, DGR n. 41/2 del 01.12.2023, DGR n. 49/25 del 11.12.2024 e DGR n. 65/14 del 12.12.2025.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SILIGO]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SILIGO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<link><![CDATA[https://sardegnacat.regione.sarde

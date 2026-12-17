@@ -1,5 +1,5 @@
 {
-  "eseguito_il": "2026-12-16T15:49:38+00:00",
+  "eseguito_il": "2026-12-17T11:28:17+00:00",
   "fonti": {
     "ted": {
       "esito": "ok",
@@ -7,7 +7,7 @@
     },
     "portali_rss": {
       "esito": "ok",
-      "pertinenti": 23
+      "pertinenti": 24
     },
     "portali_html": {
       "esito": "ok",
@@ -19,11 +19,11 @@
     },
     "sintel": {
       "esito": "ok",
-      "pertinenti": 30
+      "pertinenti": 28
     },
     "plone": {
       "esito": "ok",
-      "pertinenti": 2
+      "pertinenti": 3
     },
     "centrale_acquisti": {
       "esito": "ok",
@@ -52,10 +52,9 @@
   },
   "errori": [
     "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))",
-    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7889263b4740>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
-    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7889263b5af0>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
-    "maggioli: ASP Palermo: connessione non riuscita (ConnectionError), il sito non risponde ai server di GitHub; altre liste del sito non provate"
+    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x78bad63c0ad0>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x78bad63c1bb0>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))"
   ],
-  "nuove_opportunita": 6,
-  "totale": 211
+  "nuove_opportunita": 4,
+  "totale": 213
 }

@@ -1,6 +1,29 @@
 {
  "data": [
   {
+   "id": "5695",
+   "uuid": "ac1a6eb5-f9f5-11f1-916a-02001700e126",
+   "tipologia": "Procedura aperta",
+   "tipologia_rec": "aperta",
+   "title": "Matrici dermiche acellulari",
+   "oggetto": "Matrici dermiche acellulari",
+   "description": "Matrici dermiche acellulari",
+   "stato": "in_corso",
+   "is_public": true,
+   "publish_date": "2026-12-17 11:00:00",
+   "data_pubblicazione": "17-12-2026",
+   "expiring_date": "2027-01-13 13:00:00",
+   "data_scadenza": "13-01-2027",
+   "cat_prevalente": "[category]beni:33190000-8[/category]",
+   "cat_secondaria": "",
+   "cig_number": "BE5976818E",
+   "cig": "BE5976818E",
+   "importo_complessivo_gara": "83942.31",
+   "importo_gara": "83942.31",
+   "nome_ente": "Fondazione Istituto G. Giglio di Cefalù",
+   "url_tender": "/tender/5695"
+  },
+  {
    "id": "5675",
    "uuid": "5035ba84-ef09-11f1-916a-02001700e126",
    "tipologia": "Procedura aperta",
@@ -1126,34 +1149,11 @@
    "importo_gara": "11200.00",
    "nome_ente": "Fondazione Istituto G. Giglio di Cefalù",
    "url_tender": "/tender/5280"
-  },
-  {
-   "id": "5272",
-   "uuid": "9c4137b2-6b00-11f1-ac19-02001700e126",
-   "tipologia": "Procedura aperta",
-   "tipologia_rec": "aperta",
-   "title": "Procedura negoziata per l’affidamento della fornitura, con opzione di integrazione del quinto, fino al 31/08/2027, di n. 1.000 Raccordi universali per collegamento catetere ureterale, per l’ Attività Chirurgica Urologica",
-   "oggetto": "Procedura negoziata per l’affidamento della fornitura, con opzione di integrazione del quinto, fino al 31/08/2027, di n. 1.000 Raccordi universali per collegamento catetere ureterale, per l’ Attività Chirurgica Urologica",
-   "description": "Procedura negoziata per l’affidamento della fornitura, con opzione di integrazione del quinto, fino al 31/08/2027, di n. 1.000 Raccordi universali per collegamento catetere ureterale, per l’ Attività Chirurgica Urologica",
-   "stato": "aggiudicata",
-   "is_public": true,
-   "publish_date": "2026-06-19 13:10:00",
-   "data_pubblicazione": "19-06-2026",
-   "expiring_date": "2026-07-06 13:00:00",
-   "data_scadenza": "06-07-2026",
-   "cat_prevalente": "[category]beni:33190000-8[/category]",
-   "cat_secondaria": "",
-   "cig_number": "BC1C3439B5",
-   "cig": "BC1C3439B5",
-   "importo_complessivo_gara": "8160.00",
-   "importo_gara": "6800.00",
-   "nome_ente": "Fondazione Istituto G. Giglio di Cefalù",
-   "url_tender": "/tender/5272"
   }
  ],
  "meta": {
-  "nb_total": 431,
-  "nb_filtered": 431,
+  "nb_total": 432,
+  "nb_filtered": 432,
   "limit": "50",
   "offset": "0",
   "sort": "t.publish_date DESC"

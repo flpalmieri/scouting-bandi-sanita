@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 62,
+ "totale_dichiarato": 63,
  "righe": [
   {
    "procedura": "Affidamento diretto",
@@ -362,15 +362,6 @@
    "id": "26433"
   },
   {
-   "procedura": "Asta di Vendita",
-   "ente": "COMUNE DI TRIESTE",
-   "protocollo": "",
-   "titolo": "Asta vendita fabbricato ad uso commerciale ex \"Sacra Hosteria\" e area pertinenziale - Trieste via di Campo Marzio 13",
-   "tipologia": "Vendita/Locazione",
-   "scadenza": "25/01/2027 13:00",
-   "id": "26367"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -378,6 +369,15 @@
    "tipologia": "Servizi",
    "scadenza": "25/01/2027 13:00",
    "id": "26239"
+  },
+  {
+   "procedura": "Asta di Vendita",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Asta vendita fabbricato ad uso commerciale ex \"Sacra Hosteria\" e area pertinenziale - Trieste via di Campo Marzio 13",
+   "tipologia": "Vendita/Locazione",
+   "scadenza": "25/01/2027 13:00",
+   "id": "26367"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -443,6 +443,15 @@
    "id": "26478"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "Fornitura di vestiario e accessori a ridotto impatto ambientale per la Protezione Civile e gli Enti locali della Regione autonoma Friuli Venezia Giulia, 2^ edizione [Codice",
+   "tipologia": "Forniture",
+   "scadenza": "22/03/2027 12:00",
+   "id": "26515"
+  },
+  {
    "procedura": "Altro",
    "ente": "COMUNITÀ DI MONTAGNA DEL GEMONESE",
    "protocollo": "",
@@ -498,21 +507,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "COMUNE DI MERETO DI TOMBA",
-   "protocollo": "",
-   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "22095"
-  },
-  {
-   "procedura": "Altro",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
    "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "23766"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "protocollo": "",
+   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "20672"
   },
   {
    "procedura": "Altro",
@@ -525,12 +534,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "ente": "COMUNE DI MERETO DI TOMBA",
    "protocollo": "",
-   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "20672"
+   "id": "22095"
   },
   {
    "procedura": "Altro",

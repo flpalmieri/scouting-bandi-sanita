@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>699</afs:totRecord>
+<afs:totRecord>700</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3018608&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-19T10:00:00]]></link>
@@ -78,7 +78,7 @@ AVVISO PUBBLICO EX ART. 193, COMMA 4, DEL D. LGS. 36/2023 PER LA PRESENTAZIONE D
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3002056&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3002056&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>03/12/2026</pubDate>
 	
@@ -100,7 +100,7 @@ Consultazione preliminare di mercato, indetta ai sensi dell’art. 77 del D. Lgs
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -108,8 +108,43 @@ Consultazione preliminare di mercato, indetta ai sensi dell’art. 77 del D. Lgs
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T16:24:43.513]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-16T17:18:04.080]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T17:54:13]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3022823&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>17/12/2026</pubDate>
+	
+	<description>
+AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE DA PARTE DEGLI ENTI DEL TERZO SETTORE (ETS) PER LO SVOLGIMENTO DEL SERVIZIO DI ACCOGLIENZA, ORIENTAMENTO E ACCOMPAGNAMENTO DELL’UTENZA PRESSO I PRESIDI OSPEDALIERI DI BARLETTA, ANDRIA E BISCEGLIE E PRESSO I POLIAMBULATORI DI TRINITAPOLI E SAN FERDINANDO DI PUGLIA&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE DA PARTE DEGLI ENTI DEL TERZO SETTORE (ETS) PER LO SVOLGIMENTO DEL SERVIZIO DI ACCOGLIENZA, ORIENTAMENTO E ACCOMPAGNAMENTO DELL’UTENZA PRESSO I PRESIDI OSPEDALIERI DI BARLETTA, ANDRIA E BISCEGLIE E PRESSO I POLIAMBULATORI DI TRINITAPOLI E SAN FERDINANDO DI PUGLIA]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[ASL BAT]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3022823]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T10:13:05.950]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T10:13:05]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -253,10 +288,10 @@ CUI: F94045260711202600017]]></afs:Oggetto>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[Consultazione preliminare di mercato strumentario laparoscopico  - ASL FOGGIA]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T11:50:31.990]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-17T08:50:43.353]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T11:48:36]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -339,39 +374,4 @@ Avviso di consultazione preliminare di mercato propedeutica all’avvio di una p
 Consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023, prodromica allo svolgimento di una procedura negoziata senza previa pubblicazione del bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.lgs. 36/2023, ai fini dell’affidamento dei “Servizi di manutenzione e supporto tecnico hardware e software dei prodotti Oracle per applicazioni sanitarie e non sanitarie della Regione Puglia, con allineamento scadenze al 31/03/2028”&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023, prodromica allo svolgimento di una procedura negoziata senza previa pubblicazione del bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.lgs. 36/2023, ai fini dell’affidamento dei “Servizi di manutenzione e supporto tecnico hardware e software dei prodotti Oracle per applicazioni sanitarie e non sanitarie della Regione Puglia, con allineamento scadenze al 31/03/2028”]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[Regione Puglia]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-10T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2988017]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[CPM servizi di manutenzione hw/sw Oracle]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-07T11:11:45.380]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T11:45:19]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2979227&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-09T10:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>23/11/2026</pubDate>
-	
-	<description>
-Consultazione preliminare di mercato, ai sensi dell’art. 77 del D. Lgs. n. 36/2023, finalizzata all’acquisizione di contributi tecnici e informativi per la predisposizione della procedura di affidamento del servizio di trasporto assistito di utenti disabili da e per i Centri di Riabilitazione dell’ASL BT. &lt;strong&gt;Scadenza : 09/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato, ai sensi dell’art. 77 del D. Lgs. n.
+	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023, prodromica allo svolgimento di una procedura negoziata senza previa pubblicazione del bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.lgs. 36/2023, ai fini dell’affidamen
