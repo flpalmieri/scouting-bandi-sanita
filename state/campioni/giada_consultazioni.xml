@@ -5,84 +5,8 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>7</afs:totRecord>
+<afs:totRecord>5</afs:totRecord>
 <item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368395&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>04/12/2026</pubDate>
-	
-	<description>
-La presente indagine &#232; necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura pi&#249; opportuna per garantire alla ASL di Teramo la fornitura di kit per la catena di custodia per la determinazione della CDT, necessari a garantire la continuit&#224; delle attivit&#224; della UOC Patologia Clinica.&lt;strong&gt;Scadenza : 18/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI058423-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE012646]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[La presente indagine è necessaria per la pianificazione e l’eventuale successivo svolgimento della procedura più opportuna per garantire alla ASL di Teramo la fornitura di kit per la catena di custodia per la determinazione della CDT, necessari a garantire la continuità delle attività della UOC Patologia Clinica.]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[ASL 4 - TERAMO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-18T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[368395]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso indagine di mercato la fornitura di kit per la catena di custodia per la determinazione della CDT, necessari a garantire la continuità delle attività della UOC Patologia Clinica]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T12:04:17.287]]></afs:dataUltimaModifica>
-<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T12:53:44]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368698&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-18T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>07/12/2026</pubDate>
-	
-	<description>
-AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER L&#39;ACQUISTO DI ARMADI BLINDATI E CASSEFORTI CONFORMI AL D.M. SALUTE 15 SETTEMBRE 2026 (&quot;DECRETO FENTANYL&quot;)
-&lt;strong&gt;Scadenza : 18/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI058557-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE012658]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER L'ACQUISTO DI ARMADI BLINDATI E CASSEFORTI CONFORMI AL D.M. SALUTE 15 SETTEMBRE 2026 ("DECRETO FENTANYL")
-]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[ASL 3 - PESCARA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-18T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[368698]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:46:46.113]]></afs:dataUltimaModifica>
-<afs:DtPubblicazioneTecnical><![CDATA[2026-12-07T12:51:36]]></afs:DtPubblicazioneTecnical>
-</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=370007&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>

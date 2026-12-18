@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>4</afs:totRecord>
+<afs:totRecord>5</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/bandi?getdettaglio=yes&bando=108257&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T13:00:00]]></link>
@@ -95,6 +95,51 @@
 	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T15:48:33]]></afs:DtPubblicazioneTecnical>
+
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://aura.puntozeroscarl.it/portale/index.php/bandi?getdettaglio=yes&bando=120365&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-18T16:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>18/12/2026</pubDate>
+	
+	<description>
+FORNITURA DI FARMACI SUDDIVISA IN N. 113 LOTTI.&lt;strong&gt;Scadenza : 18/01/2027&lt;/strong&gt;
+	</description>
+	
+	
+	<afs:RegistroSistema><![CDATA[PI023603-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE001235]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[FORNITURA DI FARMACI SUDDIVISA IN N. 113 LOTTI.]]></afs:Oggetto>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[PuntoZero s.c.a.r.l.]]></afs:DenominazioneEnte>
+	<afs:a_base_asta><![CDATA[56.402.289,39]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-18T16:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[BANDO_SEMPLIFICATO]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[120365]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FORNITURA DI FARMACI SUDDIVISA IN N. 113 LOTTI.]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T11:39:04]]></afs:dataUltimaModifica>
+	<afs:Merceologia><![CDATA[12]]></afs:Merceologia>
+	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T11:32:18]]></afs:DtPubblicazioneTecnical>
 
 </item><item>
 	<title><![CDATA[Bando ]]></title>

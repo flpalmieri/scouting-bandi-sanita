@@ -60,6 +60,22 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19551202",
+  "title": "FORNITURA BIENNALE DEI SERVIZI CORRELATI ALL’USO DI NR. 3 LICENZE LIFENET RICEZIONE DATI IN USO PRESSO GLI AMBITI TERRITORIALI DI RIMINI RAVENNA E FORLI’ DELL'AZIENDA USL ROMAGNA - Affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) del D.Lgs",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "AZIENDA USL DELLA ROMAGNA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "30.900,00 €",
+  "procedura_gara": "Affidamento Diretto",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2027-01-15T12:00:00+00:00",
+  "pubdate": "2026-12-18T08:15:14+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19507838",
   "title": "RIA n. 1284/2026",
   "type": "BANDO_GARA_PORTALE",
@@ -255,22 +271,6 @@
   "criterio": "Prezzo più basso",
   "scadenza": "2026-12-21T11:00:00+00:00",
   "pubdate": "2026-12-16T09:52:29+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18868032",
-  "title": "RINNOVO TRENDMICRO AOU",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.999,99 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-18T10:00:00+00:00",
-  "pubdate": "2026-12-09T15:47:51+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []

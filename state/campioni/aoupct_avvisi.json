@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 15,
+ "totale_dichiarato": 16,
  "voci": [
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
@@ -66,6 +66,17 @@
    "codice": "A00513",
    "stato": "In corso",
    "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00513"
+  },
+  {
+   "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "tipologia": "Altro",
+   "titolo": "Avviso di manifestazione di interesse per la fornitura di Kit per sistema angiografico di iniezione automatico per apparecchiatura ACIST in uso presso le UU.OO.CC. di Cardiologia e Chirurgia Vascolare centro trapianti e Radiologia I, del P.O. G. Rodolico.",
+   "avviso_per": "Forniture",
+   "pubblicazione": "17/12/2026",
+   "scadenza": "31/12/2026",
+   "codice": "A00521",
+   "stato": "In corso",
+   "link": "https://appalti.policlinicorodolicosanmarco.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00521"
   },
   {
    "ente": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",

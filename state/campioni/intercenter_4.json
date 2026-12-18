@@ -675,18 +675,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18725665", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18725665", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-18T00:00:00+01:00", 
       "Description": "Fornitura in service di un Sistema Analitico  per la determinazione della sensibilit\u00e0 in vitro ai farmaci, di batteri e miceti, mediante microdiluizione in brodo su piastra a 96 pozzetti", 
       "Subject": [], 
       "Title": "Sistema Analitico  per la determinazione della sensibilit\u00e0 in vitro ai farmaci, di batteri e miceti, mediante microdiluizione in brodo su piastra a 96 pozzetti", 
-      "UID": "2aab9bea374348b78f9e93c8a7bb3d53", 
+      "UID": "006f9f4c99e048e295b65570e48e862a", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Fornitura in service di un Sistema Analitico  per la determinazione della sensibilit\u00e0 in vitro ai farmaci, di batteri e miceti, mediante microdiluizione in brodo su piastra a 96 pozzetti", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -954,4 +954,4 @@
       "effective": "2026-11-10T23:00:00+00:00", 
       "enhanced_links_enabled": null, 
       "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@18499345", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@18499345",
