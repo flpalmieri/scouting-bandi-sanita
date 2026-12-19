@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>8</afs:totRecord>
+<afs:totRecord>9</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1108601&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-21T12:00:00]]></link>
@@ -75,7 +75,7 @@ Consultazione preliminare di mercato per la fornitura oggetto la fornitura di �
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T09:56:44.283]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T15:44:16.153]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T09:49:42]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -112,7 +112,7 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO, ART. 77 DEL D. LGS. 36/2023, PER
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T16:42:14.537]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-19T00:26:25.843]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T16:42:14]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -147,7 +147,7 @@ AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’INDIVIDUAZIONE DI OPERATO
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T09:20:04.110]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T17:02:18.590]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T09:20:04]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -219,8 +219,43 @@ CUP: I32C25000210004]]></afs:Oggetto>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T11:58:01.760]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T15:24:18.177]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:58:01]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1178337&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>18/12/2026</pubDate>
+	
+	<description>
+Avviso esplorativo per l’acquisizione di manifestazioni di interesse finalizzate al successivo affidamento del servizio di pulizia dei locali della sede direzionale del Parco Naturale Regionale di Gutturu Mannu, sita in localit&#224; Pantaleo, Comune di Santadi, per la durata di 36 mesi.&lt;strong&gt;Scadenza : 05/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Avviso esplorativo per l’acquisizione di manifestazioni di interesse finalizzate al successivo affidamento del servizio di pulizia dei locali della sede direzionale del Parco Naturale Regionale di Gutturu Mannu, sita in località Pantaleo, Comune di Santadi, per la durata di 36 mesi.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[PARCO NATURALE REGIONALE DI GUTTURU MANNU]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-05T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1178337]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Manifestazione di interesse – Servizio triennale di pulizia della sede del Parco.]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T14:14:32.650]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T14:14:32]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>

@@ -8,6 +8,35 @@
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19484642", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-18T00:00:00+01:00", 
+      "Description": "AVVISO DI INDAGINE DI MERCATO PER LO SVOLGIMENTO DEL SERVIZIO  DI RITIRO, TRASPORTO E SMALTIMENTO DEI RIFIUTI SPECIALI PERICOLOSI E NON, PRODOTTI DALLA RETE ARPAE  PER LA DURATA DI 36 MESI", 
+      "Subject": [], 
+      "Title": "AVVISO DI INDAGINE DI MERCATO PER LO SVOLGIMENTO DEL SERVIZIO  DI RITIRO, TRASPORTO E SMALTIMENTO DEI RIFIUTI SPECIALI PERICOLOSI E NON, PRODOTTI DALLA RETE ARPAE  PER LA DURATA DI 36 MESI", 
+      "UID": "44504ebefe6f4a7c87c0a87084093bc6", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO DI INDAGINE DI MERCATO PER LO SVOLGIMENTO DEL SERVIZIO  DI RITIRO, TRASPORTO E SMALTIMENTO DEI RIFIUTI SPECIALI PERICOLOSI E NON, PRODOTTI DALLA RETE ARPAE  PER LA DURATA DI 36 MESI", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-17T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19484642", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-12T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO DI INDAGINE DI MERCATO PER LO SVOLGIMENTO DEL SERVIZIO  DI RITIRO, TRASPORTO E SMALTIMENTO DEI RIFIUTI SPECIALI PERICOLOSI E NON, PRODOTTI DALLA RETE ARPAE  PER LA DURATA DI 36 MESI", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19506170", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-17T00:00:00+01:00", 
@@ -773,31 +802,4 @@
       "apertura_bando": "1960-01-01", 
       "bando_state": [
         "closed", 
-        "Chiuso"
-      ], 
-      "description": "SERVIZIO TRIENNALE DI MANUTENZIONE ED ASSISTENZA TECNICA FULL RISK PER IL SISTEMA RIS/CIS/PACS ESTENSA in dotazione all\u2019Azienda Ospedaliero Universitaria di Parma e Servizio di Reperibilit\u00e0 24/h/7gg - come meglio specificato nell\u2019elenco di cui all\u2019Allegato B del presente avviso Durata presunta del servizio: ANNI TRE    Precisazioni: decorrenza contratto 01/01/2027-31/12/2029", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-14T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@17499603", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-10-31T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Manutenzione triennale RIS/CIS/PACS", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17392093", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-11T23:00:00+01:00", 
-      "Description": "BANDO REVOCATO - APPALTO DI SERVIZI PER LA GESTIONE DEL CANILE RIFUGIO DI VALLATA IN LOCALIT\u00c0 FAGNANO DI TALAMELLO (RN) PER LA DURATA DI ANNI DUE, RISERVATO ALLE COOPERATIVE SOCIALI DI TIPO B E AI LORO CONSORZI (Art. 61 D.Lgs. 36/2023 e Art. 5 Legge 381/1991).", 
-      "Subject": [], 
-      "Title": "AVVISO INDAGINE DI MERCATO gestione Canile in localit\u00e0 Fagnano di Talamello", 
-      "UID": "ed057015d2774060aa3809b287022ebd", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state
+   

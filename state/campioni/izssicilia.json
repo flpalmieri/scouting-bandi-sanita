@@ -1,5 +1,19 @@
 {
- "recordsTotal": 0,
- "recordsFiltered": 0,
- "voci": []
+ "recordsTotal": 1,
+ "recordsFiltered": 1,
+ "voci": [
+  {
+   "codice": "180",
+   "stato": "Pubblicato",
+   "cig": [],
+   "titolo": "Avviso indagine esplorativa di mercato per il successivo affidamento mediante procedura negoziata senza pubblicazione di bando di gara ai sensi dell'art. 76, comma 2, del D.lgs. n. 36/2023 della fornitura e attivazione di un sistema di gestione della Biobanca del Mediterraneo",
+   "procedura": "Affidamento con indagine di mercato",
+   "fase": "Indagine",
+   "tipologia": "Servizi",
+   "importo": "60.500,00",
+   "pubblicazione": "18/12/2026",
+   "scadenza": "11/01/2027 12:00",
+   "ente": "Istituto Zooprofilattico Sperimentale della Sicilia"
+  }
+ ]
 }

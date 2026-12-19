@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=47400", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=47600", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -211,6 +211,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19463436", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-18T00:00:00+01:00", 
+      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
+      "Subject": [], 
+      "Title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
+      "UID": "f6617c0630e9492ebd7fe2c3d4b655fb", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-17T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19463436", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-02T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18822240", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-17T00:00:00+01:00", 
@@ -353,6 +382,35 @@
       "scadenza_bando": "2027-01-29T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "SERVIZIO DI GESTIONE DEL CANILE E GATTILE DEL COMUNE DI REGGIO EMILIA E SERVIZI CORRELATI", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19551334", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-18T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA PER L\u2019APPALTO DEGLI INTERVENTI URGENTI PER LA MANUTENZIONE STRAORDINARIA DI DIECI PONTI DELLA RETE STRADALE DELLA PROVINCIA DI RAVENNA - CUI L00356680397202000015 - CUP J67H20000980001", 
+      "Subject": [], 
+      "Title": "PROCEDURA APERTA PER L\u2019APPALTO DEGLI INTERVENTI URGENTI PER LA MANUTENZIONE STRAORDINARIA DI DIECI PONTI DELLA RETE STRADALE DELLA PROVINCIA DI RAVENNA - CUI L00356680397202000015 - CUP J67H20000980001", 
+      "UID": "09d5cbafe86a412b88cc54ad3f2b6150", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA APERTA PER L\u2019APPALTO DEGLI INTERVENTI URGENTI PER LA MANUTENZIONE STRAORDINARIA DI DIECI PONTI DELLA RETE STRADALE DELLA PROVINCIA DI RAVENNA - CUI L00356680397202000015 - CUP J67H20000980001", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-17T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19551334", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-28T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "PROCEDURA APERTA PER L\u2019APPALTO DEGLI INTERVENTI URGENTI PER LA MANUTENZIONE STRAORDINARIA DI DIECI PONTI DELLA RETE STRADALE DELLA PROVINCIA DI RAVENNA - CUI L00356680397202000015 - CUP J67H20000980001", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -849,76 +907,7 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19036949", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19529235", 
       "@type": "BandoIntercenter", 
-      "Date": "2026-12-09T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE DELLE AREE VERDI PERTINENZIALI AL CENTRO SPORTIVO E GIARDINO DELLA SCUOLA POPOLARE DELLA MUSICA, NELL'AMBITO DEL PIANO OPERATIVO DI BOLOGNA DEL PROGRAMMA PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021 -2027\" BO2.2.7.2.A.6\"", 
-      "Subject": [], 
-      "Title": "PN METRO PLUS_ RIQUALIFICAZIONE AREE ESTERNE GIURIOLO", 
-      "UID": "9d9880be103b4bc78be03299385ad74b", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE DELLE AREE VERDI PERTINENZIALI AL CENTRO SPORTIVO E GIARDINO DELLA SCUOLA POPOLARE DELLA MUSICA, NELL'AMBITO DEL PIANO OPERATIVO DI BOLOGNA DEL PROGRAMMA PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021 -2027\" BO2.2.7.2.A.6\"", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-08T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19036949", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-20T12:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PN METRO PLUS_ RIQUALIFICAZIONE AREE ESTERNE GIURIOLO", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19462320", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-15T00:00:00+01:00", 
-      "Description": "Procedura aperta per l'affidamento in appalto del servizio di trasporto scolastico nel comune di Corniglio per il periodo gennaio 2027 - dicembre 2030 con possibilit\u00e0 di rinnovo per ulteriori quattro anni.", 
-      "Subject": [], 
-      "Title": "Affidamento servizio di trasporto scolastico nel comune di Corniglio per il periodo gennaio 2027 - dicembre 2030 con possibilit\u00e0 di rinnovo per ulteriori quattro anni", 
-      "UID": "fd6e38843e294fc2b1d1bbc77eb20281", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "Procedura aperta per l'affidamento in appalto del servizio di trasporto scolastico nel comune di Corniglio per il periodo gennaio 2027 - dicembre 2030 con possibilit\u00e0 di rinnovo per ulteriori quattro anni.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-14T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19462320", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-20T09:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Affidamento servizio di trasporto scolastico nel comune di Corniglio per il periodo gennaio 2027 - dicembre 2030 con possibilit\u00e0 di rinnovo per ulteriori quattro anni", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18971190", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-07T00:00:00+01:00", 
-      "Description": "APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
-      "Subject": [], 
-      "Title": "GARA EUROPEA A PROCEDURA APERTA PER L\u2019APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
-      "UID": "b5936fa1996d4057b2d764a4dca713e2", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA", 
-      "design_italia_meta_t
+      "Date": "2026-12-18T00:00:00+01:00", 
+      "Description": "GARA 26/503 - Procedura aperta sotto soglia comunitaria, con inversione procedimentale, per l'affidamento delle opere di completamento della Sala Civica polivalente del Capoluogo del Comune di Gaggio Montano (BO) \u2013 Primo Lotto Funzionale \u2013 Intervento cofinanziato con contributo statale ai sensi dell\u2019art. 1, commi 772 e 773, della Legge 30 dicembr
