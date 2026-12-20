@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>123</afs:totRecord>
+<afs:totRecord>124</afs:totRecord>
 <item>
 	<title><![CDATA[Avviso ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1124326&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-20T23:59:00]]></link>
@@ -14,7 +14,7 @@
 	<description>AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE E SVILUPPO DEL CENTRO DI EDUCAZIONE ALL’AMBIENTE E ALLA SOSTENIBILIT&#192; (CEAS) DEL COMUNE DI SAN SPERATE (DURATA ANNI 1 + 1) – PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. E), DEL D.LGS. 36/2023
 &lt;strong&gt;Scadenza : 20/12/2026&lt;/strong&gt;</description>
 	<afs:Oggetto><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE E SVILUPPO DEL CENTRO DI EDUCAZIONE ALL’AMBIENTE E ALLA SOSTENIBILITÀ (CEAS) DEL COMUNE DI SAN SPERATE (DURATA ANNI 1 + 1) – PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. E), DEL D.LGS. 36/2023
-]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1124326" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1124326" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[COMUNE DI SAN SPERATE]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI SAN SPERATE]]></afs:DenominazioneEnte>
@@ -86,7 +86,7 @@
 	<category>Bando</category>
 	<pubDate>20/11/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; LEGGE REGIONALE 21 FEBBRAIO 2023 N. 1, ART. 10, COMMA 8. INTERVENTO BV23-174. LAVORI DI RIQUALIFICAZIONE, MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIA MAZZINI.&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> LEGGE REGIONALE 21 FEBBRAIO 2023 N. 1, ART. 10, COMMA 8. INTERVENTO BV23-174. LAVORI DI RIQUALIFICAZIONE, MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIA MAZZINI.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1085222" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> LEGGE REGIONALE 21 FEBBRAIO 2023 N. 1, ART. 10, COMMA 8. INTERVENTO BV23-174. LAVORI DI RIQUALIFICAZIONE, MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIA MAZZINI.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1085222" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI VILLAMASSARGIA]]></afs:DenominazioneEnte>
@@ -112,7 +112,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-19T11:23:25]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-20T11:16:37]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45233120-6 - Lavori di costruzione di strade]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T13:45:08]]></afs:DtPubblicazioneTecnical>
@@ -122,7 +122,7 @@
 	<category>Bando</category>
 	<pubDate>19/11/2026</pubDate>
 	<description>“INTERVENTI DI RIQUALIFICAZIONE DEL COMPLESSO SPORTIVO DI VIA CADELLO – LR 11 settembre 2025, n. 24”_Determinazione a contrarre affidamento lavori ai sensi dell’art. 71 del D.Lgs. 36/2023 con criterio di aggiudicazione dell’offerta economicamente pi&#249; vantaggiosa sulla base del miglior rapporto qualit&#224;/prezzo ai sensi dell’art. 108 del D.Lgs. 36/2023 - CUP: D23I24000060006 &lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[“INTERVENTI DI RIQUALIFICAZIONE DEL COMPLESSO SPORTIVO DI VIA CADELLO – LR 11 settembre 2025, n. 24”_Determinazione a contrarre affidamento lavori ai sensi dell’art. 71 del D.Lgs. 36/2023 con criterio di aggiudicazione dell’offerta economicamente più vantaggiosa sulla base del miglior rapporto qualità/prezzo ai sensi dell’art. 108 del D.Lgs. 36/2023 - CUP: D23I24000060006 ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1072171" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[“INTERVENTI DI RIQUALIFICAZIONE DEL COMPLESSO SPORTIVO DI VIA CADELLO – LR 11 settembre 2025, n. 24”_Determinazione a contrarre affidamento lavori ai sensi dell’art. 71 del D.Lgs. 36/2023 con criterio di aggiudicazione dell’offerta economicamente più vantaggiosa sulla base del miglior rapporto qualità/prezzo ai sensi dell’art. 108 del D.Lgs. 36/2023 - CUP: D23I24000060006 ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1072171" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI VILLAMAR]]></afs:DenominazioneEnte>
@@ -148,7 +148,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-19T10:33:02]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-20T08:37:02]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45262500-6 - Lavori edili e di muratura]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T13:39:11]]></afs:DtPubblicazioneTecnical>
@@ -158,7 +158,7 @@
 	<category>Bando</category>
 	<pubDate>20/11/2026</pubDate>
 	<description>RISTRUTTURAZIONE DI CASA PINNA&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[RISTRUTTURAZIONE DI CASA PINNA]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1079224" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[RISTRUTTURAZIONE DI CASA PINNA]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1079224" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI BORONEDDU]]></afs:DenominazioneEnte>
@@ -184,7 +184,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-19T09:12:14]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-19T11:44:03]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45454000-4 - Lavori di ristrutturazione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T11:24:12]]></afs:DtPubblicazioneTecnical>
@@ -230,7 +230,7 @@
 	<category>Avviso</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>Interventi per il superamento delle problematiche idrauliche del canale coperto &quot;Rio Calamasciu - Z.I. Predda Niedda Sud&quot; - PGRA SS_I452_002” - Lotto 1&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Interventi per il superamento delle problematiche idrauliche del canale coperto "Rio Calamasciu - Z.I. Predda Niedda Sud" - PGRA SS_I452_002” - Lotto 1]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1145666" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Interventi per il superamento delle problematiche idrauliche del canale coperto "Rio Calamasciu - Z.I. Predda Niedda Sud" - PGRA SS_I452_002” - Lotto 1]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1145666" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI SASSARI]]></afs:DenominazioneEnte>
@@ -256,7 +256,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T19:35:12]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-19T19:00:22]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T09:39:30]]></afs:DtPubblicazioneTecnical>
@@ -306,7 +306,7 @@ progettazione ed  esecuzione, Direzione dei lavori, misura contabilità e collau
 	<category>Bando</category>
 	<pubDate>20/11/2026</pubDate>
 	<description>GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELL’ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AVENTE AD OGGETTO IL SERVIZIO DI CONTROLLO E LOTTA CONTRO GLI INSETTI NOCIVI ED I PARASSITI DELL’UOMO, DEGLI ANIMALI E DELLE PIANTE E PER LA LOTTA AI RODITORI IN AREE ED EDIFICI PUBBLICI DEL TERRITORIO DELLA PROVINCIA DEL SULCIS IGLESIENTE &lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELL’ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AVENTE AD OGGETTO IL SERVIZIO DI CONTROLLO E LOTTA CONTRO GLI INSETTI NOCIVI ED I PARASSITI DELL’UOMO, DEGLI ANIMALI E DELLE PIANTE E PER LA LOTTA AI RODITORI IN AREE ED EDIFICI PUBBLICI DEL TERRITORIO DELLA PROVINCIA DEL SULCIS IGLESIENTE ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=954859" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELL’ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO AVENTE AD OGGETTO IL SERVIZIO DI CONTROLLO E LOTTA CONTRO GLI INSETTI NOCIVI ED I PARASSITI DELL’UOMO, DEGLI ANIMALI E DELLE PIANTE E PER LA LOTTA AI RODITORI IN AREE ED EDIFICI PUBBLICI DEL TERRITORIO DELLA PROVINCIA DEL SULCIS IGLESIENTE ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=954859" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[PROVINCIA DEL SULCIS IGLESIENTE]]></afs:DenominazioneEnte>
@@ -332,7 +332,7 @@ progettazione ed  esecuzione, Direzione dei lavori, misura contabilità e collau
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-19T10:19:57]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-19T15:40:31]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[90921000-9 - Servizi di disinfezione e disinfestazione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T16:22:42]]></afs:DtPubblicazioneTecnical>
@@ -342,7 +342,7 @@ progettazione ed  esecuzione, Direzione dei lavori, misura contabilità e collau
 	<category>Avviso</category>
 	<pubDate>04/12/2026</pubDate>
 	<description>Affidamento dei “LAVORI  DI  RIQUALIFICAZIONE E VALORIZZAZIONE URBANA DELL&#39;AREA ESTERNA AL CENTRO SERVIZI DEL PARCO NATURALE REGIONALE DI TEPILORA” &lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Affidamento dei “LAVORI  DI  RIQUALIFICAZIONE E VALORIZZAZIONE URBANA DELL'AREA ESTERNA AL CENTRO SERVIZI DEL PARCO NATURALE REGIONALE DI TEPILORA” ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-19%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1116220" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Affidamento dei “LAVORI  DI  RIQUALIFICAZIONE E VALORIZZAZIONE URBANA DELL'AREA ESTERNA AL CENTRO SERVIZI DEL PARCO NATURALE REGIONALE DI TEPILORA” ]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1116220" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNEDI TORPE']]></afs:DenominazioneEnte>

@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=47600", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=47650", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -208,6 +208,35 @@
       "scadenza_bando": "2027-02-08T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "ARPAV - Lavori manutenzione straordinaria sede di Padova", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19157937", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-19T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DEL CONTRATTO PUBBLICO DEL SERVIZIO SOSTITUTIVO DI MENSA (MENSA DIFFUSA) CON IL CRITERIO DELL\u2019OFFERTA ECONOMICAMENTE PI\u00d9 VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT\u00c0/PREZZO", 
+      "Subject": [], 
+      "Title": "SERVIZIO SOSTITUTIVO DI MENSA (MENSA  DIFFUSA)", 
+      "UID": "56d8234f280140479e31113d3353adee", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA APERTA SOPRA LE SOGLIE EUROPEE PER L\u2019AFFIDAMENTO DEL CONTRATTO PUBBLICO DEL SERVIZIO SOSTITUTIVO DI MENSA (MENSA DIFFUSA) CON IL CRITERIO DELL\u2019OFFERTA ECONOMICAMENTE PI\u00d9 VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALIT\u00c0/PREZZO", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-18T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19157937", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-08T10:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SERVIZIO SOSTITUTIVO DI MENSA (MENSA  DIFFUSA)", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -888,26 +917,4 @@
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-13T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19407013", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-20T17:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEI DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DEL LICEO ARTISTICO STATALE PAOLO TOSCHI DI PARMA \u2013 TRIENNIO 2027/2029", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19529235", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-18T00:00:00+01:00", 
-      "Description": "GARA 26/503 - Procedura aperta sotto soglia comunitaria, con inversione procedimentale, per l'affidamento delle opere di completamento della Sala Civica polivalente del Capoluogo del Comune di Gaggio Montano (BO) \u2013 Primo Lotto Funzionale \u2013 Intervento cofinanziato con contributo statale ai sensi dell\u2019art. 1, commi 772 e 773, della Legge 30 dicembr
+        

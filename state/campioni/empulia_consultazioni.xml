@@ -214,7 +214,7 @@ CUP: D75I25000490006 - CUI: F94045260711202600016
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ’ E UNICITÀ’ PER LA FORNITURA DI UNO SPETTROMETRO FT-NMR 600 MHZ PER NMR SU LIQUIDI, SOLIDI E SEMISOLIDI, DA DESTINARE ALLO STAR*FACILITY ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-17T14:50:08.353]]></afs:dataUltimaModifica>
@@ -253,7 +253,7 @@ CUI: F94045260711202600017]]></afs:Oggetto>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[AVVISO PUBBLICO PER L’AVVIO DI UNA CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ E UNICITÀ SUL MERCATO PER LA FORNITURA DI UNA PIATTAFORMA DI CROMATOGRAFIA LIQUIDA E GAS ASSOCIATA A SPETTROMETRIA DI MASSA ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:13:38.207]]></afs:dataUltimaModifica>
