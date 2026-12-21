@@ -501,6 +501,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19464994", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-14T00:00:00+01:00", 
+      "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
+      "Subject": [], 
+      "Title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
+      "UID": "5b284e9455b74479aaea73471006fb27", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-13T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19464994", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-29T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18842252", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-24T00:00:00+01:00", 
@@ -527,35 +556,6 @@
       "scadenza_bando": "2026-12-24T12:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "AVVISO PUBBLICO PER L\u2019INDIVIDUAZIONE DI SOGGETTI INTERESSATI ALLA RIQUALIFICAZIONE E GESTIONE PLURIENNALE DELLA PISCINA COMUNALE SITA IN LOCALITA\u2019 RAMPINI DI VIGOLZONE ART. 5 D. LGS. 38/2021  A PARTIRE DALLA STAGIONE ESTIVA 2026/2027", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19464994", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-14T00:00:00+01:00", 
-      "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "Subject": [], 
-      "Title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "UID": "5b284e9455b74479aaea73471006fb27", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-13T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@19464994", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-24T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -617,18 +617,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19462983", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19462983", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-14T00:00:00+01:00", 
       "Description": "Indagine di mercato fornitura di sistema comprensivo di valvole endobronchiali unidirezionali e relativi sistemi di rilascio per la Unit\u00e0 di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
       "Subject": [], 
       "Title": "Indagine di mercato la fornitura di sistema comprensivo di valvole endobronchiali unidirezionali e relativi sistemi di rilascio", 
-      "UID": "b991ff8554c848b8a104f16284b2728e", 
+      "UID": "c1479d4059c4404b8401b4aef5643ad1", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Indagine di mercato fornitura di sistema comprensivo di valvole endobronchiali unidirezionali e relativi sistemi di rilascio per la Unit\u00e0 di Pneumologia dell'Azienda Ospedaliera di Ferrara.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -646,18 +646,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19017713", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19017713", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-03T00:00:00+01:00", 
       "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 PER LA VERIFICA DI BENI INFUNGIBILI PER LA FORNITURA DI STRUMENTAZIONE PER LA RILEVAZIONE DI BIOMARCATORI DI NEURODEGENERAZIONE E NEUROIN-FIAMMAZIONE NEI CAMPIONI DI SIERO, PLASMA E LIQUIDO CEREBROSPINALE UMANO A SCOPO DIAGNOSTICO E RELATIVI REATTIVI, CALIBRATORI E CONSUMABILI, PRESSO LA S.C. MEDICINA DI LA-BORATORIO.", 
       "Subject": [], 
       "Title": "Avviso consultazione preliminare di mercato per verifica beni infungibili: fornitura di sistemi diagnostici per l\u2019esecuzione di indagini di biomarcatori neurologici", 
-      "UID": "d00b188f42dc44698be8bb6bfd58d397", 
+      "UID": "781b24d36e034ec4af16cdc0d112bf7f", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 PER LA VERIFICA DI BENI INFUNGIBILI PER LA FORNITURA DI STRUMENTAZIONE PER LA RILEVAZIONE DI BIOMARCATORI DI NEURODEGENERAZIONE E NEUROIN-FIAMMAZIONE NEI CAMPIONI DI SIERO, PLASMA E LIQUIDO CEREBROSPINALE UMANO A SCOPO DIAGNOSTICO E RELATIVI REATTIVI, CALIBRATORI E CONSUMABILI, PRESSO LA S.C. MEDICINA DI LA-BORATORIO.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -675,18 +675,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18988968", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18988968", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-02T00:00:00+01:00", 
       "Description": "Fornitura in service di apparecchiature e sistemi per facoemulsificazione e vitrectomia, mediante Accordo Quadro multiaggiudicatario", 
       "Subject": [], 
       "Title": "Fornitura in service di apparecchiature e sistemi per facoemulsificazione e vitrectomia, mediante Accordo Quadro multiaggiudicatario", 
-      "UID": "89c4530dc3044257bafc69c0d31cbb0c", 
+      "UID": "1cd3097f05584333a257a7f72ffb22dd", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Fornitura in service di apparecchiature e sistemi per facoemulsificazione e vitrectomia, mediante Accordo Quadro multiaggiudicatario", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -955,4 +955,4 @@
       "enhanced_links_enabled": null, 
       "getObjSize": "0 KB", 
       "id": "BANDO_CONSULTAZIONE_PORTALE@18840911", 
-      "image_fiel
+      "imag

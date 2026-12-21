@@ -95,6 +95,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19531419", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-21T00:00:00+01:00", 
+      "Description": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA DELLE PRATICHE DI SISMICA, ABITATI DICHIARATI DA CONSOLIDARE E VINCOLO IDROGEOLOGICO DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
+      "Subject": [], 
+      "Title": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA", 
+      "UID": "afc8852401634bba82e509a0a42fb0b6", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA DELLE PRATICHE DI SISMICA, ABITATI DICHIARATI DA CONSOLIDARE E VINCOLO IDROGEOLOGICO DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-20T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19531419", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2026-12-30T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19160136", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-10T00:00:00+01:00", 
@@ -775,31 +804,4 @@
         "closed", 
         "Chiuso"
       ], 
-      "description": "AVVISO DI INDAGINE DI MERCATO AVENTE ANCHE EFFICACIA DI DECISIONE A CONTRARRE PER INDIVIDUARE GLI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA SENZA BANDO, EX ART. 50, COMMA 1, LETT. E) DEL D.LGS. 36/2023 A LOTTO UNICO E INDIVISIBILE PER L\u2019AFFIDAMENTO DELLA \u201cFORNITURA DI CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO\u201d  IMPORTO A BASE D\u2019ASTA      \u20ac 214.610,00 VALORE COMPLESSIVO STIMATO DELL\u2019APPALTO \u20ac 215.500,00", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-06T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@17353404", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-02T07:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17499603", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-14T23:00:00+01:00", 
-      "Description": "SERVIZIO TRIENNALE DI MANUTENZIONE ED ASSISTENZA TECNICA FULL RISK PER IL SISTEMA RIS/CIS/PACS ESTENSA in dotazione all\u2019Azienda Ospedaliero Universitaria di Parma e Servizio di Reperibilit\u00e0 24/h/7gg - come meglio specificato nell\u2019elenco di cui all\u2019Allegato B del presente avviso Durata presunta del servizio: ANNI TRE    Precisazioni: decorrenza contratto 01/01/2027-31/12/2029", 
-      "Subject": [], 
-      "Title": "Manutenzione triennale RIS/CIS/PACS", 
-      "UID": "37a78e750b254ec3b6b807e1c9ab26b8", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-   
+      "description": "AVVISO DI INDAGINE DI MERCATO AVENTE ANCHE EFFICACIA DI DECISIONE A CONTRARRE PER INDIVIDUARE GLI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA SENZA BANDO, EX ART. 50, COMMA 1, LETT. E) DEL D.LGS. 36/2023 A LOTTO UNICO E INDIVISIBILE PER L\u2019AFFIDAMENTO DELLA \u201cFORNITURA DI CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO\u201d  IMPORTO A BASE D\u2019ASTA      \u20ac 214.610,00

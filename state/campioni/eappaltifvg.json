@@ -1,41 +1,14 @@
 {
- "totale_dichiarato": 63,
+ "totale_dichiarato": 61,
  "righe": [
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "FRIULI VENEZIA GIULIA STRADE S.P.A.",
+   "ente": "Insiel",
    "protocollo": "",
-   "titolo": "Procedura Aperta 07-2026 – FVGS - Servizio triennale di brokeraggio assicurativo.",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26263"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE",
-   "protocollo": "",
-   "titolo": "PROGETTAZIONE DI FATTIBILITA’ TECNICO-ECONOMICA (PFTE), PROGETTAZIONE ESECUTIVA (PE), COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE, DIREZIONE LAVORI, PER LA RIQUALIFICAZIONE E L’ADEGUAMENTO NORMATIVO DEI PADIGLIONI N. 1 e 8",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26260"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "Comune di Gorizia",
-   "protocollo": "",
-   "titolo": "SERVIZIO DI SUPPORTO E GESTIONE DI TIROCINI IN FAVORE DI SOGGETTI SVANTAGGIATI",
-   "tipologia": "Servizi",
-   "scadenza": "21/12/2026 12:00",
-   "id": "26402"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
+   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26254"
+   "id": "26334"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -48,12 +21,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "ID 8565 - Fornitura di dispositivi NetApp",
+   "titolo": "26ECO003 FORNITURA DI ETICHETTE ADESIVE",
    "tipologia": "Forniture",
    "scadenza": "23/12/2026 12:00",
-   "id": "26334"
+   "id": "26254"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -129,6 +102,15 @@
   },
   {
    "procedura": "Avviso di preinformazione",
+   "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
+   "protocollo": "",
+   "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 12:00",
+   "id": "23508"
+  },
+  {
+   "procedura": "Avviso di preinformazione",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
    "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
@@ -137,13 +119,13 @@
    "id": "20343"
   },
   {
-   "procedura": "Avviso di preinformazione",
-   "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
-   "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 12:00",
-   "id": "23508"
+   "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "26489"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -164,15 +146,6 @@
    "id": "24226"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24227"
-  },
-  {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -182,13 +155,13 @@
    "id": "25341"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "ASP \"Daniele Moro\"",
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
    "protocollo": "",
-   "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
-   "tipologia": "Servizi",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
-   "id": "26489"
+   "id": "24227"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -219,6 +192,15 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
+   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
+   "protocollo": "",
+   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
+   "tipologia": "Lavori",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26392"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
    "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
@@ -228,12 +210,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
-   "tipologia": "Lavori",
-   "scadenza": "12/01/2027 12:00",
-   "id": "26392"
+   "titolo": "22PRO001 - IMPIANTI COCLEARI",
+   "tipologia": "Forniture",
+   "scadenza": "13/01/2027 12:00",
+   "id": "26413"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -246,21 +228,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "Insiel",
    "protocollo": "",
-   "titolo": "22PRO001 - IMPIANTI COCLEARI",
-   "tipologia": "Forniture",
-   "scadenza": "13/01/2027 12:00",
-   "id": "26413"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
-   "protocollo": "",
-   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
-   "tipologia": "Vendita/Locazione",
+   "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
+   "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
-   "id": "26434"
+   "id": "26259"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -272,13 +245,13 @@
    "id": "26479"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
    "protocollo": "",
-   "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
-   "tipologia": "Servizi",
+   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
+   "tipologia": "Vendita/Locazione",
    "scadenza": "15/01/2027 12:00",
-   "id": "26259"
+   "id": "26434"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -434,6 +407,15 @@
    "id": "26523"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNITA' RIVIERA FRIULANA",
+   "protocollo": "",
+   "titolo": "COMUNE DI LIGNANO SABBIADORO - PROCEDURA APERTA PER AFFIDAMENTO DI SERVIZI TECNICI DI ARCHITETTURA E INGEGNERIA PER PFTE, PE, IN MODALITÀ BIM, DL, CSP, CSE INDAGINI PRELIMINARI PER LA REALIZZAZIONE DELLO STRALCIO ZERO DEL MASTERPLAN CITTÀ DELLO SPORT",
+   "tipologia": "Servizi",
+   "scadenza": "19/02/2027 12:00",
+   "id": "26534"
+  },
+  {
    "procedura": "Asta di Vendita",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
@@ -507,6 +489,15 @@
   },
   {
    "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2030 23:59",
+   "id": "23766"
+  },
+  {
+   "procedura": "Altro",
    "ente": "COMUNE DI MERETO DI TOMBA",
    "protocollo": "",
    "titolo": "Avviso pubblico per la modalità di scelta degli operatori economici nelle procedure sotto la soglia di rilevanza europea",
@@ -531,15 +522,6 @@
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
    "id": "20166"
-  },
-  {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2030 23:59",
-   "id": "23766"
   },
   {
    "procedura": "Altro",

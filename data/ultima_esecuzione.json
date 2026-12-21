@@ -1,13 +1,13 @@
 {
-  "eseguito_il": "2026-12-20T10:36:36+00:00",
+  "eseguito_il": "2026-12-21T12:39:37+00:00",
   "fonti": {
     "ted": {
       "esito": "ok",
-      "pertinenti": 9
+      "pertinenti": 8
     },
     "portali_rss": {
       "esito": "ok",
-      "pertinenti": 24
+      "pertinenti": 18
     },
     "portali_html": {
       "esito": "ok",
@@ -19,7 +19,7 @@
     },
     "sintel": {
       "esito": "ok",
-      "pertinenti": 25
+      "pertinenti": 28
     },
     "plone": {
       "esito": "ok",
@@ -27,7 +27,7 @@
     },
     "centrale_acquisti": {
       "esito": "ok",
-      "pertinenti": 4
+      "pertinenti": 5
     },
     "jaggaer": {
       "esito": "ok",
@@ -46,17 +46,22 @@
       "pertinenti": 0
     },
     "sicopat": {
-      "esito": "ok",
+      "esito": "errore",
       "pertinenti": 0
     }
   },
   "errori": [
-    "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))",
-    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7fa130db4410>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
-    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7fa130db5850>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "net4market: ASP Ragusa: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cannizzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AOU Policlinico Palermo: connessione non riuscita (ConnectionError), il sito non risponde ai server di GitHub; ASP Catanzaro: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); ASP Reggio Calabria: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); AO Cosenza: HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses')); GOM Reggio Calabria: connessione non riuscita (ConnectionError), il sito non risponde ai server di GitHub; AOU Renato Dulbecco (albo Net4market): HTTPSConnectionPool(host='app.albofornitori.it', port=443): Max retries exceeded with url: /alboeproc/alboeproc/servizioGarePubblico (Caused by ResponseError('too many 500 error responses'))",
+    "sicopat: SICOPAT manifestazioni: connessione non riuscita (ConnectTimeout), il sito non risponde ai server di GitHub",
+    "portali_rss: ASL CN2: HTTPSConnectionPool(host='www.aslcn2.it', port=443): Max retries exceeded with url: /bandi-gara-contratti/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aslcn2.it', port=443) at 0x7f40404076b0>, 'Connection to www.aslcn2.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: eAppalti SAT FVG - bandi: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7f40404b0b30>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: eAppalti SAT FVG - consultazioni: HTTPSConnectionPool(host='eappalti-sat.regione.fvg.it', port=443): Max retries exceeded with url: /portale/rss_bandi_consultazione.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=100&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eappalti-sat.regione.fvg.it', port=443) at 0x7f40404b1610>, 'Connection to eappalti-sat.regione.fvg.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: Contracta bandi: HTTPSConnectionPool(host='contracta.provincia.tn.it', port=443): Max retries exceeded with url: /portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0%20and%20tipo%3C%3E%27Esito%27&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=5000&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='contracta.provincia.tn.it', port=443) at 0x7f404049bd70>, 'Connection to contracta.provincia.tn.it timed out. (connect timeout=20.0)'))",
+    "portali_rss: Contracta consultazioni: HTTPSConnectionPool(host='contracta.provincia.tn.it', port=443): Max retries exceeded with url: /portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI_BANDO_CONSULTAZIONI&FilterHide=bScaduto%3D0&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_BANDO_CONSULTAZIONE_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=5000&nPag=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='contracta.provincia.tn.it', port=443) at 0x7f404049b1a0>, 'Connection to contracta.provincia.tn.it timed out. (connect timeout=20.0)'))",
+    "portali_html: ATS Liguria consultazioni: HTTPSConnectionPool(host='www.atsliguria.it', port=443): Max retries exceeded with url: /amministrazione-trasparente-ats/amministrazione-trasparente/bandi-di-gara-e-contratti/consultazioni-preliminari-mercato/publiccompetitions/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
     "portali_html: IZS Umbria e Marche: IZS Umbria e Marche: nessuna scheda trovata (vedi state/campioni)",
     "portali_html: ASL 1 Abruzzo avvisi: ASL 1 Abruzzo avvisi: nessuna scheda trovata (vedi state/campioni)"
   ],
-  "nuove_opportunita": 0,
-  "totale": 223
+  "nuove_opportunita": 3,
+  "totale": 214
 }

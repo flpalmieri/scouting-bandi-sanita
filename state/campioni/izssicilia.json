@@ -1,7 +1,20 @@
 {
- "recordsTotal": 1,
- "recordsFiltered": 1,
+ "recordsTotal": 2,
+ "recordsFiltered": 2,
  "voci": [
+  {
+   "codice": "181",
+   "stato": "Pubblicato",
+   "cig": [],
+   "titolo": "Avviso indagine esplorativa di mercato per il successivo affidamento mediante procedura negoziata senza pubblicazione di bando di gara ai sensi dell'art. 76, comma 2, del D.lgs. n. 36/2023 del servizio triennale di manutenzione ordinaria della piattaforma integrata per l'automazione, il controllo, la supervisione e la tracciabilità dei campioni biologici della Biobanca del Mediterraneo",
+   "procedura": "Affidamento con indagine di mercato",
+   "fase": "Indagine",
+   "tipologia": "Servizi",
+   "importo": "25.080,00",
+   "pubblicazione": "21/12/2026",
+   "scadenza": "11/01/2027 12:00",
+   "ente": "Istituto Zooprofilattico Sperimentale della Sicilia"
+  },
   {
    "codice": "180",
    "stato": "Pubblicato",

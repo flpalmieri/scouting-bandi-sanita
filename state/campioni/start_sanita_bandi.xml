@@ -8,7 +8,7 @@
 <afs:totRecord>17</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=638634&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=638634&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>16/12/2026</pubDate>
 	<description>ESTAR richiesta preventivo 524F-26 fornitura LACOSAMIDE 56 CPR RIV 200 MG&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
@@ -30,7 +30,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -44,7 +44,7 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:51:19]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=641972&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T11:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=641972&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T11:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>18/12/2026</pubDate>
 	<description>Richiesta preventivo n. 529F/26 fornitura di LAXIDO oppure MOLAXOLE oppure MOVICOL*OS POLV 20BUST 13,8G&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
@@ -66,7 +66,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -184,7 +184,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T14:24:35]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T13:20:35]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33680000-0 - Articoli di farmacia]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T14:24:35]]></afs:DtPubblicazioneTecnical>
@@ -194,7 +194,7 @@
 	<category>Bando</category>
 	<pubDate>18/11/2026</pubDate>
 	<description>Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l&#39;affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA&#39; MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) &lt;strong&gt;Scadenza : 13/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l'affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA' MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) ]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_623946_MOD_OffertaINPUT%26TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=623946" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l'affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA' MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) ]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_623946_MOD_OffertaINPUT%26TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=623946" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -266,7 +266,7 @@
 	<category>Bando</category>
 	<pubDate>21/10/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; PROCEDURA APERTA AI SENSI DELL&#39;ART. 71 DEL D.LGS. 36/2023 PER L&#39;AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007&lt;strong&gt;Scadenza : 20/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_565202_MOD_OffertaINPUT%26TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=565202" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_565202_MOD_OffertaINPUT%26TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=565202" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -338,7 +338,7 @@
 	<category>Bando</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS&quot;&lt;strong&gt;Scadenza : 29/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS"]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-20%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=635671" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS"]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=635671" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -374,4 +374,4 @@
 	<category>Bando</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)&lt;strong&gt;Scadenza : 29/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_DMStandard_1_635226_MOD_OffertaINPUT
+	<afs:Oggetto><![CDATA[FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_DMStandard_1_635226_MOD_OffertaINPUT%26T

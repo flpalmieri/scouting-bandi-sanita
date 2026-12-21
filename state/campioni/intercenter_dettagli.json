@@ -242,37 +242,5 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19504804",
-  "title": "Affidamento Servizio di assistenza informatica integrata",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "COMUNE DI SAN GIOVANNI IN PERSICETO",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "136.000,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-21T11:00:00+00:00",
-  "pubdate": "2026-12-16T07:44:12+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19505762",
-  "title": "Affidamento del Servizio di migrazione della posta elettronica e servizi di supporto",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "COMUNE DI SAN GIOVANNI IN PERSICETO",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "51.000,00 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-21T11:00:00+00:00",
-  "pubdate": "2026-12-16T09:52:29+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
  }
 ]
