@@ -1,6 +1,17 @@
 {
- "totale_dichiarato": 17,
+ "totale_dichiarato": 18,
  "voci": [
+  {
+   "ente": "Azienda Ospedaliera Papardo - Ufficio Tecnico",
+   "tipologia": "Altro",
+   "titolo": "Avviso permanente Elenco Operatori Economici per affidamento di lavori ex D.Lgs. 31/03/2023 n. 36 e ss.mm.ii.",
+   "avviso_per": "Lavori",
+   "pubblicazione": "22/12/2026",
+   "scadenza": "",
+   "codice": "A00710",
+   "stato": "In corso",
+   "link": "https://portaleappalti.aopapardo.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00710"
+  },
   {
    "ente": "Azienda Ospedaliera Papardo - Ufficio Tecnico",
    "tipologia": "Altro",

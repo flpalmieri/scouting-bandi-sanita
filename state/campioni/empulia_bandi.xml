@@ -5,102 +5,18 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>79</afs:totRecord>
+<afs:totRecord>72</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3003991&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T14:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>04/12/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio Manutenzione Strumentazione ad Alta ed Altissima tecnologia a marchio Perkin Elmer presente nei vari DD.AA.PP. di ARPA Puglia&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio Manutenzione Strumentazione ad Alta ed Altissima tecnologia a marchio Perkin Elmer presente nei vari DD.AA.PP. di ARPA Puglia]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ARPA Puglia]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ARPA Puglia]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[570.233,33]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T14:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE28B2F55D]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3003991]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Nuovo Invito dall'Avviso PE_138641-26]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T15:53:02]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45259000-7 - Riparazione e manutenzione di impianti]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T16:17:49]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3021267&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T14:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>16/12/2026</pubDate>
-	
-	<description>
-Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ASL BR]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[98.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T14:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE5514D737]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3021267]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi. ALFA HOSPITAL]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T09:23:30]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T13:06:23]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3022714&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T14:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3022728&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T19:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>17/12/2026</pubDate>
 	
 	<description>
-Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ASL BR]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
@@ -108,14 +24,14 @@ Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[172.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T14:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE58CB6E12]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[113.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T19:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE58EA7837]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3022714]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3022728]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -123,127 +39,41 @@ Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi. COLOPLAST]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.Lgs n. 36/2023 e s.m.i., per la fornitura di “Dispositivi medici CND U” occorrente all’ASL Brindisi, per la durata presunta di 6 mesi. TELEFLEX]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T09:16:24]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T12:04:27]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T09:53:57]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T09:59:10]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2922227&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T09:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3010088&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>21/10/2026</pubDate>
+	<pubDate>11/12/2026</pubDate>
 	
 	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; PROCEDURA APERTA PER L’APPALTO RELATIVO AL SERVIZIO DI TRATTAMENTI DIALITICI A NEFROPATICI CRONICI PRESSO I CENTRI DI DIALISI DI MINERVINO MURGE, SPINAZZOLA E TRANI, PER LA DURATA DI TRE ANNI, CON EVENTUALE OPZIONE DI PROSECUZIONE DEL SERVIZIO PER ALTRI DUE ANNI ED OPZIONE DI ESTENSIONE CONTRATTUALE DEL 20%.
- &lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+Procedura negoziata senza pubblicazione di un bando ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le SS.CC. Gastroenterologia  della ASL Taranto - Anno 2027.&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA APERTA PER L’APPALTO RELATIVO AL SERVIZIO DI TRATTAMENTI DIALITICI A NEFROPATICI CRONICI PRESSO I CENTRI DI DIALISI DI MINERVINO MURGE, SPINAZZOLA E TRANI, PER LA DURATA DI TRE ANNI, CON EVENTUALE OPZIONE DI PROSECUZIONE DEL SERVIZIO PER ALTRI DUE ANNI ED OPZIONE DI ESTENSIONE CONTRATTUALE DEL 20%.
- ]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura negoziata senza pubblicazione di un bando ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le SS.CC. Gastroenterologia  della ASL Taranto - Anno 2027.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ASL BAT]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ASL BAT]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[ASL TA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL TA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[15.868.998,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BD7079FD8A]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[586.392,07]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE3CD223AD]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2922227]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PROCEDURA APERTA PER L’APPALTO RELATIVO AL SERVIZIO DI TRATTAMENTI DIALITICI A NEFROPATICI CRONICI PRESSO I CENTRI DI DIALISI DI MINERVINO MURGE, SPINAZZOLA E TRANI]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T09:02:53]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[85111900-9 - Servizi di dialisi ospedaliera]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-10-21T15:30:43]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2974817&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>20/11/2026</pubDate>
-	
-	<description>
-PROCEDURA APERTA TELEMATICA (PIATTAFORMA EMPULIA), AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, PER L’ACQUISIZIONE A NOLEGGIO DI “STRUMENTAZIONE PRE-ANALITICA STAND-ALONE” DA ISTALLARE PER LA DURATA DI 60 MESI PRESSO LA U.O. DI PATOLOGIA CLINICA OSPEDALIERA DEL P.O. POLICLINICO E U.O.S.D. DI PATOLOGIA CLINICA E SCREENING NEONATALE DEL P.O. GIOVANNI XXIII.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[PROCEDURA APERTA TELEMATICA (PIATTAFORMA EMPULIA), AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, PER L’ACQUISIZIONE A NOLEGGIO DI “STRUMENTAZIONE PRE-ANALITICA STAND-ALONE” DA ISTALLARE PER LA DURATA DI 60 MESI PRESSO LA U.O. DI PATOLOGIA CLINICA OSPEDALIERA DEL P.O. POLICLINICO E U.O.S.D. DI PATOLOGIA CLINICA E SCREENING NEONATALE DEL P.O. GIOVANNI XXIII.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Policlinico BARI ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Policlinico BARI ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[1.650.100,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2974817]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ACQUISIZIONE A NOLEGGIO PREANALITICA STAND ALONE]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T09:52:01]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33124110-9 - Sistemi diagnostici]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T16:10:16]]></afs:DtPubblicazioneTecnical>
-										  
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3001111&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T09:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>03/12/2026</pubDate>
-	
-	<description>
-ACCORDO QUADRO DI DURATA ANNUALE, PER I LAVORI DI MANUTENZIONE ORDINARIA E STRAORDINARIA EDILE ED IMPIANTISTICA DEL PATRIMONIO IMMOBILIARE COMUNALE&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
-	</description>
-	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[ACCORDO QUADRO DI DURATA ANNUALE, PER I LAVORI DI MANUTENZIONE ORDINARIA E STRAORDINARIA EDILE ED IMPIANTISTICA DEL PATRIMONIO IMMOBILIARE COMUNALE]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Modugno]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Modugno]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
-																   
-	<afs:a_base_asta><![CDATA[598.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE217EF9E3]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-																				   
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3001111]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3010088]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -251,41 +81,41 @@ ACCORDO QUADRO DI DURATA ANNUALE, PER I LAVORI DI MANUTENZIONE ORDINARIA E STRAO
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ACCORDO QUADRO DI DURATA ANNUALE, PER I LAVORI DI MANUTENZIONE ORDINARIA E STRAORDINARIA EDILE ED IMPIANTISTICA DEL PATRIMONIO IMMOBILIARE COMUNALE]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[P.N. NEW MEDICAL S. ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le SS.CC. Gastroenterologia  della ASL Taranto - Anno 2027.]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T10:38:23]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45454000-4 - Lavori di ristrutturazione]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T17:23:23]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T15:39:28]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T11:17:03]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3007556&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T09:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3010340&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
+	<pubDate>11/12/2026</pubDate>
 	
 	<description>
-Lavori di manutenzione ordinaria e di pronto intervento strade comunali biennio 2027-2028&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+ Procedura negoziata senza pubblicazione di un bando ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le Strutture Complesse di Cardiologia della ASL Taranto - Anno 2027.&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Lavori di manutenzione ordinaria e di pronto intervento strade comunali biennio 2027-2028]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[ Procedura negoziata senza pubblicazione di un bando ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le Strutture Complesse di Cardiologia della ASL Taranto - Anno 2027.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Valenzano]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Valenzano]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:EnteProponente><![CDATA[ASL TA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL TA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[92.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE2FB5A5BB]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[237.600,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE3C808DEB]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3007556]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3010340]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -293,76 +123,110 @@ Lavori di manutenzione ordinaria e di pronto intervento strade comunali biennio 
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Manutenzione ordinaria strade comunali biennio 2027-2028]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[P.N. MEDTRONIC ITALIA Spa, ex articolo 76, comma 2, lettera c), del d. lgs. n. 36/2023 per la fornitura di prodotti per le Strutture Complesse di Cardiologia della ASL Taranto - Anno 2027]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:33:18]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[98300000-6 - Servizi vari]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T17:10:24]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T12:04:04]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T11:16:10]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2967149&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3037506&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T09:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>17/11/2026</pubDate>
+	<pubDate>21/12/2026</pubDate>
 	
 	<description>
-GARA EUROPEA A PROCEDURA APERTA PER LA FORNITURA DI N. 2 COLONNE
-ENDOSCOPICHE E STRUMENTI A CORREDO, TRA I QUALI N. 3 ARMADI DI
-STOCCAGGIO E N.6 CARRELLI SERVITORI DA DESTINARE ALLE U.O.C. DI
-ENDOSCOPIA DIGESTIVA DEL P.O. DI CERIGNOLA E DEL P.O. DI
-MANFREDONIA DELLA ASL DI FOGGIA. CUP [G74E26000890006]&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+Procedura negoziata telematica ex art. 76, comma 2, lett. b9 del D.Lgs. n.36/2023 per l&#39;affidamnento della fornitura del farmaco BLENREP da 100 mg e da 70 mg &lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA APERTA PER LA FORNITURA DI N. 2 COLONNE
-ENDOSCOPICHE E STRUMENTI A CORREDO, TRA I QUALI N. 3 ARMADI DI
-STOCCAGGIO E N.6 CARRELLI SERVITORI DA DESTINARE ALLE U.O.C. DI
-ENDOSCOPIA DIGESTIVA DEL P.O. DI CERIGNOLA E DEL P.O. DI
-MANFREDONIA DELLA ASL DI FOGGIA. CUP [G74E26000890006]]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura negoziata telematica ex art. 76, comma 2, lett. b9 del D.Lgs. n.36/2023 per l'affidamnento della fornitura del farmaco BLENREP da 100 mg e da 70 mg ]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ASL FG ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ASL FG ]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[IRCCS Istituto Tumori "Giovanni Paolo II"]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IRCCS Istituto Tumori “Giovanni Paolo II” ]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[480.700,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[194.520,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T09:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2967149]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3037506]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Gara Europea a procedura aperta per la fornitura di n. 2 Colonne Endoscopiche e strumenti a corredo, tra i quali n. 3 Armadi di stoccaggio e n.6 carrelli servitori da destinare alle U.O.C. di Endoscopia Digestiva del P.O. di Cerignola e del P.O. di M]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Procedura negoziata telematica ex art. 76, comma 2, lett. b9 del D.Lgs. n.36/2023 per l'affidamnento della fornitura del farmaco BLENREP da 100 mg e da 70 mg ]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T10:35:48]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33168000-5 - Apparecchi per endoscopia e endochirurgia]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T12:16:50]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-17T11:08:12]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T12:16:50]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3015529&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3018155&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>14/12/2026</pubDate>
+	<pubDate>17/12/2026</pubDate>
 	
 	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Contrattualizzazione forniture beni sanitari anno 2025, ex art. 76 comma 2 lettera c) D.lgs 36/2023. Richiesta offerta 2026. &lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+Procedura Negoziata senza pubblicazione di un bando ai sensi dell’art. 76 comma 2 lett. b) punto 3) e lett. c), finalizzata all’acquisizione dei principi attivi: MIRDAMETINIB e ZANIDATAMAB per gli Enti e le Aziende del SSR Puglia&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Contrattualizzazione forniture beni sanitari anno 2025, ex art. 76 comma 2 lettera c) D.lgs 36/2023. Richiesta offerta 2026. ]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura Negoziata senza pubblicazione di un bando ai sensi dell’art. 76 comma 2 lett. b) punto 3) e lett. c), finalizzata all’acquisizione dei principi attivi: MIRDAMETINIB e ZANIDATAMAB per gli Enti e le Aziende del SSR Puglia]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[InnovaPuglia S.p.A.]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[InnovaPuglia S.p.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[9.045.991,86]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3018155]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Negoziata_MIRDAMETINIB e ZANIDATAMAB]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T09:03:57]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T18:08:09]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3018161&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>15/12/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Contrattualizzazione forniture beni sanitari, ex art. 76 comma 2 lett. c) D. Lgs. n. 36/2023 e s.m.i.. Richiesta offerta anno  2026/2027.  Richiesta di offerta &lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Contrattualizzazione forniture beni sanitari, ex art. 76 comma 2 lett. c) D. Lgs. n. 36/2023 e s.m.i.. Richiesta offerta anno  2026/2027.  Richiesta di offerta ]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ASL BA]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
@@ -370,14 +234,14 @@ MANFREDONIA DELLA ASL DI FOGGIA. CUP [G74E26000890006]]]></afs:Oggetto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[420.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE43E32106]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[16.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE4BD6ACF9]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3015529]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3018161]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -385,41 +249,41 @@ MANFREDONIA DELLA ASL DI FOGGIA. CUP [G74E26000890006]]]></afs:Oggetto>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[A. DE MORI Spa  Rinegoziazione 2026]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[RINEGOZIAZIONE DITTA MANFRED SAUER ITALIA SRL]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T10:17:37]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T10:57:04]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T10:47:26]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T11:28:59]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3019818&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3022803&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>16/12/2026</pubDate>
+	<pubDate>17/12/2026</pubDate>
 	
 	<description>
-Procedura negoziata senza pubblicazione di pubblicazione di bando, ai sensi di quanto disposto dall’art. 76 comma 2, lett. b, n. 2 del D. Lgs. 36/2023, per la fornitura annuale del farmaco estero BELEODAQ (principio attivo Belinostat), non registrato in Italia.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;
+Invito procedura negoziata ai sensi dell’art. 76 comma 2 lett. b punto 2 del D.Lgs. n. 36/2023 e s.m.i. per la fornitura annuale di materiali di consumo originali per iniettori per MDC Medrad/Bayer.&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
 	</description>
 	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
-	<afs:Oggetto><![CDATA[Procedura negoziata senza pubblicazione di pubblicazione di bando, ai sensi di quanto disposto dall’art. 76 comma 2, lett. b, n. 2 del D. Lgs. 36/2023, per la fornitura annuale del farmaco estero BELEODAQ (principio attivo Belinostat), non registrato in Italia.]]></afs:Oggetto>
+	<afs:Oggetto><![CDATA[Invito procedura negoziata ai sensi dell’art. 76 comma 2 lett. b punto 2 del D.Lgs. n. 36/2023 e s.m.i. per la fornitura annuale di materiali di consumo originali per iniettori per MDC Medrad/Bayer.]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[A.O.U. Policlinico BARI ]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[A.O.U. Policlinico BARI ]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[A.O.U. Ospedali Riuniti FOGGIA ]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
 																   
-	<afs:a_base_asta><![CDATA[915.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:a_base_asta><![CDATA[212.580,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T10:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 																				   
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3019818]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[3022803]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -427,15 +291,145 @@ Procedura negoziata senza pubblicazione di pubblicazione di bando, ai sensi di q
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PROCEDURA NEGOZIATA BELEODAQ]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Materiale di Consumo Iniettori MDC Medrad]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T12:41:13]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T12:16:40]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T10:52:20]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T10:16:09]]></afs:DtPubblicazioneTecnical>
 										  
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3020888&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GA
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3033290&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>18/12/2026</pubDate>
+	
+	<description>
+Affidamento interinale, ex art. 120 comma 11 D. Lgs. n.36/2023, per la fornitura di “Kit procedurale per radiofrequenza antalgica” sino al 30.06.2027. Perhospital Srl&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[Affidamento interinale, ex art. 120 comma 11 D. Lgs. n.36/2023, per la fornitura di “Kit procedurale per radiofrequenza antalgica” sino al 30.06.2027. Perhospital Srl]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ASL BA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ASL BA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[400.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE64DB3062]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3033290]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Affidamento interinale 2026/2027 Perhospital Srl]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T12:53:50]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T17:12:06]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3042490&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:30:00]]></link>
+	<category>Bando</category>
+	<pubDate>21/12/2026</pubDate>
+	
+	<description>
+PROCEDURA NEGOZIATA TELEMATICA PER L&#39;AFFIDAMENTO DELLA FORNITURA DEL FARMACO BLENREP ART. 76, COMMA 2, LETT. B DEL d.lgs 36/2023&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[PROCEDURA NEGOZIATA TELEMATICA PER L'AFFIDAMENTO DELLA FORNITURA DEL FARMACO BLENREP ART. 76, COMMA 2, LETT. B DEL d.lgs 36/2023]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[IRCCS Istituto Tumori "Giovanni Paolo II"]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[IRCCS Istituto Tumori “Giovanni Paolo II” ]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[112.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T10:30:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3042490]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[PROCEDURA NEGOZIATA TELEMATICA PER L'AFFIDAMENTO DELLA FORNITURA DEL FARMACO BLENREP ART. 76, COMMA 2, LETT. B DEL d.lgs 36/2023]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T17:32:06]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T17:32:06]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3014075&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>14/12/2026</pubDate>
+	
+	<description>
+&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.Lgs. n. 36/2023, svolta tramite la Piattaforma di Approvvigionamento Digitale (PAD) EmPULIA, volta all’affidamento dei “Servizi di manutenzione e supporto tecnico hardware e software dei prodotti Oracle per il perimetro sanitario e non sanitario della Regione Puglia, con allineamento scadenze al 31/03/2028”&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;
+	</description>
+	<afs:Bando_Verde_Sociale><![CDATA[]]></afs:Bando_Verde_Sociale>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.Lgs. n. 36/2023, svolta tramite la Piattaforma di Approvvigionamento Digitale (PAD) EmPULIA, volta all’affidamento dei “Servizi di manutenzione e supporto tecnico hardware e software dei prodotti Oracle per il perimetro sanitario e non sanitario della Regione Puglia, con allineamento scadenze al 31/03/2028”]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Regione Puglia]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Regione Puglia]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>																  
+																   
+	<afs:a_base_asta><![CDATA[5.761.710,75]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-23T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE44DC8DA9]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+																				   
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3014075]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[PN servizi manutenzione Oracle]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T10:02:22]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[72267100-0 - Manutenzione di software di tecnologia dell'informazione]]></afs:CPV>
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T12:29:12]]></afs:DtPubblicazioneTecnical>
+										  
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=2932718&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T16:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>20/11/2026</pubDate>
+	
+	<descri

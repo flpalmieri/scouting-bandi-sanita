@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19532049", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-22T00:00:00+01:00", 
+      "Description": "SERVIZIO DI VERIFICA TECNICA FORESTALE DELLE PRATICHE DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
+      "Subject": [], 
+      "Title": "SERVIZIO DI VERIFICA TECNICA FORESTALE", 
+      "UID": "7fe064f2d3c54c1c8acee325d7865b94", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "SERVIZIO DI VERIFICA TECNICA FORESTALE DELLE PRATICHE DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-21T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19532049", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-06T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SERVIZIO DI VERIFICA TECNICA FORESTALE", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19506170", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-17T00:00:00+01:00", 
@@ -791,17 +820,4 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17353404", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-06T23:00:00+01:00", 
-      "Description": "AVVISO DI INDAGINE DI MERCATO AVENTE ANCHE EFFICACIA DI DECISIONE A CONTRARRE PER INDIVIDUARE GLI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA SENZA BANDO, EX ART. 50, COMMA 1, LETT. E) DEL D.LGS. 36/2023 A LOTTO UNICO E INDIVISIBILE PER L\u2019AFFIDAMENTO DELLA \u201cFORNITURA DI CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO\u201d  IMPORTO A BASE D\u2019ASTA      \u20ac 214.610,00 VALORE COMPLESSIVO STIMATO DELL\u2019APPALTO \u20ac 215.500,00", 
-      "Subject": [], 
-      "Title": "CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO", 
-      "UID": "fef52ca0efb6494ea2d0317126318dea", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "AVVISO DI INDAGINE DI MERCATO AVENTE ANCHE EFFICACIA DI DECISIONE A CONTRARRE PER INDIVIDUARE GLI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA SENZA BANDO, EX ART. 50, COMMA 1, LETT. E) DEL D.LGS. 36/2023 A LOTTO UNICO E INDIVISIBILE PER L\u2019AFFIDAMENTO DELLA \u201cFORNITURA DI CARRELLI DI SERVIZIO PER IL TRASPORTO DI STRUMETARIO CHIRURGICO\u201d  IMPORTO A BASE D\u2019ASTA      \u20ac 214.610,00
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-alt

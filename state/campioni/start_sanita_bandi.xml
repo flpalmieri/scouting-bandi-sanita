@@ -5,28 +5,28 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>17</afs:totRecord>
+<afs:totRecord>16</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=638634&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T10:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=642643&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T18:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>16/12/2026</pubDate>
-	<description>ESTAR richiesta preventivo 524F-26 fornitura LACOSAMIDE 56 CPR RIV 200 MG&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ESTAR richiesta preventivo 524F-26 fornitura LACOSAMIDE 56 CPR RIV 200 MG]]>  </afs:Oggetto>
+	<pubDate>21/12/2026</pubDate>
+	<description>PROCEDURA NEGOZIATA WAINZUA&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[PROCEDURA NEGOZIATA WAINZUA]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[Regione Toscana ]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Regione Toscana ]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.900,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE51C1E3C4]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[716.585,80]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T18:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Richiesta Preventivo]]></afs:TipoProcedura>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[638634]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[642643]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -34,89 +34,17 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ESTAR richiesta preventivo 524F-26 fornitura LACOSAMIDE 56 CPR RIV 200 MG]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[PROCEDURA NEGOZIATA WAINZUA]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:51:19]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T15:11:43]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:51:19]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T15:11:43]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=641972&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T11:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>18/12/2026</pubDate>
-	<description>Richiesta preventivo n. 529F/26 fornitura di LAXIDO oppure MOLAXOLE oppure MOVICOL*OS POLV 20BUST 13,8G&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta preventivo n. 529F/26 fornitura di LAXIDO oppure MOLAXOLE oppure MOVICOL*OS POLV 20BUST 13,8G]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.900,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T11:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE64A30A7E]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Richiesta Preventivo]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[641972]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Richiesta preventivo n. 529F/26 Affidamento diretto ai sensi dell'art. 50 comma 1 lett. b) del D.Lgs 36/2023]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T14:43:36]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T14:43:36]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=639078&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>18/12/2026</pubDate>
-	<description>ESTAR richiesta preventivo 526 F-26 OLANZAPINA&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ESTAR richiesta preventivo 526 F-26 OLANZAPINA]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.899,99]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE64EDE71E]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Richiesta Preventivo]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[639078]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ESTAR richiesta preventivo 526 F-26 OLANZAPINA]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T15:29:13]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33690000-3 - Medicinali vari]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T15:29:13]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=641958&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T18:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=641958&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T18:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>18/12/2026</pubDate>
 	<description>Rich. Preventivo 118/CO BIS AROMA VANIGLIA POLV 100 per preparazioni galiniche ad uso FARMACEUTICO
@@ -140,7 +68,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -184,7 +112,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T13:20:35]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T09:44:42]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[33680000-0 - Articoli di farmacia]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T14:24:35]]></afs:DtPubblicazioneTecnical>
@@ -194,7 +122,7 @@
 	<category>Bando</category>
 	<pubDate>18/11/2026</pubDate>
 	<description>Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l&#39;affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA&#39; MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) &lt;strong&gt;Scadenza : 13/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l'affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA' MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) ]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_623946_MOD_OffertaINPUT%26TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=623946" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura aperta finalizzata alla stipula di un accordo quadro con un unico operatore per l'affidamento del servizio di SCREENING MAMMOGRAFICO CON UNITA' MOBILE da destinare alle Aziende Sanitarie della Regione Toscana (CUI 2026-014-0002) ]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_623946_MOD_OffertaINPUT%26TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=623946" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -266,7 +194,7 @@
 	<category>Bando</category>
 	<pubDate>21/10/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; PROCEDURA APERTA AI SENSI DELL&#39;ART. 71 DEL D.LGS. 36/2023 PER L&#39;AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007&lt;strong&gt;Scadenza : 20/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_565202_MOD_OffertaINPUT%26TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=565202" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO IN CONVENZIONE DEI SERVIZI POSTALI PER LE ESIGENZE DELLE AA.SS. DELLA REGIONE TOSCANA - CUI 2024-011-0007]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServiziStandardPrezzo_2_565202_MOD_OffertaINPUT%26TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=565202" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -338,7 +266,7 @@
 	<category>Bando</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS&quot;&lt;strong&gt;Scadenza : 29/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS"]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=635671" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS"]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=635671" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
@@ -374,4 +302,67 @@
 	<category>Bando</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)&lt;strong&gt;Scadenza : 29/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_DMStandard_1_635226_MOD_OffertaINPUT%26T
+	<afs:Oggetto><![CDATA[FORNITURA di DM GINECOLOGIA delle AA.SS. della Regione Toscana – N. LOTTI 36 (CUI - 2026-033-0003)]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_DMStandard_1_635226_MOD_OffertaINPUT%26TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=635226" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[12.960.418,22]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-29T18:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[635226]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FORNITURA di DM GINECOLOGIA ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T11:41:28]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33190000-8 - Dispositivi e prodotti medici vari]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T11:41:28]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/bandi?getdettaglio=yes&bando=582706&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-02-08T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>07/09/2026</pubDate>
+	<description>&lt;strong&gt;Procedura Ripristinata - &lt;/strong&gt; PROCEDURA APERTA PER LA FORNITURA IN SERVICE DI SISTEMI ANALITICI PER LE ANATOMIE PATOLOGICHE DELLE AZIENDE SANITARIE DELLA REGIONE TOSCANA  SUDDIVISA IN 5 LOTTI - CUI 2026-031-0010 &lt;strong&gt;Scadenza : 08/02/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Procedura Ripristinata - </strong> PROCEDURA APERTA PER LA FORNITURA IN SERVICE DI SISTEMI ANALITICI PER LE ANATOMIE PATOLOGICHE DELLE AZIENDE SANITARIE DELLA REGIONE TOSCANA  SUDDIVISA IN 5 LOTTI - CUI 2026-031-0010 ]]> <a href="https://www.sanita.start.toscana.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_ServicedilaboratorioDEF_1_582706_MOD_OffertaINPUT%26TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=582706" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[21.634.880,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-02-08T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[582706]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Fornitura in service di Sistemi Analitici  per Anatomia Patologica - 5 lotti]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-11T11:33:21]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[33124110-9 - Sistemi dia

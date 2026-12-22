@@ -210,37 +210,5 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18127286",
-  "title": "APP FIRSTLINE AOU",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.999,99 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-21T22:30:00+00:00",
-  "pubdate": "2026-12-10T13:12:06+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19483226",
-  "title": "Servizio di manutenzione ed assistenza software piattaforma MBIOLIMS e modulo eCRF .",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "ISTITUTO ORTOPEDICO RIZZOLI ",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "17.347,20 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-21T18:00:00+00:00",
-  "pubdate": "2026-12-15T10:18:50+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
  }
 ]

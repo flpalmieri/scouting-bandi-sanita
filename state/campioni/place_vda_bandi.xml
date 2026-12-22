@@ -5,28 +5,28 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>33</afs:totRecord>
+<afs:totRecord>32</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1385426&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T23:59:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1398783&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T14:00:00]]></link>
 	<category>Bando</category>
-	<pubDate>04/12/2026</pubDate>
-	<description>PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. C, DEL D.LGS. 36/2023, PER L’AFFIDAMENTO DEGLI INTERVENTI SULLE RETI IDRICHE ATTE A RISOLVERE CRITICIT&#192; DELLA RETE ACQUEDOTTISTICA COMUNALE – FRAZIONI SABBION, MORON E AMAY - CUP C58B25000050002 &lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. C, DEL D.LGS. 36/2023, PER L’AFFIDAMENTO DEGLI INTERVENTI SULLE RETI IDRICHE ATTE A RISOLVERE CRITICITÀ DELLA RETE ACQUEDOTTISTICA COMUNALE – FRAZIONI SABBION, MORON E AMAY - CUP C58B25000050002 ]]>  </afs:Oggetto>
+	<pubDate>16/12/2026</pubDate>
+	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Lavori di bitumatura strade comunali annualit&#224; 2026 (CUP I27H25001450001).&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Lavori di bitumatura strade comunali annualità 2026 (CUP I27H25001450001).]]>  </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SAINT-VINCENT]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SAINT-VINCENT]]></afs:DenominazioneEnte>
+	<afs:EnteProponente><![CDATA[COMUNE DI AYMAVILLES]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI AYMAVILLES]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[252.480,27]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE2554144B]]></afs:CIG>
+	<afs:a_base_asta><![CDATA[115.650,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T14:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE57551FCA]]></afs:CIG>
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
     <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
 	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1385426]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[1398783]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
@@ -34,124 +34,14 @@
 	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. C, DEL D.LGS. 36/2023, PER L’AFFIDAMENTO DEGLI INTERVENTI SULLE RETI IDRICHE ATTE A RISOLVERE CRITICITÀ DELLA RETE ACQUEDOTTISTICA COMUNALE – FRAZIONI SABBION, MORON E AMAY CUP C58B25000050002]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Lavori di bitumatura strade comunali annualità 2026.]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T11:53:54]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45247130-0 - Lavori di costruzione di acquedotti]]></afs:CPV>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T13:04:54]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233223-8 - Lavori di rifacimento di manto stradale]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T11:22:36]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1365092&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>20/11/2026</pubDate>
-	<description>Procedura aperta per la fornitura di protesi peniena idraulica tri componente e sfintere artificiale per incontinenza grave maschile da assegnare alla S.C. Urologia&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Procedura aperta per la fornitura di protesi peniena idraulica tri componente e sfintere artificiale per incontinenza grave maschile da assegnare alla S.C. Urologia]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_IN_SERVIZI_Importo_totale_2_1365092_MOD_OffertaINPUT%26TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1365092" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[IN.VA. S.P.A.]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[1.092.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1365092]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[AUSL - Protesi peniene]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T12:09:05]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[33184100-4 - Protesi chirurgiche]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T10:26:18]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1396642&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>15/12/2026</pubDate>
-	<description>Richiesta di offerta per il coordinamento della sicurezza in fase di esecuzione e direzione lavori per la ristrutturazione dell’immobile sito in Aosta C.so XXVI Febbraio denominato “Ex Arer”.&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta di offerta per il coordinamento della sicurezza in fase di esecuzione e direzione lavori per la ristrutturazione dell’immobile sito in Aosta C.so XXVI Febbraio denominato “Ex Arer”.]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[108.417,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE49FE4FE9]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1396642]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[DL ARER]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T09:43:24]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[71330000-0 - Vari servizi di ingegneria]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T09:43:24]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1396991&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-22T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>15/12/2026</pubDate>
-	<description>SERVIZIO DI DIGITALIZZAZIONE DELL’ARCHIVIO DELL’UFFICIO COMMERCIO PER IL COMUNE DI SAINT-CHRISTOPHE
-&lt;strong&gt;Scadenza : 22/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[SERVIZIO DI DIGITALIZZAZIONE DELL’ARCHIVIO DELL’UFFICIO COMMERCIO PER IL COMUNE DI SAINT-CHRISTOPHE
-]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1396991" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SAINT-CHRISTOPHE]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SAINT-CHRISTOPHE]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[20.072,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-22T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1396991]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T17:09:59]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[72512000-7 - Servizi di gestione documenti]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T10:37:52]]></afs:DtPubblicazioneTecnical>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T17:00:56]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Avviso ]]></title>
 	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1390136&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00]]></link>
@@ -162,7 +52,7 @@
 &lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;</description>
 	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO DI MANIFESTAZIONE DI INTERESSE PER L’AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE DEL PIANO DI COMUNICAZIONE A SUPPORTO DEGLI INTERVENTI FORMATIVI IN AMBITO SANITARIO, PER IL PERIODO 01/01/2027 - 31/12/2028.
 
-]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1390136" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1390136" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
@@ -188,13 +78,13 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T09:36:04]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T17:29:56]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[79342200-5 - Servizi promozionali]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T09:27:07]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1393997&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:05:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1393997&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:05:00]]></link>
 	<category>Avviso</category>
 	<pubDate>11/12/2026</pubDate>
 	<description>OGGETTO: AVVISO DI INDAGINE DI MERCATO CON CONTESTUALE RICHIESTA DI PREVENTIVO, FINALIZZATA ALL’EVENTUALE AFFIDAMENTO DIRETTO, INERENTE AL SERVIZIO DI MANUTENZIONE DELLE ATTREZZATURE, DEI PRESIDI E DEGLI IMPIANTI ANTINCENDIO PRESSO GLI IMMOBILI GESTITI DAL CENTRO SERVIZI COURMAYEUR SRL.
@@ -206,7 +96,7 @@ L&#39;indagine &#232; finalizzata esclusivamente a conoscere le condizioni del m
 
 Con il presente avviso, Centro Servizi Courmayeur S.r.l. (di seguito anche solo «CSC» o «Società») intende svolgere un'indagine di mercato finalizzata ad acquisire manifestazioni di interesse e preventivi da parte di operatori economici qualificati, interessati all'eventuale affidamento del servizio di manutenzione delle attrezzature, dei presidi e degli impianti antincendio presso gli immobili gestiti dal Centro Servizi Courmayeur srl. 
 L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato di riferimento, individuare operatori economici in possesso di adeguata esperienza e professionalità e acquisire elementi utili per un eventuale successivo affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023, ove ne ricorrano i presupposti.
-]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1393997" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1393997" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[CENTRO SERVIZI COURMAYEUR SRL]]></afs:DenominazioneEnte>
@@ -224,7 +114,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -232,7 +122,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T11:11:02]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T15:49:40]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[50413200-5 - Servizi di riparazione e manutenzione di impianti antincendio]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T15:48:47]]></afs:DtPubblicazioneTecnical>
@@ -242,7 +132,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<category>Avviso</category>
 	<pubDate>02/12/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio di progettazione, predisposizione del materiale didattico e attivit&#224; di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 1&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 1]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382118" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 1]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382118" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:DenominazioneEnte>
@@ -268,7 +158,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T17:55:06]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T14:34:30]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[80500000-9 - Servizi di formazione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T11:28:26]]></afs:DtPubblicazioneTecnical>
@@ -278,7 +168,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<category>Avviso</category>
 	<pubDate>02/12/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio di progettazione, predisposizione del materiale didattico e attivit&#224; di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 2&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 2]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382261" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 2]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382261" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:DenominazioneEnte>
@@ -304,7 +194,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T17:34:11]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T12:03:30]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[80500000-9 - Servizi di formazione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T11:34:08]]></afs:DtPubblicazioneTecnical>
@@ -314,7 +204,7 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<category>Avviso</category>
 	<pubDate>02/12/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Servizio di progettazione, predisposizione del materiale didattico e attivit&#224; di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 3&lt;strong&gt;Scadenza : 23/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 3]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-21%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382280" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 3]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1382280" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[CONSORZIO DEGLI ENTI LOCALI DELLA VALLE D'AOSTA (CELVA)]]></afs:DenominazioneEnte>
@@ -337,4 +227,109 @@ L'indagine è finalizzata esclusivamente a conoscere le condizioni del mercato d
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[Servizio di progettazione, predisposizione del materiale didattico e attività di docenza  per i corsi di formazione del CELVA in materia di sicurezza per l’anno 2027 - LOTTO 3]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bS
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T14:58:29]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[80500000-9 - Servizi di formazione]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-02T11:35:42]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1384057&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-24T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>04/12/2026</pubDate>
+	<description>Avviso esplorativo di indagine di mercato per la fornitura in service di emogasanalizzatori palmari di tipo Full Risk, destinati all&#39;esecuzione di esami di emogasanalisi in abito ospedaliero decentrato (POCT), occorrenti all&#39;azienda USL della Valle d&#39;Aosta.&lt;strong&gt;Scadenza : 24/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Avviso esplorativo di indagine di mercato per la fornitura in service di emogasanalizzatori palmari di tipo Full Risk, destinati all'esecuzione di esami di emogasanalisi in abito ospedaliero decentrato (POCT), occorrenti all'azienda USL della Valle d'Aosta.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1384057" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-24T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1384057]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Emogasanalizzatori palmari POCT]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T10:46:36]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[38434520-7 - Apparecchi per l'analisi del sangue]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T14:09:04]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1391080&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-24T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>10/12/2026</pubDate>
+	<description>Avviso esplorativo di indagine di mercato per l’individuazione degli operatori economici per la fornitura di n. 1 laser oculistico, da assegnare alla S.C. Oculistica dell’Azienda USL Valle d’Aosta.&lt;strong&gt;Scadenza : 24/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Avviso esplorativo di indagine di mercato per l’individuazione degli operatori economici per la fornitura di n. 1 laser oculistico, da assegnare alla S.C. Oculistica dell’Azienda USL Valle d’Aosta.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1391080" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[1,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-24T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1391080]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[LS - IDM Laser]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T16:10:51]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[38636100-3 - Laser]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:12:51]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1397295&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-28T10:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>15/12/2026</pubDate>
+	<description>AVVISO APERTO PRELIMINARE ALL&#39;AFFIDAMENTO DIRETTO, AI SENSI DELL’ARTICOLO 50, COMMA 1, LETTERA B), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI GESTIONE STIPENDI E ADEMPIMENTI CONNESSI DEL COMUNE DI AOSTA&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[AVVISO APERTO PRELIMINARE ALL'AFFIDAMENTO DIRETTO, AI SENSI DELL’ARTICOLO 50, COMMA 1, LETTERA B), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI GESTIONE STIPENDI E ADEMPIMENTI CONNESSI DEL COMUNE DI AOSTA]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-22%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1397295" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[112.500,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-28T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1397295]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	

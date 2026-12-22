@@ -1,4 +1,16 @@
 {
- "totale_dichiarato": 0,
- "voci": []
+ "totale_dichiarato": 1,
+ "voci": [
+  {
+   "ente": "U.O.C. Settore Tecnico - Azienda Ospedaliera Universitaria Policlinico Gaetano Martino di Messina",
+   "tipologia": "Avviso di preinformazione",
+   "titolo": "Servizio di assistenza tecnica e manutenzione del sistema robotico Da Vinci XI HD IS 4000 Dual Console S/N SK1059 e delle relative apparecchiature accessorie, in dotazione al D.A.I. di Chirurgia dell'A.O.U.",
+   "avviso_per": "Servizi",
+   "pubblicazione": "21/12/2026",
+   "scadenza": "21/01/2027",
+   "codice": "A00013",
+   "stato": "In corso",
+   "link": "https://policlinicomessina-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00013"
+  }
+ ]
 }

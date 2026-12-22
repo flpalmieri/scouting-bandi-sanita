@@ -8,6 +8,35 @@
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19484268", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-22T00:00:00+01:00", 
+      "Description": "Procedura aperta per la fornitura di sistemi diagnostici per la determinazione di HPV in prelievi cervico \u2013 vaginali 3", 
+      "Subject": [], 
+      "Title": "Fornitura di sistemi diagnostici per la determinazione di HPV in prelievi cervico \u2013 vaginali 3", 
+      "UID": "107a2e59500948629959a2ff9003ad27", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Procedura aperta per la fornitura di sistemi diagnostici per la determinazione di HPV in prelievi cervico \u2013 vaginali 3", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-21T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19484268", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-15T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Fornitura di sistemi diagnostici per la determinazione di HPV in prelievi cervico \u2013 vaginali 3", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19016312", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-18T00:00:00+01:00", 
@@ -327,18 +356,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18239055", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@18239055", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-06T00:00:00+01:00", 
       "Description": "Procedura aperta per la fornitura di miscele nutrizionali per via enterale e supplementi nutrizionali orali diretti ad ospedali, strutture convenzionate e utenti domiciliati nel territorio della Regione Emilia-Romagna - 4^ edizione", 
       "Subject": [], 
       "Title": "MISCELE NUTRIZIONALI PER VIA ENTERALE E SUPPLEMENTI NUTRIZIONALI ORALI DIRETTI AD OSPEDALI, STRUTTURE CONVENZIONATE E UTENTI DOMICILIATI NEL TERRITORIO DELLA REGIONE EMILIA-ROMAGNA - 4^ EDIZIONE", 
-      "UID": "b40ef067c11b484995c043e47556bf62", 
+      "UID": "67baa6640488423384a6854a0f68de9f", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "inProgress", 
+        "In corso"
       ], 
       "description": "Procedura aperta per la fornitura di miscele nutrizionali per via enterale e supplementi nutrizionali orali diretti ad ospedali, strutture convenzionate e utenti domiciliati nel territorio della Regione Emilia-Romagna - 4^ edizione", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -1086,33 +1115,4 @@
       "Date": "2026-06-30T23:00:00+01:00", 
       "Description": "Procedura aperta per l'acquisizione di una polizza di assicurazione temporanea caso morte (TCM)", 
       "Subject": [], 
-      "Title": "Procedura aperta per l'acquisizione di una polizza di assicurazione temporanea caso morte (TCM)", 
-      "UID": "228125d0d4aa4a8e97c68dad3ef06304", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Procedura aperta per l'acquisizione di una polizza di assicurazione temporanea caso morte (TCM)", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-06-30T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@14380540", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-08-25T14:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Procedura aperta per l'acquisizione di una polizza di assicurazione temporanea caso morte (TCM)", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@14988091", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-07-06T23:00:00+01:00", 
-      "Description": "AFFIDAMENTO DI UN SERVIZIO IN CLOUD PER L\u2019EROGAZIONE, LA GESTIONE E IL MONITORAGGIO DEI SERVIZI DI WELFARE AZIENDALE 2026-2028", 
-      "Subject": [], 
-      "Title": "AFFIDAMENTO DI UN SERVIZIO IN CLOUD PER L\u2019EROGAZIONE, LA GESTIONE E IL MO
+      "Title": "Procedura aperta per l'acquisizione di una

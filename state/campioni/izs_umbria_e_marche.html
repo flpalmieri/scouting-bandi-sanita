@@ -1,150 +1,1052 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <script nonce="IAnOltqucKGOB7RMPiZQWg==">
-      (function(){
-          setTimeout(function(){
-              window.location.reload();
-          }, 5000);
-      }())
-  </script>
-  <link rel="icon" href="data:,">
-  <title>Un momento, per favore…</title>
-  <style nonce="IAnOltqucKGOB7RMPiZQWg==">
-.spinner {
-    -webkit-animation: spin 1s ease-out;
-    animation: spin 1s ease-out;
-}
-@keyframes spin {
-    0% {
-        -webkit-transform: rotate(0deg);
-        -moz-transform: rotate(0deg);
-        -ms-transform: rotate(0deg);
-        -o-transform: rotate(0deg);
-        transform: rotate(0deg);
-    }
-    100% {
-        -webkit-transform: rotate(360deg);
-        -moz-transform: rotate(360deg);
-        -ms-transform: rotate(360deg);
-        -o-transform: rotate(360deg);
-        transform: rotate(360deg);
-    }
-}
-#outer-container {
-    text-align: center;
-}
-#container {
-        display: inline-block;
-        height: 100px;
-    }
-#text {
-    float: left;
-    height: 100px;
-    line-height: 100px;
-    font-size: 3rem;
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    padding: 0 .4em 0 .2em;
-    letter-spacing: 0.06em;
-    color: rgba(38, 122, 72, 0.86);
-}
-@media (min-height: 180px) {
-    #outer-container {
-        margin-top: 0;
-    }
-}
-@media (min-height: 360px) {
-    #outer-container {
-        margin-top: 5%;
-    }
-}
-@media (min-height: 540px) {
-    #outer-container {
-        margin-top: 10%;
-    }
-}
-@media (min-height: 720px) {
-    #outer-container {
-        margin-top: 20%;
-    }
-}
-@media (min-width: 1450px) {
-    .throbber {
-        width: 90px;
-        height: 90px;
-        float: left;
-        padding: 5px 0 5px 5px;
-        opacity: 0.86;
-    }
-    #container {
-        display: inline-block;
-        border: 3px solid rgb(38, 122, 72, 0.86);
-        border-radius: 51px;
-        height: 100px;
-    }
-}
-
-  </style>
-</head>
-<body>
-  <div id="outer-container">
-    <div id="container">
-<div class="throbber">
-    <svg class="spinner" width="90px" height="90px" viewBox="0 0 47 47"
-         version="1.1"
-         xmlns="http://www.w3.org/2000/svg"
-         xmlns:xlink="http://www.w3.org/1999/xlink">
-        <title>Loader</title>
-        <defs>
-            <polygon id="path-1"
-                     points="0 0.375484146 0 15.7255695 15.7013244 15.7255695 15.7013244 0.375484146 0 0.375484146"></polygon>
-        </defs>
-        <g id="Page-1" stroke="none" stroke-width="1" fill="none"
-           fill-rule="evenodd">
-            <g id="Logo" transform="translate(-5.000000, -2.000000)">
-                <g id="Group-2" transform="translate(5.000000, 2.000000)">
-                    <path d="M22.6150244,4.52988293 C23.1538049,3.06256585 23.6031707,1.59582195 24.231939,0.158882927 C25.1902805,2.22459024 25.8190488,4.43989512 26.7768171,6.47579756 C29.1417195,7.40376098 31.7164024,7.7929439 34.1116829,8.69110244 C28.9623171,11.2663585 23.7229634,13.7510537 18.4836098,16.176139 C19.7709512,12.2545049 21.2382683,8.4217122 22.6150244,4.52988293 L22.6150244,4.52988293 Z"
-                          id="Fill-1" fill="#467C45"></path>
-                    <path d="M13.7718598,8.94461585 C16.1424939,7.68077439 18.4500793,6.28968902 20.8207134,5.02527439 C18.9240915,10.8412378 16.7747012,16.5614817 14.8465549,22.3774451 C12.7292622,18.3950549 10.895689,14.2544695 8.9044939,10.2090305 C8.27228659,8.85004268 7.5455061,7.55353049 7.00844512,6.16359146 C9.31545732,6.95342073 11.4648476,8.24935976 13.7718598,8.94461585"
-                          id="Fill-3" fill="#467C45"></path>
-                    <path d="M24.2134256,15.0745049 C29.4602305,12.4969561 34.7379866,9.91940732 40.0157427,7.4031878 C39.1565598,9.61276098 38.1747183,11.7300537 37.2232549,13.9086756 C38.4504134,16.2099561 39.9544134,18.388578 41.0898646,20.7511878 C35.4435598,18.9405415 29.8287793,17.0381878 24.2134256,15.0745049"
-                          id="Fill-5" fill="#467C45"></path>
-                    <g id="Group-9"
-                       transform="translate(0.000000, 11.919659)">
-                        <mask id="mask-2" fill="white">
-                            <use xlink:href="#path-1"></use>
-                        </mask>
-                        <g id="Clip-8"></g>
-                        <path d="M8.34869024,0.375484146 C9.93064146,3.33419146 11.2781659,6.43963049 12.7426171,9.45622805 C13.7387878,11.5362646 14.793422,13.5876427 15.7013244,15.7255695 C10.4579585,13.9091915 5.21401951,12.03435 -0.000114634146,10.0718134 C2.05069024,9.1341061 4.21842195,8.4898622 6.29845854,7.61119146 C6.97193415,5.17980122 7.67521463,2.77706951 8.34869024,0.375484146"
-                              id="Fill-7" fill="#467C45"
-                              mask="url(#mask-2)"></path>
-                    </g>
-                    <path d="M29.1793195,18.0496049 C33.5600634,19.4670561 37.9081366,21.0776659 42.2888805,22.5593122 C43.6742341,23.0745927 45.1558805,23.4609098 46.5085634,24.1372512 C44.2216122,25.039422 41.9025634,25.9100683 39.6477098,26.8110927 C38.8103073,29.4195927 38.2302585,32.1261049 37.3607585,34.7346049 C35.5890878,31.4497634 34.0432463,28.0353854 32.3684415,24.6852024 C31.3052098,22.4945439 30.1456854,20.3044585 29.1793195,18.0496049"
-                          id="Fill-10" fill="#467C45"></path>
-                    <path d="M28.9972232,29.3489207 C29.5789915,27.69475 30.0684793,26.0113476 30.7419549,24.3887012 C31.538089,25.7660305 32.1811866,27.2356402 32.9154183,28.6444939 C34.7220524,32.4709817 36.68115,36.205189 38.4568329,40.0316768 C36.2827963,39.1449817 34.1402841,38.1654329 31.9364427,37.2460671 C29.6403207,38.4709329 27.4662841,39.9405427 25.1094061,41.1035061 C26.3033207,37.1549329 27.7419793,33.2671159 28.9972232,29.3489207"
-                          id="Fill-12" fill="#467C45"></path>
-                    <path d="M4.97133902,25.64555 C9.93385122,27.1873793 14.7737049,29.036428 19.6748878,30.6705378 C20.4148512,30.9170012 21.1542415,31.1944159 21.8328756,31.5337329 C16.5304732,33.9685622 11.3214976,36.6498549 5.95776585,38.99355 C6.82096098,36.8355622 7.89966829,34.7698549 8.7319122,32.581489 C7.68358293,30.1764646 6.11194878,28.01905 4.97133902,25.64555"
-                          id="Fill-14" fill="#467C45"></path>
-                    <path d="M15.4549183,35.8770488 C19.4671134,33.9317073 23.4483573,31.8952317 27.4915037,30.0433171 C26.4110768,33.6542927 25.0222841,37.203939 23.8186256,40.8143415 C23.1090402,42.7275854 22.5530646,44.7033049 21.7511988,46.5855976 C20.7630524,44.4866463 20.0534671,42.2650366 19.1277963,40.1351341 C16.6276256,39.2094634 14.0042232,38.684439 11.4736744,37.9748537 C12.6773329,37.0801341 14.1584061,36.586061 15.4549183,35.8770488"
-                          id="Fill-16" fill="#467C45"></path>
-                </g>
-            </g>
-        </g>
-    </svg>
+n-model-data" type="button"
+                            class="btn btn-primary btn-xs open-data-download-btn" data-bs-toggle="modal"
+                            data-bs-target="#modalOpenData">
+                        <span class="fas fa-save"></span> Scarica Open data
+                    </button>
+                                            
+                        </div>
 </div>
-      <div id="text">
-        Attendi che la tua richiesta venga verificata…
-      </div>
+
+
+            <div class="table-container-588" id="risultati-tabella">
+                <div class="table-responsive"><table class="table table-striped table-hover">
+<thead class="table-dark">
+<tr>
+<th scope="col">Oggetto</th><th scope="col">Data avviso</th></tr>
+</thead>
+<tbody>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1983/indagine-conoscitiva-di-mercato-con-richiesta-di-preventivo-per-la-fornitura-di-indumenti-in-cotone-e-zoccoli-ex-art-50-comma-1-lett-b-del-d-lgs-362023.html" data-id="1983 ">INDAGINE CONOSCITIVA DI MERCATO CON RICHIESTA DI PREVENTIVO PER LA FORNITURA DI INDUMENTI IN COTONE E ZOCCOLI EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023</a></td><td>30/07/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1926/indagine-di-mercato-finalizzata-allavvio-del-procedimento-di-acquisto-di-prodotti-thermo-fisher-scientific-per-la-durata-di-12-mesi-importo-contrattuale-a-valore-euro-21200000.html" data-id="1926 ">INDAGINE DI MERCATO FINALIZZATA ALL’AVVIO DEL PROCEDIMENTO DI ACQUISTO DI PRODOTTI “THERMO FISHER SCIENTIFIC”  PER LA DURATA DI 12 MESI  IMPORTO CONTRATTUALE A VALORE: EURO 212.000,00</a></td><td>30/06/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1882/indagine-conoscitiva-di-mercato-con-richiesta-di-preventivo-per-la-fornitura-di-materie-prime-per-terreni-colturali-ex-art-50-comma-1-lett-b-del-d-lgs-362023.html" data-id="1882 ">INDAGINE CONOSCITIVA DI MERCATO CON RICHIESTA DI PREVENTIVO PER LA FORNITURA DI MATERIE PRIME PER TERRENI COLTURALI EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023</a></td><td>17/06/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1716/indagine-conoscitiva-di-mercato-finalizzata-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-flaconi-tappi-e-ghiere.html" data-id="1716 ">INDAGINE CONOSCITIVA DI MERCATO FINALIZZATA ALL’ESPERIMENTO DI  UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023,  PER LA FORNITURA DI FLACONI, TAPPI E GHIERE</a></td><td>21/04/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1605/indagine-di-mercato-per-lindividuazione-degli-operatori-economici-da-invitare-alla-procedura-negoziata-per-laffidamento-del-servizio-di-trasporto-merci-a-temperatura-controllata.html" data-id="1605 ">Indagine di mercato per l’individuazione degli operatori economici da invitare alla procedura negoziata per l’affidamento del servizio di trasporto merci a temperatura controllata</a></td><td>19/03/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1484/indagine-conoscitiva-di-mercato-finalizzata-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-autoclavi.html" data-id="1484 ">INDAGINE CONOSCITIVA DI MERCATO FINALIZZATA ALL’ESPERIMENTO DI UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, PER LA FORNITURA DI AUTOCLAVI</a></td><td>10/02/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1427/procedura-negoziata-ai-sensi-dellart-76-comma-2-lettera-b-punto-2-del-decreto-legislativo-31032023-n-36-per-la-fornitura-di-uno-spettrometro-di-massa-ad-alta-risoluzione-orbitrap-exploris-120.html" data-id="1427 ">PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76 COMMA 2 LETTERA B) PUNTO 2 DEL DECRETO LEGISLATIVO 31/03/2023, n. 36 PER LA FORNITURA DI UNO SPETTROMETRO DI MASSA AD ALTA RISOLUZIONE ORBITRAP EXPLORIS 120</a></td><td>23/12/2025</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1460/indagine-conoscitiva-di-mercato-finalizzata-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-reagenti-chimici.html" data-id="1460 ">INDAGINE CONOSCITIVA DI MERCATO FINALIZZATA ALL’ESPERIMENTO DI UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, PER LA FORNITURA DI REAGENTI CHIMICI</a></td><td>03/02/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1454/procedura-negoziata-ai-sensi-dellart-76-comma-2-lettera-b-punto-2-del-decreto-legislativo-31032023-n-36-per-laffidamento-del-servizio-di-manutenzione-full-risk-di-n-3-apparecchiature-scientifiche-della-ditta-ab-sciex-srl.html" data-id="1454 ">PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76 COMMA 2 LETTERA B) PUNTO 2 DEL DECRETO LEGISLATIVO 31/03/2023, n. 36 PER L&#039;AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE FULL RISK DI N. 3 APPARECCHIATURE SCIENTIFICHE DELLA DITTA AB SCIEX S.R.L.</a></td><td>20/01/2026</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/48/consultazione-esplorativa-di-mercato-finalizzata-alla-verifica-dellesistenza-di-prodotti-equivalenti-kit-diagnostici.html" data-id="48 ">CONSULTAZIONE ESPLORATIVA DI MERCATO FINALIZZATA ALLA VERIFICA DELL’ESISTENZA DI PRODOTTI EQUIVALENTI - KIT DIAGNOSTICI</a></td><td>26/03/2024</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/44/consultazione-esplorativa-di-mercato-finalizzata-alla-verifica-dellesistenza-di-prodotti-equivalenti-piastre-plastica-ottica-e-film-adesivi.html" data-id="44 ">CONSULTAZIONE ESPLORATIVA DI MERCATO FINALIZZATA ALLA VERIFICA DELL’ESISTENZA DI PRODOTTI EQUIVALENTI - PIASTRE PLASTICA OTTICA E FILM ADESIVI</a></td><td>20/03/2024</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/43/consultazione-esplorativa-di-mercato-finalizzata-alla-verifica-dellesistenza-di-prodotti-equivalenti-piastre-mic.html" data-id="43 ">CONSULTAZIONE ESPLORATIVA DI MERCATO FINALIZZATA ALLA VERIFICA DELL’ESISTENZA DI PRODOTTI EQUIVALENTI - PIASTRE MIC</a></td><td>20/03/2024</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/49/avviso-volontario-per-la-trasparenza-preventiva-ex-art-86-dlgs-362023-relativo-alla-fornitura-di-un-sequenziatore-sanger-automatico.html" data-id="49 ">AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA EX ART. 86 D.LGS 36/2023 RELATIVO ALLA FORNITURA DI UN SEQUENZIATORE SANGER AUTOMATICO</a></td><td>27/03/2024</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1224/avviso-di-indagine-di-mercato-finalizzato-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-ghiaccio-secco-per-le-esigenze-delle-sedi-dellistituto.html" data-id="1224 ">AVVISO DI INDAGINE DI MERCATO FINALIZZATO ALL’ESPERIMENTO DI UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023,  PER LA FORNITURA DI GHIACCIO SECCO PER LE ESIGENZE DELLE SEDI DELL’ISTITUTO</a></td><td>23/10/2025</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1125/avviso-di-indagine-di-mercato-finalizzato-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-kit-di-purificazione-per-le-esigenze-dellistituto.html" data-id="1125 ">AVVISO DI INDAGINE DI MERCATO FINALIZZATO ALL’ESPERIMENTO DI UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, PER LA FORNITURA DI “KIT DI PURIFICAZIONE” PER LE ESIGENZE DELL’ISTITUTO</a></td><td>25/08/2025</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1085/presa-datto-della-indagine-di-mercato-relativa-alla-fornitura-di-gas-tecnici-in-bombole-per-le-esigenze-delle-varie-sedi-dellistituto.html" data-id="1085 ">presa d’atto della “Indagine di mercato” relativa alla fornitura di gas tecnici in bombole per le esigenze delle varie sedi dell’istituto.</a></td><td>20/06/2025</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1033/avviso-volontario-per-la-trasparenza-preventiva-relativo-alla-procedura-negoziata-senza-previa-pubblicazione-del-bando-di-gara-ai-sensi-dellart-76-comma-2-lettera-b-del-d-lgs-362023-e-ssmmii-per-la-fornitura-di-reagenti-e-prodotti-vari-ditta-life-technologies-italia.html" data-id="1033 ">AVVISO VOLONTARIO PER LA TRASPARENZA PREVENTIVA RELATIVO ALLA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DEL BANDO DI GARA, AI SENSI DELL’ART. 76, COMMA 2, LETTERA B) DEL D. LGS. 36/2023 E SS.MM.II., PER LA FORNITURA DI REAGENTI E PRODOTTI VARI DITTA LIFE TECHNOLOGIES ITALIA</a></td><td>04/07/2025</td></tr>
+<tr scope="row">
+<td><a href="https://trasparenza.izsum.it/page/588/details/1009/avviso-di-indagine-di-mercato-finalizzato-allesperimento-di-una-procedura-ex-art-50-comma-1-lett-b-del-d-lgs-362023-per-la-fornitura-di-gas-tecnici-in-bombola-per-le-esigenze-delle-sedi-dellistituto.html" data-id="1009 ">AVVISO DI INDAGINE DI MERCATO FINALIZZATO ALL’ESPERIMENTO DI UNA PROCEDURA, EX ART. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, PER LA FORNITURA DI GAS TECNICI IN BOMBOLA PER LE ESIGENZE DELLE SEDI DELL’ISTITUTO</a></td><td>20/06/2025</td></tr>
+</tbody>
+</table></div>            </div>
+
+        
+                            <div id="risultati-paginazione">
+                    <nav class="mt-2">
+
+        <div class="mb-5 stile-pagination">
+            <div>
+                <ul class="pagination" >
+
+                                            <li class="page-item">
+                            <a class="page-link" href="https://trasparenza.izsum.it/page/588/avvisi.html?p=1" rel="prev"
+                               aria-label="Prima pagina">&lsaquo;&lsaquo;</a>
+                        </li>
+                    
+                    
+                                                    <li class="page-item">
+                                <a class="page-link" href="#!">
+                                                                            &lsaquo;
+                                                                    </a>
+                            </li>
+                                                
+                                                    <li class="page-item active" aria-current="page">
+                                <span class="page-link">1</span>
+                            </li>
+                                                
+                                                    <li class="page-item">
+                                <a class="page-link" href="#!">
+                                                                            &rsaquo;
+                                                                    </a>
+                            </li>
+                                                
+                                            <li class="page-item">
+                            <a class="page-link" href="https://trasparenza.izsum.it/page/588/avvisi.html?p=1" rel="next"
+                               aria-label="Ultima pagina">&rsaquo;&rsaquo;
+                            </a>
+                        </li>
+                    
+                </ul>
+            </div>
+
+            <div>
+                Pagina <strong>1</strong> di <strong>1</strong>
+                &nbsp; - &nbsp;
+                Totale records <strong>18</strong>
+            </div>
+
+        </div>
+
+    </nav>
+            </div>
+        
+                    <p class="data-creazione mt-5" style="font-size: 14px;">
+                <span class="icona far fa-clock"></span>
+                <strong>
+                                                                                            Contenuto creato il 09/02/2024 -                                                 Aggiornato il 22/12/2026                                    </strong>
+            </p>
+            </div>
+</section>
+
+
+<style>
+    /* Overlay di caricamento della sola area risultati. Usa il progress-spinner di
+       Bootstrap Italia, il cui CSS e' gia' incluso nel tema. */
+    .patos-loading-overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 5;
+        display: none;
+        background: rgba(255, 255, 255, .72);
+    }
+
+    .patos-loading-overlay[data-visible="1"] { display: block; }
+
+    /* sticky con un offset piccolo: quando l'area risultati inizia sotto il bordo alto
+       della finestra il cerchio sta in cima all'area (il caso della submit dei filtri,
+       con la pagina in cima); quando invece l'area e' piu' alta della finestra e si e'
+       scrollati dentro - il caso del click sulla paginazione, che sta in fondo - resta
+       agganciato in alto e quindi sempre visibile. L'offset scavalca l'header sticky. */
+    .patos-loading-overlay .patos-loading-box {
+        position: sticky;
+        top: 4rem;
+        display: flex;
+        justify-content: center;
+        padding-top: 1rem;
+    }
+
+    /* senza questo il contenitore flex comprime il cerchio, che ha larghezza fissa */
+    .patos-loading-overlay .progress-spinner { flex: 0 0 auto; }
+
+    @media (prefers-reduced-motion: reduce) {
+        .patos-loading-overlay .progress-spinner { animation: none; }
+    }
+</style>
+
+<style>
+    #risultati-ricerca { position: relative; }
+
+    /* Margine usato da scrollIntoView al cambio pagina: senza, l'inizio della tabella
+       finirebbe sotto l'header compatto, che e' position: fixed (stesso valore di .anchor). */
+    #risultati-tabella { scroll-margin-top: 4rem; }
+</style>
+<script>
+(function () {
+
+    var results = document.getElementById('risultati-ricerca');
+
+    // Senza fetch/history/closest non si intercetta nulla: i link continuano a funzionare da soli.
+    if (!results || !window.fetch || !window.history || !window.history.pushState || !Element.prototype.closest) {
+        return;
+    }
+
+    var live = document.createElement('div');
+    live.className = 'visually-hidden';
+    live.setAttribute('aria-live', 'polite');
+    results.appendChild(live);
+
+    // Overlay di caricamento: fuori da #risultati-tabella, che viene riscritto via innerHTML.
+    // aria-hidden perche' lo stato di caricamento e' gia' comunicato da aria-busy sulla
+    // tabella e dal messaggio nella live region qui sopra.
+    var overlay = document.createElement('div');
+    overlay.className = 'patos-loading-overlay';
+    overlay.setAttribute('aria-hidden', 'true');
+    overlay.innerHTML = '<div class="patos-loading-box">'
+        + '<div class="progress-spinner progress-spinner-active size-sm"></div>'
+        + '</div>';
+    results.appendChild(overlay);
+
+    // Ritardo prima di mostrare lo spinner: su risposte veloci un lampo di overlay
+    // si nota piu' dell'attesa che dovrebbe segnalare.
+    var SPINNER_DELAY = 180;
+    var spinnerTimer = null;
+    var inFlight = false;
+
+    function spinnerOn() {
+        spinnerTimer = window.setTimeout(function () {
+            overlay.setAttribute('data-visible', '1');
+        }, SPINNER_DELAY);
+    }
+
+    function spinnerOff() {
+        window.clearTimeout(spinnerTimer);
+        overlay.removeAttribute('data-visible');
+    }
+
+    /**
+     * Carica via AJAX il frammento tabella + paginazione indicato da url.
+     *
+     * @param {string}  url           url della pagina da caricare
+     * @param {boolean} push          se true aggiunge la url alla history del browser
+     * @param {boolean} scrollToTable se true riporta la vista all'inizio della tabella:
+     *                                serve al click sulla paginazione, che sta in fondo
+     */
+    function load(url, push, scrollToTable) {
+
+        var table = document.getElementById('risultati-tabella');
+        var pager = document.getElementById('risultati-paginazione');
+
+        if (!table || !pager) {
+            window.location.href = url;
+            return;
+        }
+
+        // Una richiesta alla volta: senza questa guardia due click ravvicinati sulla
+        // paginazione lanciano due fetch, e vince quella che risponde per ultima.
+        if (inFlight) {
+            return;
+        }
+        inFlight = true;
+
+        table.setAttribute('aria-busy', 'true');
+        pager.setAttribute('aria-busy', 'true');
+        spinnerOn();
+        live.textContent = 'Caricamento dei risultati in corso';
+
+        fetch(url, {
+            headers: {'X-Requested-With': 'XMLHttpRequest', 'X-Patos-Fragment': '1'},
+            credentials: 'same-origin'
+        }).then(function (response) {
+
+            if (!response.ok) {
+                throw new Error(response.status);
+            }
+
+            return response.json();
+
+        }).then(function (fragment) {
+
+            if (!fragment || !fragment.table) {
+                throw new Error('frammento vuoto');
+            }
+
+            table.innerHTML = fragment.table;
+            pager.innerHTML = fragment.pagination || '';
+            table.removeAttribute('aria-busy');
+            pager.removeAttribute('aria-busy');
+            spinnerOff();
+            inFlight = false;
+
+            if (push) {
+                window.history.pushState({patosPage: fragment.current_page}, '', url);
+            }
+
+            // Lo stato opzionale dei pannelli filtri viene comunicato solo dopo una risposta riuscita.
+            if (fragment.search_filters) {
+                results.dispatchEvent(new CustomEvent('patos:search-filters-applied', {
+                    detail: fragment.search_filters
+                }));
+            }
+
+            live.textContent = 'Pagina ' + fragment.current_page + ' di ' + fragment.last_page;
+
+            results.setAttribute('tabindex', '-1');
+
+            // focus() da solo scorre solo il minimo indispensabile per rendere visibile la
+            // sezione: se e' piu' alta della finestra resta a meta' o si sposta di pochi pixel.
+            // Al cambio pagina il focus non deve scorrere e la posizione la decide scrollIntoView.
+            if (scrollToTable) {
+                results.focus({preventScroll: true});
+                table.scrollIntoView({block: 'start'});
+            } else {
+                results.focus();
+            }
+
+        }).catch(function () {
+
+            // Qualunque problema (rete, 500, JSON inatteso): navigazione normale, l'utente non resta bloccato.
+            // Lo spinner resta acceso fino al cambio pagina: spegnerlo mostrerebbe la tabella
+            // vecchia come se il caricamento fosse finito bene.
+            inFlight = false;
+            window.location.href = url;
+
+        });
+    }
+
+    results.addEventListener('click', function (event) {
+
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+            return;
+        }
+
+        var link = event.target.closest('#risultati-paginazione a.page-link');
+
+        if (!link || !link.getAttribute('href') || link.getAttribute('href') === '#!') {
+            return;
+        }
+
+        event.preventDefault();
+        load(link.href, true, true);
+    });
+
+    // Submit dei filtri: il form e' method="get" con action sulla pagina corrente, quindi la
+    // url che il browser costruirebbe da se' e' esattamente quella da chiedere come frammento.
+    // La sezione filtri non viene sostituita: i valori che l'utente ha appena scelto sono gia'
+    // nel DOM e sono gli stessi che il server rimanderebbe, e non toccarla evita di perdere
+    // focus e posizione di scroll.
+    var filterForms = document.querySelectorAll('section[id^="ricerca"] form');
+
+    Array.prototype.forEach.call(filterForms, function (form) {
+
+        // Un form POST non e' traducibile in una url: lo si lascia alla submit normale.
+        if ((form.getAttribute('method') || '').toLowerCase() !== 'get') {
+            return;
+        }
+
+        // Il frammento aggiorna solo tabella e paginazione. Con Open Data serve il render completo
+        // per riallineare anche pulsante, intervalli e parametri del download ai filtri applicati.
+        if (results.querySelector('.open-data-download-btn')) {
+            return;
+        }
+
+        form.addEventListener('submit', function (event) {
+
+            // Senza URLSearchParams/FormData non si costruisce la query: submit normale.
+            if (!window.URLSearchParams || !window.FormData) {
+                return;
+            }
+
+            var action = form.getAttribute('action') || window.location.href.split('?')[0];
+            var query = new URLSearchParams(new FormData(form)).toString();
+
+            event.preventDefault();
+            load(action + (query ? '?' + query : ''), true);
+        });
+    });
+
+    window.addEventListener('popstate', function () {
+        load(window.location.href, false);
+    });
+
+})();
+</script>
+
+
+
+<div class="container my-5 menu-same-level">
+    <h3 class="h4 fw-bold mt-4 mb-3">Esplora le sottosezioni di <span class="explorePage">Bandi di gara e contratti</span></h3>
+    <ul class="cards-correlate mb-4">
+                                                                                                    <li class="cards-correlate-item">
+                        <a href="https://trasparenza.izsum.it/page/580/atti-e-documenti-di-carattere-generale-riferiti-a-tutte-le-procedure.html">
+                            <h4>Atti e documenti di carattere generale riferiti a tutte le procedure</h4>
+                        </a>
+                    </li>
+                                                                                                                                            <li class="cards-correlate-item">
+                        <a href="https://trasparenza.izsum.it/page/113/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture.html">
+                            <h4>Atti relativi alla programmazione di lavori, opere, servizi e forniture</h4>
+                        </a>
+                    </li>
+                                                                                                                        <li class="cards-correlate-item current">
+                        <a href="https://trasparenza.izsum.it/page/588/avvisi.html">
+                            <h4>Avvisi</h4>
+                        </a>
+                    </li>
+                                                                                                                        <li class="cards-correlate-item">
+                        <a href="https://trasparenza.izsum.it/page/603/varianti-in-corso-dopera.html">
+                            <h4>Varianti in corso d&#039;opera</h4>
+                        </a>
+                    </li>
+                                                                                                                                            <li class="cards-correlate-item">
+                        <a href="https://trasparenza.izsum.it/page/581/procedure-fino-al-31122023.html">
+                            <h4>Procedure fino al 31/12/2023</h4>
+                        </a>
+                    </li>
+                                                                                                                                                                                </ul>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    if(window.location.href.includes("/details/")){
+        let breadCr = document.getElementsByClassName('breadcrumb-item');
+        let newPageName = breadCr[breadCr.length-2].innerText;
+        newPageName = newPageName.substring(0, newPageName.length - 2);
+        document.querySelector(".explorePage").innerText = newPageName
+    }
+})
+</script>
+
+
+</div>
+
+
+<section id="c-a-r">
+    <div class="container">
+        
+<div class="mb-3">
+    <p>Non hai trovato i documenti o le informazioni oggetto di pubblicazione obbligatoria?</p>
+    <a href="https://trasparenza.izsum.it/page/175/accesso-civico.html" class="btn btn-primary">
+        <span class="far fa-comment"></span> Richiedile ora
+    </a>
+</div>
     </div>
-  </div>
-  <div id="av16emi2kyxu"></div>
-  <script nonce="IAnOltqucKGOB7RMPiZQWg==">
-var a0c=a0X;(function(F,k){var a0z={F:0x136,k:0x123,v:0x128,X:0x12b},P=a0X,v=F();while(!![]){try{var X=-parseInt(P(0x139))/0x1*(parseInt(P(a0z.F))/0x2)+-parseInt(P(0x11b))/0x3+-parseInt(P(0x12d))/0x4*(-parseInt(P(0x14e))/0x5)+parseInt(P(a0z.k))/0x6+parseInt(P(0x12f))/0x7*(-parseInt(P(0x120))/0x8)+-parseInt(P(0x132))/0x9*(parseInt(P(a0z.v))/0xa)+parseInt(P(0x150))/0xb*(parseInt(P(a0z.X))/0xc);if(X===k)break;else v['push'](v['shift']());}catch(l){v['push'](v['shift']());}}}(a0v,0x94bd3));function a0X(F,k){var v=a0v();return a0X=function(X,l){X=X-0x116;var E=v[X];return E;},a0X(F,k);}var a0l=window[a0c(0x134)],a0E={'webdriverCheck':function(){var a0w={F:0x142},H=a0c;return H(0x142)in window||!!a0l[H(a0w.F)];},'userAgentCheck':function(){var a0L={F:0x125},M=a0c;return/headless|bytespider/i[M(a0L.F)](a0l[M(0x117)]);},'appVersionCheck':function(){var a0A={F:0x125},R=a0c;return/headless/i[R(a0A.F)](a0l[R(0x133)]);},'pluginArraySpoofing':function(){var a0q={F:0x143,k:0x116,v:0x122,X:0x140},m=a0c;let F=PluginArray[m(a0q.F)]===a0l[m(0x122)][m(a0q.k)];if(a0l[m(a0q.v)][m(a0q.X)]>0x0)F&=Plugin[m(0x143)]===a0l[m(0x122)][0x0][m(a0q.k)];return!F;},'mimeTypeArraySpoofing':function(){var a0f={F:0x143,k:0x116},N=a0c;let F=MimeTypeArray[N(a0f.F)]===a0l['mimeTypes'][N(a0f.k)];if(a0l[N(0x129)][N(0x140)]>0x0)F&=MimeType['prototype']===a0l[N(0x129)][0x0]['__proto__'];return!F;},'noLanguage':function(){var h=a0c;return!a0l['language']||a0l['languages'][h(0x140)]===0x0;},'zeroOuterDimensions':function(){var a0t={F:0x151,k:0x137},S=a0c;return window[S(a0t.F)+'t']===0x0&&window[S(a0t.k)]===0x0;}},a0W=function(v,X){var a0K={F:0x146,k:0x147,v:0x141,X:0x14a},a0V={F:0x135,k:0x12c},u=a0c,l=(function(){var W=!![];return function(g,i){var a0r={F:0x138},Y=W?function(){var J=a0X;if(i){var O=i[J(a0r.F)](g,arguments);return i=null,O;}}:function(){};return W=![],Y;};}()),E=l(this,function(){var a=a0X;return E[a(0x12a)]()[a(a0V.F)](a(a0V.k)+'+$')['toString']()[a(0x127)+'r'](E)[a(0x135)]('(((.+)+)+)'+'+$');});E(),window['addEventLi'+u(0x147)]?window[u(a0K.F)]['addEventLi'+u(a0K.k)](u(a0K.v)+u(a0K.X),v,X):window['document']['attachEven'+'t']('onreadysta'+u(0x13e),v);};function a0v(){var I=['send','22sGzcvd','outerHeigh','form','ent','__proto__','userAgent','type','value','entries','2714757EBYPQW','createElem','ById','cttl','appendChil','40iZhOVZ','a6105c0a61','plugins','5981784LginKt','ne;','test','hidden','constructo','653930jjaNjE','mimeTypes','toString','10823124aCMrFY','(((.+)+)+)','4cdKwjH','d49030b349','132265nBrCLJ','7fa3b767c4','forEach','63uFAERI','appVersion','navigator','search','2LvqbRV','outerWidth','apply','1096897QVwBLQ','style','submit','GET','name','techange','60b54a2be4','length','DOMContent','webdriver','prototype','display:no','action','document','stener','filter','1b41b08f12','Loaded','input','open','append','1812295mhPIGg'];a0v=function(){return I;};return a0v();}a0W(function(){var a0s={F:0x11c,k:0x153,v:0x146,X:0x14b,l:0x140,E:0x149,W:0x14d,g:0x14d,i:0x11e,Y:0x131,O:0x14c,T:0x13c,U:0x144,p:0x145,C:0x118,b:0x119,n:0x130,y:0x13f,x:0x118,D:0x126,G:0x13d,c:0x126,z:0x11f,w:0x11f,L:0x13b};setTimeout(function(){var j=a0X,F=window['document']['getElement'+j(0x11d)]('av16emi2kyxu'),k=+((+!+[]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+[])+(+!+[])+(+!+[]+!![]+!![]+!![]+[])+(+![])+(+!+[]+!![]+[])+(+!+[])),v=window[j(0x146)][j(a0s.F)+j(a0s.k)](j(0x152)),X=window[j(0x146)][j(a0s.F)+j(0x153)](j(0x14b)),l=window[j(a0s.v)][j(0x11c)+j(a0s.k)](j(a0s.X)),E=window[j(0x146)][j(0x11c)+'ent'](j(a0s.X)),W=window[j(0x146)]['createElem'+'ent']('input'),g=window['document'][j(0x11c)+'ent'](j(0x14b)),i=+((+!+[]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![]+!![]+!![]+!![])),Y='wsidchk',O='pdata',T='http%3A%2F%2Ftrasparenza.izsum.it%2Fpage%2F588%2Favvisi.html',U='/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f',p='failedChecks',C=Object[j(0x11a)](a0E)['map'](([x,D])=>{try{return D()?x:null;}catch(G){return null;}})[j(0x148)](x=>x!==null),b=C[j(a0s.l)]>0x0;if(b){var n=new URLSearchParams();n['append']('id',j(0x121)+j(a0s.E)+'0950635027'+'9e'),n[j(a0s.W)]('ts','1797857060'),n[j(a0s.W)](Y,k+i),n['append'](O,T),n[j(a0s.g)](j(a0s.i),'0'),C[j(a0s.Y)](x=>n[j(0x14d)](p,x));var y=new XMLHttpRequest();y[j(a0s.O)](j(a0s.T),U+'?'+n[j(0x12a)]()),y[j(0x14f)](null);}else v['id']='av16emi2kyxu',v[j(0x13a)]=j(a0s.U)+j(0x124),v['method']=j(0x13c),v[j(a0s.p)]=U,X['id']='c6s9c6q5gte1',X[j(0x13d)]=Y,X[j(0x119)]=k+i,X[j(a0s.C)]=j(0x126),E['name']='id',E[j(a0s.b)]=j(a0s.n)+j(a0s.y)+j(0x12e)+'c7',E[j(a0s.x)]=j(0x126),W['name']='ts',W[j(a0s.b)]='1797857060',W['type']=j(a0s.D),l['id']='xnb2ota701ap',l[j(a0s.G)]=O,l['value']=T,l[j(0x118)]='hidden',g[j(0x13d)]=j(0x11e),g[j(a0s.b)]='0',g[j(a0s.x)]=j(a0s.c),v[j(0x11f)+'d'](X),v[j(0x11f)+'d'](l),v[j(a0s.z)+'d'](E),v[j(0x11f)+'d'](W),v[j(a0s.w)+'d'](g),F[j(a0s.w)+'d'](v),v[j(a0s.L)]();},0x3e8);},![]);
-  </script>
+</section>
+
+
+<nav id="banner-cards" aria-label="Accesso rapido">
+    <div class="container">
+        <div class="wrapper">
+                            <div class="box" id="card-box-uffici">
+                    <div class="wrapper-contenuto">
+                        <div class="titolo">
+                            <span class="icona fas fa-building"></span>
+                            <h3><a href="https://trasparenza.izsum.it/page/40/articolazione-degli-uffici.html" title="Vai alla pagina Articolazione degli uffici">Settori e servizi</a></h3>
+                        </div>
+                        <div class="contenuto">Strutture organizzative dell'ente</div>
+                    </div>
+                    <a href="https://trasparenza.izsum.it/page/40/articolazione-degli-uffici.html" class="pulsante-freccia" aria-label="Vai alla pagina Articolazione degli uffici">Vai alla pagina</a>
+                </div>
+                <div class="box" id="card-box-contattaci">
+                    <div class="wrapper-contenuto">
+                        <div class="titolo">
+                            <span class="icona fas fa-phone-alt"></span>
+                            <h3><a href="https://trasparenza.izsum.it/page/43/telefono-e-posta-elettronica.html" title="Vai alla pagina di contatto">Contattaci</a></h3>
+                        </div>
+                        <div class="contenuto">Tutti i recapiti degli uffici</div>
+                    </div>
+                    <a href="https://trasparenza.izsum.it/page/43/telefono-e-posta-elettronica.html" class="pulsante-freccia" aria-label="Vai alla pagina di contatto">Vai alla pagina</a>
+                </div>
+                        <div class="box" id="card-box-acc-civico">
+                <div class="wrapper-contenuto">
+                    <div class="titolo">
+                        <span class="icona fas fa-info-circle"></span>
+                        <h3><a href="https://trasparenza.izsum.it/page/175/accesso-civico.html" title="Vai alla pagina Accesso civico">Accesso civico</a></h3>
+                    </div>
+                    <div class="contenuto">Informazioni sull’accesso civico</div>
+                </div>
+                <a href="https://trasparenza.izsum.it/page/175/accesso-civico.html" class="pulsante-freccia" aria-label="Vai alla pagina Accesso civico">Vai alla pagina</a>
+            </div>
+
+            <!-- La card dell'albo pretorio la mostro solo se è presente il link dell'albo nelle informazioni dell'ente -->
+                            <div class="box" id="card-box-albo">
+                    <div class="wrapper-contenuto">
+                        <div class="titolo">
+                            <span class="icona fas fa-folder-open"></span>
+                            <h3><a href="https://trasparenza.izsum.it/albo" title="Vai alla pagina Albo pretorio">ALbo pretorio</a></h3>
+                        </div>
+                        <div class="contenuto">Atti in pubblicazione</div>
+                    </div>
+                    <a href="https://trasparenza.izsum.it/albo" class="pulsante-freccia" aria-label="Vai alla pagina Albo pretorio">Vai alla pagina</a>
+                </div>
+                    </div>
+    </div>
+</nav>
+
+<nav id="banner-cards-mobile">
+    <div class="container">
+        <div class="swiper slider-cards">
+            <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                        <div class="box" id="card-box-uffici-mob">
+                            <div class="wrapper-contenuto">
+                                <div class="titolo">
+                                    <span class="icona fas fa-building"></span>
+                                    <h3><a href="https://trasparenza.izsum.it/page/40/articolazione-degli-uffici.html" title="Vai alla pagina Articolazione degli uffici">Settori e servizi</a></h3>
+                                </div>
+                                <div class="contenuto">Strutture organizzative dell'ente</div>
+                            </div>
+                            <a href="https://trasparenza.izsum.it/page/40/articolazione-degli-uffici.html" class="pulsante-freccia" aria-label="Vai alla pagina Articolazione degli uffici">Vai alla pagina</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box" id="card-box-contattaci-mob">
+                            <div class="wrapper-contenuto">
+                                <div class="titolo">
+                                    <span class="icona fas fa-phone-alt"></span>
+                                    <h3><a href="https://trasparenza.izsum.it/page/43/telefono-e-posta-elettronica.html" title="Vai alla pagina di contatto">Contattaci</a></h3>
+                                </div>
+                                <div class="contenuto">Tutti i recapiti degli uffici</div>
+                            </div>
+                            <a href="https://trasparenza.izsum.it/page/43/telefono-e-posta-elettronica.html" class="pulsante-freccia" aria-label="Vai alla pagina di contatto">Vai alla pagina</a>
+                        </div>
+                    </div>
+                                <div class="swiper-slide">
+                    <div class="box" id="card-box-acc-civico-mob">
+                        <div class="wrapper-contenuto">
+                            <div class="titolo">
+                                <span class="icona fas fa-info-circle"></span>
+                                <h3><a href="https://trasparenza.izsum.it/page/175/accesso-civico.html" title="Vai alla pagina Accesso civico">Accesso civico</a></h3>
+                            </div>
+                            <div class="contenuto">Informazioni sull’accesso civico</div>
+                        </div>
+                        <a href="https://trasparenza.izsum.it/page/175/accesso-civico.html" class="pulsante-freccia" aria-label="Vai alla pagina Accesso civico">Vai alla pagina</a>
+                    </div>
+                </div>
+                <!-- La card dell'albo pretorio la mostro solo se è presente il link dell'albo nelle informazioni dell'ente -->
+                                    <div class="swiper-slide">
+                        <div class="box" id="card-box-albo-mob">
+                            <div class="wrapper-contenuto">
+                                <div class="titolo">
+                                    <span class="icona fas fa-folder-open"></span>
+                                    <h3><a href="https://trasparenza.izsum.it/albo" title="Vai alla pagina Albo pretorio">ALbo pretorio</a></h3>
+                                </div>
+                                <div class="contenuto">Atti in pubblicazione</div>
+                            </div>
+                            <a href="https://trasparenza.izsum.it/albo" class="pulsante-freccia" aria-label="Vai alla pagina Albo pretorio">Vai alla pagina</a>
+                        </div>
+                    </div>
+                            </div>
+            <div class="swiper-button-next slider-cards-next"></div>
+            <div class="swiper-button-prev slider-cards-prev"></div>
+        </div>
+    </div>
+</nav>
+
+
+    
+        <script src="https://trasparenza.izsum.it/assets/common/tom-select/tom-select.complete.min.js" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/jquery-3.7.1.min.js" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/popper.min.js" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/bootstrap-italia.bundle.min.js?v=2.18.3" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/common/autonumeric/autonumeric.js" language="javascript" type="text/javascript" /></script>
+
+            <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/menubutton.js?v=1792420200" language="javascript" type="text/javascript" /></script>
+    
+    <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/swiper-bundle.min.js" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/frontend/v1/js/script.js" language="javascript" type="text/javascript" /></script>
+    <script src="https://trasparenza.izsum.it/assets/common/download/jquery.fileDownload.js" language="javascript" type="text/javascript" /></script>
+        </main>
+
+    
+
+
+<div class="d-flex justify-content-center site-rating" style="background-color: var(--primary);">
+               <a class="my-3" style="font-size:large; color: #fff;" href="https://trasparenza.izsum.it/page/601/site-rating.html.html"><i class="far fa-star"></i>Valuta questo sito</a>
+              </div>
+<footer>
+    <div class="container">
+        <div class="logo">
+            <img src="https://trasparenza.izsum.it/media/izsum/assets/images/231071537221O__Ologo-izsum.png"alt="Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche ''Togo Rosati''">
+            <h2>Istituto Zooprofilattico Sperimentale dell&#039;Umbria e delle Marche &#039;&#039;Togo Rosati&#039;&#039;</h2>
+        </div>
+
+        <div class="wrapper">
+
+            
+
+                        <div class="colonna">
+                <h3>Contatti</h3>
+                <p>
+                    Istituto Zooprofilattico Sperimentale dell&#039;Umbria e delle Marche &#039;&#039;Togo Rosati&#039;&#039; <br>
+
+                    Via G.Salvemini - 06126 Perugia(PG) <br>
+
+                                            Telefono: 0753431 <br>
+                    
+                                                                        P. IVA:
+                        
+                        00150090546 <br>
+                    
+                                                                
+                                                                        PEC: <a href="mailto:protocollo.izsum@legalmail.it"
+                                    style="word-break: break-word;">
+                                protocollo.izsum@legalmail.it                            </a>
+                            <br>
+                                                                                                                    <span class="email_footer">
+                            EMAIL: <a href="mailto:Trasparenza@izsum.it">
+                                Trasparenza@izsum.it                            </a>
+                            </span>
+                            <br>
+                                                                
+                </p>
+                                            </div>
+
+                        <div class="colonna">
+                <h3>Link utili</h3>
+                <ul>
+                                            <li>
+                            <a href="http://www.izsum.it"
+                               title="Vai al sito istituzionale">
+                                Sito istituzionale
+                            </a>
+                        </li>
+                    
+                    
+                                                                                                        <li>
+                                    <a href="izsum"
+                                       title="Vai alla pagina Privacy">
+                                        Privacy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://trasparenza.izsum.it/page/181/cookie-policy.html"
+                                       title="Vai alla pagina Cookie policy">
+                                        Cookie policy
+                                    </a>
+                                </li>
+                                                    
+                        <li>
+                            <a href="https://trasparenza.izsum.it/page/256/accessibiltà.html" title="Vai alla pagina Accessibilità">
+                                Accessibilità
+                            </a>
+                        </li>
+                    
+                    
+                                    </ul>
+            </div>
+
+            
+                            <div class="colonna">
+                    <img class="logo-it" src="https://trasparenza.izsum.it/assets/frontend/v1/img/logo_lg_it.png"
+                         alt="Il presente sito applica le nuove linee guida di design per i servizi web della PA">
+                </div>
+            
+        </div>
+    </div>
+
+    </footer>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modalRicerca" aria-labelledby="modalRicercaTitle">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="container py-5">
+                <div class="modal-header">
+                    <button data-bs-dismiss="modal" type="button" aria-label="Chiudi ricerca"><i
+                                class="fas fa-arrow-left"></i></button>
+                    <h2 class="modal-title " id="modalRicercaTitle">Cerca</h2>
+                </div>
+                <form action="https://trasparenza.izsum.it/search.html" id="prev_search" name="prev_search" class="prev_search" method="GET" accept-charset="utf-8">
+<input type="hidden" name="sec_token" value="744ded5e3de93bb940f2e4341d011b63d847ed6d" />
+
+                <div class="form-row position-relative mb-4">
+                    <label class="sr-only" for="testo_ricerca">Inserisci il testo da cercare</label>
+                    <input type="text" name="s" value="" id="testo_ricerca" placeholder="Cerca informazioni, persone, servizi" autocomplete="off"  />
+                    <span class="icona-cerca fas fa-search"></span>
+                </div>
+
+                <div class="form-row mb-4">
+                    <div class="form-check">
+                        <input type="checkbox" name="exact_search" value="1" id="exact_search" class="form-check-input"  />
+                        <label class="form-check-label" for="exact_search">
+                            Cerca frase esatta
+                        </label>
+                        <span style="cursor:pointer;"
+                              data-bs-toggle="tooltip"
+                              data-bs-placement="top"
+                              data-bs-container="body"
+                              title="Seleziona questa opzione per cercare esattamente la frase inserita">
+                            <i class="far fa-question-circle fa-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" id="btn_search" class="btn btn-outline-primary">
+                        Cerca
+                    </button>
+                </div>
+                </form>            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    // Conserva solo riferimenti deboli ai campi gestiti qui, per distinguerli dalle istanze degli addon.
+    const frontTomSelectElements = new WeakSet();
+
+    /**
+     * Applica Tom Select ai filtri pubblici, agli intervalli Open data e alle select con ts-select-pat.
+     * Le istanze esistenti e i campi ts-native restano esclusi per preservare le integrazioni dedicate.
+     *
+     * Classi combinabili sulla select:
+     * - ts-no-search: disabilita la ricerca e mostra tutte le opzioni;
+     * - ts-no-clear: esclude i pulsanti di cancellazione;
+     * - ts-clear: abilita la cancellazione anche nelle singole facoltative senza opzione vuota;
+     * - ts-show-selected: mantiene visibili le voci già selezionate nelle multiple;
+     * - ts-close-after-select / ts-keep-open: chiude / mantiene aperta la tendina dopo la scelta
+     *   (se presenti entrambe prevale ts-close-after-select).
+     * L'attributo multiple determina il tipo del campo; required e disabled vengono rispettati.
+     * data-placeholder, data-ts-max-options e data-ts-max-items personalizzano testo e limiti.
+     * Le classi e gli attributi di configurazione vanno impostati prima dell'inizializzazione.
+     * Per modificare successivamente valori e opzioni usare l'API dell'istanza select.tomselect.
+     *
+     * @param {Document|Element|DocumentFragment} root Contenitore da inizializzare; di default il documento.
+     * @return {void}
+     */
+    function initFrontTomSelect(root = document) {
+        if (typeof TomSelect !== 'function') {
+            return;
+        }
+
+        const selector = 'select.ts-select-pat, .public-search-filters select, select.select2-open-data';
+        const selects = Array.from(root.querySelectorAll(selector));
+        if (root.nodeType === 1 && root.matches(selector)) {
+            selects.unshift(root);
+        }
+
+        selects.forEach(function (select) {
+            if (select.tomselect || select.classList.contains('ts-native')
+                || select.classList.contains('select2-hidden-accessible')) {
+                return;
+            }
+
+            const isMultiple = select.multiple;
+            const noSearch = select.classList.contains('ts-no-search');
+            const emptyOption = select.querySelector('option[value=""]');
+            const canClear = !select.classList.contains('ts-no-clear');
+            const canClearSelection = !select.required && (isMultiple || emptyOption !== null
+                || select.classList.contains('ts-clear'));
+            const plugins = {};
+
+            // La x affianca anche il valore delle singole cancellabili; nelle multiple obbligatorie
+            // resta possibile rimuovere le singole voci, come nel controllo nativo.
+            if (canClear && (isMultiple || canClearSelection)) {
+                plugins.remove_button = {title: 'Rimuovi questo elemento'};
+            }
+            if (canClear && canClearSelection) {
+                plugins.clear_button = {
+                    title: isMultiple ? 'Rimuovi tutti gli elementi selezionati' : 'Rimuovi questo elemento'
+                };
+            }
+
+            const settings = {
+                maxItems: isMultiple ? null : 1,
+                // Senza ricerca tutte le voci devono essere raggiungibili, anche oltre le prime 200.
+                maxOptions: noSearch ? null : 200,
+                // L'opzione vuota diventa il placeholder; così il clear emette un solo change.
+                allowEmptyOption: false,
+                placeholder: select.getAttribute('data-placeholder') || select.getAttribute('placeholder')
+                    || (emptyOption ? emptyOption.textContent : '')
+                    || (isMultiple ? 'Seleziona una o più opzioni' : 'Seleziona'),
+                create: false,
+                persist: false,
+                hideSelected: isMultiple && !select.classList.contains('ts-show-selected'),
+                closeAfterSelect: !isMultiple,
+                plugins: plugins,
+                render: {
+                    no_results: function () {
+                        // Il registro corrente distingue una lista vuota da una ricerca senza corrispondenze,
+                        // anche quando le opzioni vengono aggiunte o rimosse dopo l'inizializzazione.
+                        const hasOptions = Object.keys(this.options).some(function (value) {
+                            return value !== '';
+                        });
+                        const message = hasOptions ? 'Nessun risultato' : 'Nessun elemento disponibile';
+                        return '<div class="no-results" role="option" aria-disabled="true">' + message + '</div>';
+                    },
+                    not_loading: function () {
+                        // Senza testo di ricerca Tom Select usa not_loading invece di no_results.
+                        // La riga informativa deve comparire solo se manca qualsiasi opzione reale.
+                        const hasOptions = Object.keys(this.options).some(function (value) {
+                            return value !== '';
+                        });
+                        if (!hasOptions) {
+                            return this.settings.render.no_results.call(this);
+                        }
+                        return null;
+                    }
+                },
+                onInitialize: function () {
+                    // Tom Select sposta il for della label sul controllo generato, ma la select nativa
+                    // resta nel DOM: lo stesso nome accessibile deve identificare entrambi i campi.
+                    const labelledBy = this.focus_node.getAttribute('aria-labelledby');
+                    if (labelledBy) {
+                        this.input.setAttribute('aria-labelledby', labelledBy);
+                    }
+                    // I valori restituiti dal server, compreso 0, non vanno azzerati.
+                    if (noSearch) {
+                        this.control_input.readOnly = true;
+                        this.control_input.setAttribute('inputmode', 'none');
+                    }
+                    updateClearButtonClass(this);
+                },
+                onChange: function () {
+                    updateClearButtonClass(this);
+                },
+                onItemAdd: function () {
+                    this.setTextboxValue('');
+                    this.refreshOptions(false);
+                }
+            };
+
+            if (noSearch) {
+                settings.searchField = [];
+            }
+            if (select.classList.contains('ts-close-after-select')) {
+                settings.closeAfterSelect = true;
+            } else if (select.classList.contains('ts-keep-open')) {
+                settings.closeAfterSelect = false;
+            }
+
+            // I limiti sono numeri interi positivi: attributi errati non devono rendere inutilizzabile il campo.
+            const maxOptions = Number(select.getAttribute('data-ts-max-options'));
+            const maxItems = Number(select.getAttribute('data-ts-max-items'));
+            if (!noSearch && Number.isInteger(maxOptions) && maxOptions > 0) {
+                settings.maxOptions = maxOptions;
+            }
+            if (isMultiple && Number.isInteger(maxItems) && maxItems > 0) {
+                settings.maxItems = maxItems;
+            }
+
+            new TomSelect(select, settings);
+            frontTomSelectElements.add(select);
+        });
+    }
+
+    /**
+     * Mantiene visibile il pulsante di cancellazione solo quando ci sono elementi selezionati.
+     * Condivisa dalle callback di inizializzazione e di modifica delle select pubbliche.
+     *
+     * @param {TomSelect} elem Istanza da aggiornare.
+     * @return {void}
+     */
+    function updateClearButtonClass(elem) {
+        const btn = elem.control.querySelector('.clear-button');
+        if (btn) {
+            btn.classList.toggle('clear-button-os', elem.items.length > 0);
+        }
+    }
+
+    // Autofocus sul campo di ricerca
+    $(document).ready(function () {
+
+        document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+            bootstrap.Tooltip.getOrCreateInstance(el);
+        });
+
+        $('#modalRicercaBtn').on('click', function (e) {
+            e.preventDefault();
+            setTimeout(() => {
+                $('#testo_ricerca').focus();
+            }, "480")
+        });
+        $('#modalRicercaCompactBtn').on('click', function (e) {
+            e.preventDefault();
+            setTimeout(() => {
+                $('#testo_ricerca').focus();
+            }, "480")
+        });
+
+
+        $('.set-active-label input[type=text]').each(function (i) {
+            let input = $(this)[0].id;
+            if (input !== null && input !== undefined) {
+                let fieldValue = $('#' + input).val();
+                if (fieldValue !== null && fieldValue !== undefined && fieldValue !== '') {
+                    $('[for=' + input + ']').attr('class', 'active');
+                }
+            }
+        });
+
+
+        initFrontTomSelect();
+
+        // I frammenti pubblici possono aggiungere campi dopo il ready. Si esaminano solo i nodi aggiunti,
+        // ignorando il markup prodotto da Tom Select per evitare scansioni ricorsive ad ogni interazione.
+        if (typeof MutationObserver === 'function') {
+            const selectObserver = new MutationObserver(function (mutations) {
+                mutations.forEach(function (mutation) {
+                    // I risultati AJAX possono sostituire interi frammenti: si liberano i listener delle
+                    // istanze rimosse, ma non quelli dei campi semplicemente spostati in un altro punto.
+                    mutation.removedNodes.forEach(function (node) {
+                        if (node.nodeType !== 1 || node.isConnected) {
+                            return;
+                        }
+                        const removedSelects = node.matches('select') ? [node] : node.querySelectorAll('select');
+                        removedSelects.forEach(function (select) {
+                            if (!select.isConnected && select.tomselect && frontTomSelectElements.has(select)) {
+                                select.tomselect.destroy();
+                                frontTomSelectElements.delete(select);
+                            }
+                        });
+                    });
+                    mutation.addedNodes.forEach(function (node) {
+                        if (node.nodeType === 1 && node.isConnected
+                            && !node.closest('.ts-wrapper, .ts-dropdown')) {
+                            initFrontTomSelect(node);
+                        }
+                    });
+                });
+            });
+            selectObserver.observe(document.body, {childList: true, subtree: true});
+        }
+
+
+    });
+</script>
+
+
+    <div class="text-center py-3 section-credits">
+        <div class="container">
+                                            <span href="https://developers.italia.it/it/software/agid-agid-pat"
+                      title="Vai alla pagina su Developers Italia">PAT
+            - Portale Amministrazione Trasparente </span>
+                (pubblicata su Developers Italia) - <a
+                        href="https://www.isweb.it/pagina642_amministrazione-trasparente-di-agid-servizi-annessi-al-riuso.html"
+                        title="Vai alla pagina servixi di ISWEB">Servizi
+                    di supporto al riuso erogati da ISWEB S.p.A.</a>
+                    </div>
+
+    </div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        let barraAdmin = document.getElementById("barra-admin-bottom");
+        if (barraAdmin) {
+            let barraAdminHeight = barraAdmin.offsetHeight
+            document.body.style.marginBottom = barraAdminHeight + "px";
+        }
+    });
+</script>
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        $('#salto_blocchi').removeAttr('style');
+
+        // Per i campi importo
+        $('.a-num-class').autoNumeric({aSep: '.', aDec: ',', vMax: '999999999999.99'});
+
+        // Gli addon pubblici possono avere ancora attributi legacy: inizializziamo le API native senza duplicati.
+        document.querySelectorAll('[data-toggle="tooltip"], [data-bs-toggle="tooltip"]').forEach(function (element) {
+            bootstrap.Tooltip.getOrCreateInstance(element, {
+                placement: element.getAttribute('data-bs-placement') || element.getAttribute('data-placement') || 'top'
+            });
+        });
+
+        // Script per l'indice della pagina dove è presente
+        // Begin
+        let indexElements = $('.anchor');
+        let html = '';
+        $.each(indexElements, function () {
+            html += '<li><a href="#' + this.id + '">' + this.textContent + '</a></li>';
+        });
+        $('#lista-anchor').append(html);
+        let topMenu = $("#lista-anchor"),
+            topMenuHeight = 90,
+            menuItems = topMenu.find("a"),
+            scrollItems = menuItems.map(function () {
+                let item = $($(this).attr("href"));
+                if (item.length) {
+                    return item;
+                }
+            });
+        $(window).scroll(function () {
+            let fromTop = $(this).scrollTop() + topMenuHeight;
+            let cur = scrollItems.map(function () {
+                if ($(this).offset().top < fromTop)
+                    return this;
+            });
+            cur = cur[cur.length - 1];
+            let id = cur && cur.length ? cur[0].id : "";
+            menuItems
+                .parent().removeClass("active")
+                .end().filter("[href='#" + id + "']").parent().addClass("active");
+        });
+        $('[id^="__reset_form"]').click(function (e) {
+            e.preventDefault();
+            const redirectUrl = $(this).closest('form').find('[id^="__redirect_url"]').val();
+            if (redirectUrl) {
+                window.location.href = redirectUrl;
+            }
+        });
+        // End
+
+        $('.open-data-download-btn').on('click', (e) => {
+            e.preventDefault();
+            $('#loading-download-open-data').hide();
+            $('#success-download-open-data').hide();
+            $('#error-download-open-data').hide();
+            $('#form-generate-opendata').show();
+            bootstrap.Modal.getOrCreateInstance(document.querySelector('#modalOpenData'), {
+                backdrop: 'static',
+                keyboard: false
+            }).show();
+        })
+
+                        $('.open-data-download-btn').on('click', (e) => {
+            e.preventDefault();
+
+            let dataParams = {
+                'filter': false,
+                'sec_token': $("input[name='sec_token']").val()
+            };
+
+            
+
+            let issueType = '';
+            
+
+            let interval = '';
+            let flagNoRangeSelected = false;
+                        if (interval !== undefined && interval !== '') {
+                let splitInterval = interval.split('-');
+                dataParams['skip'] = splitInterval[0] - 1;
+                dataParams['take'] = splitInterval[1];
+            } else {
+                if (flagNoRangeSelected) {
+                    dataParams['skip'] = -1;
+                } else {
+                    dataParams['skip'] = 0;
+                    dataParams['take'] = 1000000;
+                }
+            }
+
+            $.fileDownload('https://trasparenza.izsum.it/download/open-data/588.html', {
+                httpMethod: "GET",
+                data: dataParams,
+                prepareCallback: (url) => {
+                    //console.log('prepareCallback');
+                    $('#loading-download-open-data').show();
+                },
+
+                successCallback: (url) => {
+                    //console.log('successCallback');
+                    $('#loading-download-open-data').hide();
+                    $('#success-download-open-data').show();
+
+                    setTimeout(() => {
+                        bootstrap.Modal.getOrCreateInstance(document.querySelector('#modalOpenData')).hide();
+                    }, 2000)
+                },
+
+                abortCallback: (url) => {
+                    //console.log('abortCallback');
+                    bootstrap.Modal.getOrCreateInstance(document.querySelector('#modalOpenData')).hide();
+                    $('#loading-download-open-data').hide();
+                },
+
+                failCallback: (responseHtml, url, error) => {
+                    //console.log('failCallback');
+                    $('#loading-download-open-data').hide();
+                    $('#error-download-open-data-text').empty().html(jQuery(responseHtml).text());
+                    $('#error-download-open-data').show();
+
+                    setTimeout(() => {
+                        bootstrap.Modal.getOrCreateInstance(document.querySelector('#modalOpenData')).hide();
+                    }, 5000)
+                }
+            });
+            return false;
+        });
+        
+
+        
+    });
+
+</script>
+
+
 </body>
 </html>
