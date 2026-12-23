@@ -172,43 +172,5 @@
     "descrizione": "SERVIZIO INFORMATICO DI ASSISTENZA TECNICA, MANUTENZIONE, HELP DESK, PRESIDIO E SUPPORTO SISTEMISTICO"
    }
   ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-chiusi/BANDO_GARA_PORTALE@18061656",
-  "title": "SERVIZI DI FORMAZIONE E ASSISTENZA INFORMATICA PER SERVIZIO INFORMATIVO TERRITORIALE DELL'ENTE",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": null,
-  "stato_procedura": "Revocato",
-  "importo_appalto": "12.000,00 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-23T11:00:00+00:00",
-  "pubdate": "2026-12-15T14:03:39+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE074161C5",
-    "lotto": "1",
-    "descrizione": "SERVIZI DI ASSISTENZA TECNICO-INFORMATICA PER FORMAZIONE DEL PERSONALE E GESTIONE / RIORGANIZZAZIONE DEL SISTEMA INFORMATIVO TERRITORIALE DELL'ENTE"
-   }
-  ]
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19446549",
-  "title": "QLIK CLOUD ANALYTICS PREMIUM",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI MODENA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "139.999,99 €",
-  "procedura_gara": "Affidamento Diretto",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-22T17:00:00+00:00",
-  "pubdate": "2026-12-15T11:28:12+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": []
  }
 ]

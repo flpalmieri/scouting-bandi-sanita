@@ -1,17 +1,6 @@
 {
- "totale_dichiarato": 3,
+ "totale_dichiarato": 2,
  "voci": [
-  {
-   "ente": "U.O.C. Provveditorato",
-   "tipologia": "Altro",
-   "titolo": "Fornitura di sistemi di immobilizzazione per radioterapia dell'Arnas",
-   "avviso_per": "Forniture",
-   "pubblicazione": "23/11/2026",
-   "scadenza": "22/12/2026",
-   "codice": "A00514",
-   "stato": "In corso",
-   "link": "https://eprocurement.arnascivico.it/PortaleAppalti/it/ppgare_avvisi_lista.wp?actionPath=/ExtStr2/do/FrontEnd/Avvisi/view.action&currentFrame=7&codice=A00514"
-  },
   {
    "ente": "U.O.C. Provveditorato",
    "tipologia": "Altro",

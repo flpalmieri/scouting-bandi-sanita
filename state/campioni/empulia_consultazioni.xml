@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>700</afs:totRecord>
+<afs:totRecord>701</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3018608&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-19T10:00:00]]></link>
@@ -75,6 +75,45 @@ AVVISO PUBBLICO EX ART. 193, COMMA 4, DEL D. LGS. 36/2023 PER LA PRESENTAZIONE D
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-11-02T18:51:56.273]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-02T18:51:56]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3045981&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-11T10:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>22/12/2026</pubDate>
+	
+	<description>
+AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL&#39;ART. 77 DEL D.LGS. N.36/2023
+FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS DI PROPRIET&#192; DELLA ASL BRINDISI. 
+&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL'ART. 77 DEL D.LGS. N.36/2023
+FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS DI PROPRIETÀ DELLA ASL BRINDISI. 
+]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3045981]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL'ART. 77 DEL D.LGS. 36/2023 e ss. per fornitura kit Elitech...Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T17:37:44.077]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T17:37:44]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -211,13 +250,13 @@ CUP: D75I25000490006 - CUI: F94045260711202600016
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[1]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ’ E UNICITÀ’ PER LA FORNITURA DI UNO SPETTROMETRO FT-NMR 600 MHZ PER NMR SU LIQUIDI, SOLIDI E SEMISOLIDI, DA DESTINARE ALLO STAR*FACILITY ]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T14:50:08.353]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:04:54.143]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T12:08:24]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -250,13 +289,13 @@ CUI: F94045260711202600017]]></afs:Oggetto>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[1]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[AVVISO PUBBLICO PER L’AVVIO DI UNA CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ E UNICITÀ SUL MERCATO PER LA FORNITURA DI UNA PIATTAFORMA DI CROMATOGRAFIA LIQUIDA E GAS ASSOCIATA A SPETTROMETRIA DI MASSA ]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:13:38.207]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:10:47.930]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T12:55:24]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -320,13 +359,13 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL&#39;ART. 77 DEL D.L
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
 	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[1]]></afs:bEsito>
 	<afs:TitoloDocumento><![CDATA[FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T10:52:36.083]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T17:25:05.410]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T15:16:49]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -339,39 +378,4 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL&#39;ART. 77 DEL D.L
 Avviso di consultazione preliminare di mercato propedeutica all’avvio di una procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’articolo 76, comma 2, lett. b, punto 2) del D.Lgs. 36/2023 e s.m.i. per motivi tecnici, per la fornitura di dispositivi medici CND U con servizio di distribuzione domiciliare occorrente alla ASL BR.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[Avviso di consultazione preliminare di mercato propedeutica all’avvio di una procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’articolo 76, comma 2, lett. b, punto 2) del D.Lgs. 36/2023 e s.m.i. per motivi tecnici, per la fornitura di dispositivi medici CND U con servizio di distribuzione domiciliare occorrente alla ASL BR.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-11T14:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2977350]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Dispositivi medici CND U - Territorio]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-11T11:30:55.773]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-20T11:53:02]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2988017&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-10T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>30/11/2026</pubDate>
-	
-	<description>
-Consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023, prodromica allo svolgimento di una procedura negoziata senza previa pubblicazione del bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.lgs. 36/2023, ai fini dell’affidamento dei “Servizi di manutenzione e supporto tecnico hardware e software dei prodotti Oracle per applicazioni sanitarie e non sanitarie della Regione Puglia, con allineamento scadenze al 31/03/2028”&lt;strong&gt;Scadenza : 10/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023, prodromica allo svolgimento di una procedura negoziata senza previa pubblicazione del bando di gara, ai sensi dell’art. 76, comma 2, lett. b) del D.lgs. 36/2023, ai fini dell’affidamento
+	<afs:Oggetto><![CDATA[Avviso di consultazione preliminare di mercato propedeutica all’avvio di una procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’articolo 76, comma 2, lett. b, punto 2) del D.Lgs. 36/2023 e s.m.i. per motivi tecnici, per la fornitura di dispositivi medici CND U con servizio di distribuzione domiciliare occorrente alla ASL 

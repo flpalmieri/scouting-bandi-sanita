@@ -1,14 +1,14 @@
 {
- "letti": 53,
+ "letti": 54,
  "voci": [
   {
-   "idAtto": 7195,
-   "codein": "SA00000782",
-   "stazioneAppaltante": "COMUNE DI DRO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2026-12-04T09:00:34.764+00:00",
-   "descri": "AVVISO D’ASTA PER LA CONCESSIONE IN USO DI AREA ARTIGIANALE IN LOC. COLLUNGO FRAZIONE DI PIETRAMURATA"
+   "idAtto": 7207,
+   "codein": "SA00000015",
+   "stazioneAppaltante": "COMUNE DI COMANO TERME",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-15T07:59:44.082+00:00",
+   "descri": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE Finalizzata all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di accompagnamento anziani nell'ambito dei progetti di occupazione temporanea di soggetti deboli – Opportunità lavorative per persone disabili –  Intervento 3.3.F – Periodo gennaio/maggio 2027."
   },
   {
    "idAtto": 7204,
@@ -20,13 +20,13 @@
    "descri": "Avviso per manifestazione di interesse con presentazione preventivo per AD per 3 anni del  servizio raccolta/trasporto/recupero carta e cartone prodotti da Ospedale S. Chiara e  Ospedale S.M. del Carmine Rovereto"
   },
   {
-   "idAtto": 7207,
-   "codein": "SA00000015",
-   "stazioneAppaltante": "COMUNE DI COMANO TERME",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-15T07:59:44.082+00:00",
-   "descri": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE Finalizzata all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di accompagnamento anziani nell'ambito dei progetti di occupazione temporanea di soggetti deboli – Opportunità lavorative per persone disabili –  Intervento 3.3.F – Periodo gennaio/maggio 2027."
+   "idAtto": 7200,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-09T08:53:40.565+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di un sistema ad ultrasuoni a tecnologia piezolettrica per l’U.O. multizonale di Chirurgia Maxillo Facciale e Odontostomatologia di ASUIT"
   },
   {
    "idAtto": 7201,
@@ -38,15 +38,6 @@
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di tutto l’occorrente per l’esecuzione di procedure di brachiterapia prostatica interstiziale occorrente all’U.O. Radioterapia Oncologica dell’ASUIT"
   },
   {
-   "idAtto": 7200,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-09T08:53:40.565+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE (art. 77, D.Lgs. n. 36/2023) per l'affidamento della fornitura di un sistema ad ultrasuoni a tecnologia piezolettrica per l’U.O. multizonale di Chirurgia Maxillo Facciale e Odontostomatologia di ASUIT"
-  },
-  {
    "idAtto": 7192,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -56,15 +47,6 @@
    "descri": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea e Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea), con opzione di ulteriore acquisto nei successivi 24 mesi"
   },
   {
-   "idAtto": 206,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
-   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
-  },
-  {
    "idAtto": 1063,
    "codein": "SA00000634",
    "stazioneAppaltante": "COMUNE DI PALU' DEL FERSINA",
@@ -72,6 +54,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-12-04T10:06:52.572+00:00",
    "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
+  },
+  {
+   "idAtto": 206,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
+   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
   },
   {
    "idAtto": 6540,
@@ -119,6 +110,15 @@
    "descri": "SERVIZIO DI GESTIONE E MANUTENZIONE DELLA RETE DI MONITORAGGIO DELLA QUALITÀ DELL’ARIA NELLA PROVINCIA DI TRENTO"
   },
   {
+   "idAtto": 7216,
+   "codein": "SA00000465",
+   "stazioneAppaltante": "ITEA SPA - ISTITUTO TRENTINO EDILIZIA ABITATIVA",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-22T14:40:40.253+00:00",
+   "descri": "Avviso di indagine di mercato Allegato II.1 art. 2  del D. Lgs. 36/2023 relativa al servizio di gestione degli archivi di ITEA S.p.A. "
+  },
+  {
    "idAtto": 7208,
    "codein": "SA00000103",
    "stazioneAppaltante": "FONDAZIONE EDMUND MACH - FEM",
@@ -137,13 +137,13 @@
    "descri": "Asta pubblica per la vendita dell’immobile di Via Budapest n. 20 a Gardolo, identificato catastalmente dalla p.ed. 1390 del C.C. di Gardolo."
   },
   {
-   "idAtto": 7210,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "idAtto": 7232,
+   "codein": "SA00000845",
+   "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
    "tipologia": 105,
    "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-18T08:32:18.286+00:00",
-   "descri": "Avviso di indagine di mercato per la fornitura di n. 4 (quattro) colonne endoscopiche per la U.O. di Otorinolaringoiatria dell’Ospedale S. Chiara di Trento"
+   "dataPrimaPubb": "2026-12-23T11:56:50.684+00:00",
+   "descri": "Concessione dei servizi di gestione dell’attività idrotermale afferenti i complessi aziendali “Palazzo delle terme di Levico” e “Stabilimento termale di Vetriolo”."
   },
   {
    "idAtto": 7209,
@@ -153,6 +153,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-17T07:39:59.952+00:00",
    "descri": "Avviso di consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023 per la fornitura di una stazione per microtomia a totale automazione da destinare alla U.O. di Anatomia Patologica del Presidio Ospedaliero S. Chiara di Trento."
+  },
+  {
+   "idAtto": 7210,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-18T08:32:18.286+00:00",
+   "descri": "Avviso di indagine di mercato per la fornitura di n. 4 (quattro) colonne endoscopiche per la U.O. di Otorinolaringoiatria dell’Ospedale S. Chiara di Trento"
   },
   {
    "idAtto": 7214,
@@ -191,15 +200,6 @@
    "descri": "de 240/2022 ADESIONE ALLA CONVENZIONE PER LA FORNITURA DI LICENZE GOOGLE WORKSPACE E SERVIZI ACCESSORI, SOTTOSCRITTA DALLA PROVINCIA AUTONOMA DI TRENTO, AGENZIA PROVINCIALE PER GLI APPALTI E CONTRATTI E TELECOM ITALIA S.P.A. - PERIODO 01.12.2022 - 31.03.2027"
   },
   {
-   "idAtto": 663,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
-  },
-  {
    "idAtto": 662,
    "codein": "SA00000800",
    "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
@@ -207,6 +207,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-04-29T06:47:07.376+00:00",
    "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER I SERVIZI DI ASSISTENZA DOMICILIARE E DI CONTESTO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
+  },
+  {
+   "idAtto": 663,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 4335,

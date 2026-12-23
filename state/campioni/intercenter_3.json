@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19633604", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-23T00:00:00+01:00", 
+      "Description": "BANDO REVOCATO - MANIFESTAZIONE DI INTERESSE \u2013 SERVIZIO DI GESTIONE IN ORARIO EXTRASCOLASTICO DELLE PALESTRE COMUNALI PER IL PERIODO DAL 01/07/2027 AL 30/06/2031 PER IL COMUNE DI NOVELLARA \u2013 CPV 92610000-0.", 
+      "Subject": [], 
+      "Title": "MANIFESTAZIONE DI INTERESSE \u2013 SERVIZIO DI GESTIONE IN ORARIO EXTRASCOLASTICO DELLE PALESTRE COMUNALI PER IL PERIODO DAL 01/07/2027 AL 30/06/2031 PER IL COMUNE DI NOVELLARA \u2013 CPV 92610000-0.", 
+      "UID": "f1a652406f6341d4aac960787d12f9b8", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "BANDO REVOCATO - MANIFESTAZIONE DI INTERESSE \u2013 SERVIZIO DI GESTIONE IN ORARIO EXTRASCOLASTICO DELLE PALESTRE COMUNALI PER IL PERIODO DAL 01/07/2027 AL 30/06/2031 PER IL COMUNE DI NOVELLARA \u2013 CPV 92610000-0.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-22T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19633604", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-12T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "MANIFESTAZIONE DI INTERESSE \u2013 SERVIZIO DI GESTIONE IN ORARIO EXTRASCOLASTICO DELLE PALESTRE COMUNALI PER IL PERIODO DAL 01/07/2027 AL 30/06/2031 PER IL COMUNE DI NOVELLARA \u2013 CPV 92610000-0.", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19532049", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-22T00:00:00+01:00", 
@@ -211,18 +240,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19157287", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@19157287", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-10T00:00:00+01:00", 
       "Description": "Avviso Esplorativo di Manifestazione d\u2019Interesse per l\u2019individuazione dei soggetti da invitare a procedura negoziata, ai sensi dell\u2019art. 50, comma 1 - lettera e), del d.lgs. n. 36/2023, per l\u2019individuazione di operatori economici, per l\u2019Affidamento per la gestione dell\u2019impianto sportivo di propriet\u00e0 del Comune di Castelvetro di Modena sito a Solignano Nuovo in via del Cristo 1 - manifestazione di interesse", 
       "Subject": [], 
       "Title": "AFFIDAMENTO IMPIANTO SPORTIVO DI SOLIGNANO N.", 
-      "UID": "4e034f5f46b743339774c222b8411eac", 
+      "UID": "8f178f7463954789b7039f61b567a586", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Avviso Esplorativo di Manifestazione d\u2019Interesse per l\u2019individuazione dei soggetti da invitare a procedura negoziata, ai sensi dell\u2019art. 50, comma 1 - lettera e), del d.lgs. n. 36/2023, per l\u2019individuazione di operatori economici, per l\u2019Affidamento per la gestione dell\u2019impianto sportivo di propriet\u00e0 del Comune di Castelvetro di Modena sito a Solignano Nuovo in via del Cristo 1 - manifestazione di interesse", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -791,33 +820,3 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17256058", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-13T23:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DI SERVIZI A SUPPORTO DEL PERSONALE REGIONALE FINALIZZATI ALLA REALIZZAZIONE DI AZIONI IN MATERIA DI DIVERSITA\u2019 EQUITA\u2019 E INCLUSIONE- 2027 e 2028", 
-      "Subject": [], 
-      "Title": "AFFIDAMENTO DI SERVIZI A SUPPORTO DEL PERSONALE REGIONALE FINALIZZATI ALLA REALIZZAZIONE DI AZIONI IN MATERIA DI DIVERSITA\u2019 EQUITA\u2019 E INCLUSIONE- 2027 e 2028", 
-      "UID": "dadc8858a3e94daebd34fdd215eac3f9", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DI SERVIZI A SUPPORTO DEL PERSONALE REGIONALE FINALIZZATI ALLA REALIZZAZIONE DI AZIONI IN MATERIA DI DIVERSITA\u2019 EQUITA\u2019 E INCLUSIONE- 2027 e 2028", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-13T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@17256058", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-02T09:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AFFIDAMENTO DI SERVIZI A SUPPORTO DEL PERSONALE REGIONALE FINALIZZATI ALLA REALIZZAZIONE DI AZIONI IN MATERIA DI DIVERSITA\u2019 EQUITA\u2019 E INCLUSIONE- 2027 e 2028", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-alt

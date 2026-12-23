@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>9</afs:totRecord>
+<afs:totRecord>10</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1161645&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T01:00:00]]></link>
@@ -73,7 +73,7 @@ Avviso pubblico per la manifestazione di interesse a partecipare alla procedura 
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T14:07:27.153]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:46:31.927]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T13:40:03]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -108,7 +108,7 @@ OG3 - LAVORI DI MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIABILIT&#
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-22T11:56:50.370]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T11:59:37.973]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T08:18:07]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -145,7 +145,7 @@ CUP: I32C25000210004]]></afs:Oggetto>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-22T11:29:36.687]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T09:21:59.507]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:58:01]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -289,6 +289,41 @@ INDAGINE DI MERCATO, per la selezione di OPERATORI ECONOMICI, da invitare alla g
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-11T14:25:44.263]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T18:04:53]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1186174&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-29T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>23/12/2026</pubDate>
+	
+	<description>
+CONSULTAZIONE PRELIMINARE DI MERCATO EX ART. 77 DEL D.LGS. 36/2023 PREORDINATA ALL’AFFIDAMENTO DEL SERVIZIO INTEGRATO FINALIZZATO AL REPERIMENTO SUL MERCATO IMMOBILIARE, ALLA GESTIONE AMMINISTRATIVA E TECNICA, NONCH&#201; AL COORDINAMENTO OPERATIVO DI UNIT&#192; ABITATIVE E POSTI LETTO&lt;strong&gt;Scadenza : 29/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO EX ART. 77 DEL D.LGS. 36/2023 PREORDINATA ALL’AFFIDAMENTO DEL SERVIZIO INTEGRATO FINALIZZATO AL REPERIMENTO SUL MERCATO IMMOBILIARE, ALLA GESTIONE AMMINISTRATIVA E TECNICA, NONCHÉ AL COORDINAMENTO OPERATIVO DI UNITÀ ABITATIVE E POSTI LETTO]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[Regione Autonoma della Sardegna]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-29T13:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1186174]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Consultazione servizio "Fitto Casa 2.0"]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T10:37:34.873]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T10:37:34]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
