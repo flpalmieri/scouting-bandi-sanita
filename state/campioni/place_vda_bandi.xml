@@ -5,86 +5,14 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>33</afs:totRecord>
+<afs:totRecord>35</afs:totRecord>
 <item>
 	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1384057&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-24T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>04/12/2026</pubDate>
-	<description>Avviso esplorativo di indagine di mercato per la fornitura in service di emogasanalizzatori palmari di tipo Full Risk, destinati all&#39;esecuzione di esami di emogasanalisi in abito ospedaliero decentrato (POCT), occorrenti all&#39;azienda USL della Valle d&#39;Aosta.&lt;strong&gt;Scadenza : 24/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Avviso esplorativo di indagine di mercato per la fornitura in service di emogasanalizzatori palmari di tipo Full Risk, destinati all'esecuzione di esami di emogasanalisi in abito ospedaliero decentrato (POCT), occorrenti all'azienda USL della Valle d'Aosta.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1384057" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[1,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-24T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1384057]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Emogasanalizzatori palmari POCT]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:58:13]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[38434520-7 - Apparecchi per l'analisi del sangue]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T14:09:04]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1391080&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-24T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>Avviso esplorativo di indagine di mercato per l’individuazione degli operatori economici per la fornitura di n. 1 laser oculistico, da assegnare alla S.C. Oculistica dell’Azienda USL Valle d’Aosta.&lt;strong&gt;Scadenza : 24/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Avviso esplorativo di indagine di mercato per l’individuazione degli operatori economici per la fornitura di n. 1 laser oculistico, da assegnare alla S.C. Oculistica dell’Azienda USL Valle d’Aosta.]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1391080" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[AZIENDA USL VALLE D'AOSTA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[1,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-24T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1391080]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[LS - IDM Laser]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-22T14:53:13]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[38636100-3 - Laser]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T12:12:51]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1397295&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-28T10:00:00]]></link>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1397295&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-28T10:00:00]]></link>
 	<category>Avviso</category>
 	<pubDate>15/12/2026</pubDate>
 	<description>AVVISO APERTO PRELIMINARE ALL&#39;AFFIDAMENTO DIRETTO, AI SENSI DELL’ARTICOLO 50, COMMA 1, LETTERA B), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI GESTIONE STIPENDI E ADEMPIMENTI CONNESSI DEL COMUNE DI AOSTA&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AVVISO APERTO PRELIMINARE ALL'AFFIDAMENTO DIRETTO, AI SENSI DELL’ARTICOLO 50, COMMA 1, LETTERA B), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI GESTIONE STIPENDI E ADEMPIMENTI CONNESSI DEL COMUNE DI AOSTA]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1397295" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[AVVISO APERTO PRELIMINARE ALL'AFFIDAMENTO DIRETTO, AI SENSI DELL’ARTICOLO 50, COMMA 1, LETTERA B), DEL DECRETO LEGISLATIVO N. 36/2023, DEL SERVIZIO DI GESTIONE STIPENDI E ADEMPIMENTI CONNESSI DEL COMUNE DI AOSTA]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1397295" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[COMUNE DI AOSTA]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI AOSTA]]></afs:DenominazioneEnte>
@@ -102,7 +30,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -110,7 +38,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-15T11:56:22]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T12:59:48]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[79211110-0 - Servizi di gestione retribuzioni]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T11:56:22]]></afs:DtPubblicazioneTecnical>
@@ -122,7 +50,7 @@
 	<description>FORNITURA A NOLEGGIO DI TENSOSTRUTTURE ED ACCESSORI PER VARIE MANIFESTAZIONI
 &lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
 	<afs:Oggetto><![CDATA[FORNITURA A NOLEGGIO DI TENSOSTRUTTURE ED ACCESSORI PER VARIE MANIFESTAZIONI
-]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1399988" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1399988" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[COMUNE DI VALTOURNENCHE]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI VALTOURNENCHE]]></afs:DenominazioneEnte>
@@ -158,7 +86,7 @@
 	<category>Avviso</category>
 	<pubDate>15/12/2026</pubDate>
 	<description>AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER L’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI PROGETTAZIONE DEGLI ITINERARI, ORGANIZZAZIONE LOGISTICA E ACCOMPAGNAMENTO NELL’AMBITO DI ATTIVITA&#39; DIDATTICHE IN LINGUA INGLESE&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER L’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI PROGETTAZIONE DEGLI ITINERARI, ORGANIZZAZIONE LOGISTICA E ACCOMPAGNAMENTO NELL’AMBITO DI ATTIVITA' DIDATTICHE IN LINGUA INGLESE]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1367867" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[AVVISO CON CONTESTUALE RICHIESTA DI PREVENTIVO PER L’EVENTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI PROGETTAZIONE DEGLI ITINERARI, ORGANIZZAZIONE LOGISTICA E ACCOMPAGNAMENTO NELL’AMBITO DI ATTIVITA' DIDATTICHE IN LINGUA INGLESE]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1367867" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[FONDAZIONE GRAN PARADISO – GRAND PARADIS]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[FONDAZIONE GRAN PARADISO – GRAND PARADIS]]></afs:DenominazioneEnte>
@@ -194,7 +122,7 @@
 	<category>Avviso</category>
 	<pubDate>18/12/2026</pubDate>
 	<description>Manifestazione di interesse con contestuale richiesta di preventivo, tesa all’individuazione di potenziali operatori economici e finalizzata all’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs. n. 36/2023, della fornitura di strumenti specialistici informatici in campo fiscale e gestionale – Anno 2027&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Manifestazione di interesse con contestuale richiesta di preventivo, tesa all’individuazione di potenziali operatori economici e finalizzata all’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs. n. 36/2023, della fornitura di strumenti specialistici informatici in campo fiscale e gestionale – Anno 2027]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1402291" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Manifestazione di interesse con contestuale richiesta di preventivo, tesa all’individuazione di potenziali operatori economici e finalizzata all’affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs. n. 36/2023, della fornitura di strumenti specialistici informatici in campo fiscale e gestionale – Anno 2027]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1402291" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[LICEO CLASSICO, ARTISTICO E MUSICALE]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[LICEO CLASSICO, ARTISTICO E MUSICALE]]></afs:DenominazioneEnte>
@@ -230,7 +158,7 @@
 	<category>Bando</category>
 	<pubDate>27/11/2026</pubDate>
 	<description>ACCORDO QUADRO SERVIZIO DI ACCOGLIENZA INTEGRATA DI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE NELL’AMBITO DEL SISTEMA DI ACCOGLIENZA E INTEGRAZIONE (SAI) - PROGETTO PROG-1030&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[ACCORDO QUADRO SERVIZIO DI ACCOGLIENZA INTEGRATA DI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE NELL’AMBITO DEL SISTEMA DI ACCOGLIENZA E INTEGRAZIONE (SAI) - PROGETTO PROG-1030]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-23%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1373828" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[ACCORDO QUADRO SERVIZIO DI ACCOGLIENZA INTEGRATA DI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE NELL’AMBITO DEL SISTEMA DI ACCOGLIENZA E INTEGRAZIONE (SAI) - PROGETTO PROG-1030]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1373828" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[COMUNE DI SAINT-VINCENT]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI SAINT-VINCENT]]></afs:DenominazioneEnte>
@@ -292,7 +220,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:33:23]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T09:38:26]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45231300-8 - Lavori di costruzione di condotte idriche e fognarie]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T16:05:29]]></afs:DtPubblicazioneTecnical>
@@ -334,6 +262,42 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-14T15:35:18]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1412125&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T09:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>24/12/2026</pubDate>
+	<description>CONCESSIONE DEL SERVIZIO DI GESTIONE, ACCERTAMENTO E RISCOSSIONE VOLONTARIA E COATTIVA DEL CANONE PATRIMONIALE DI ESPOSIZIONE PUBBLICITARIA NONCHE’ LA GESTIONE NEL TERRITORIO COMUNALE, DEL SERVIZIO DELLE PUBBLICHE AFFISSIONI&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[CONCESSIONE DEL SERVIZIO DI GESTIONE, ACCERTAMENTO E RISCOSSIONE VOLONTARIA E COATTIVA DEL CANONE PATRIMONIALE DI ESPOSIZIONE PUBBLICITARIA NONCHE’ LA GESTIONE NEL TERRITORIO COMUNALE, DEL SERVIZIO DELLE PUBBLICHE AFFISSIONI]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI VERRES]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI VERRES]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[20.500,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE7CFDBAEC]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1412125]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[CANONE PATRIMONIALE ESPOSIZIONE PUBBLICITARIA E PUBBLICHE AFFISSIONI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T11:55:29]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[79940000-5 - Servizi di organismi di riscossione]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-24T11:55:29]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1396118&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T10:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>15/12/2026</pubDate>
@@ -367,4 +331,46 @@
 	<afs:dataUltimaModifica><![CDATA[2026-12-23T10:08:58]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T17:08:12]]></afs:DtPubblicazione
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T17:08:12]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1112677&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>20/02/2026</pubDate>
+	<description>Approvazione di un elenco aperto di operatori economici a cui affidare i servizi con elicotteri di somma urgenza in caso di emergenze di protezione civile&lt;strong&gt;Scadenza : 31/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Approvazione di un elenco aperto di operatori economici a cui affidare i servizi con elicotteri di somma urgenza in caso di emergenze di protezione civile]]> <a href="https://place-vda.aflink.it//application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-24%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1112677" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[REGIONE AUTONOMA VALLE D'AOSTA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-31T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Affidamento Diretto]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1112677]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Elenco aperto servizi in somma urgenza con elicotteri]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-02-20T15:03:06]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[60424120-3 - Noleggio di elicotteri con equipaggio]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-02-20T15:03:06]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://place-vda.aflink.it//portale/index.php/bandi?getdettaglio=yes&bando=1400762&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-07T12:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>23/12/2026</pubDate>
+	<description>LAVORI DI MANUTENZIONE ORDINARIA DEGLI IMPIANTI DI ILLUMINAZIONE PUBBLICA PER 

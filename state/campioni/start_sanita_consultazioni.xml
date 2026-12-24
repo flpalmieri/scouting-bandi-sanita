@@ -220,7 +220,7 @@ Procedura negoziata senza bando ai sensi dell’Art. 76 c. 2 lett. b) punto 2) D
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=637294&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-12T18:00:00]]></link>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=637294&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-12T18:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>16/12/2026</pubDate>
 	
@@ -242,7 +242,7 @@ I CPM - SISTEMA PER LA CREAZIONE ENDOVASCOLARE DI FISTOLA ARTERO-VENOSA E SISTEM
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -250,7 +250,7 @@ I CPM - SISTEMA PER LA CREAZIONE ENDOVASCOLARE DI FISTOLA ARTERO-VENOSA E SISTEM
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T13:34:39.777]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T09:40:37.237]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T13:34:39]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -410,4 +410,4 @@ I CPM SPIRALI PER USO PERIFERICO, PER USO NEURORADIOLOGICO COMPRESO FILTRI CAVAL
 	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
 	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-18T18:00:00]]></afs:DtScadenzaBandoTecnical>
 	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA
+	<afs:ProtocolloBando><![CDATA[]

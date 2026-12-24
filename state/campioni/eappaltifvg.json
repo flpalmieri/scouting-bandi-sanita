@@ -1,15 +1,6 @@
 {
- "totale_dichiarato": 67,
+ "totale_dichiarato": 73,
  "righe": [
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI GORIZIA",
-   "protocollo": "",
-   "titolo": "Procedura aperta, ai sensi dell'art. 71 D.Lgs 36/2023, per l'affidamento dei servizi di copertura assicurativa dell'Ente di Decentramento regionale di Gorizia",
-   "tipologia": "Servizi",
-   "scadenza": "24/12/2026 09:00",
-   "id": "26185"
-  },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "Comunità Sile",
@@ -92,13 +83,13 @@
    "id": "23508"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Comune di Treppo Ligosullo",
+   "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
    "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
    "scadenza": "31/12/2026 23:59",
-   "id": "24227"
+   "id": "24957"
   },
   {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
@@ -110,13 +101,22 @@
    "id": "25341"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
-   "id": "24957"
+   "id": "24226"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "Comune di Treppo Ligosullo",
+   "protocollo": "",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24227"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -128,15 +128,6 @@
    "id": "26489"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24226"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Comune di San Vito al Tagliamento",
    "protocollo": "",
@@ -146,15 +137,6 @@
    "id": "26373"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
-   "tipologia": "Servizi",
-   "scadenza": "11/01/2027 12:00",
-   "id": "26158"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "CONSORZIO DI SVILUPPO ECONOMICO LOCALE DELL'AREA GIULIANA",
    "protocollo": "",
@@ -162,6 +144,15 @@
    "tipologia": "Servizi",
    "scadenza": "11/01/2027 12:00",
    "id": "26527"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26SER008 RCT/O E ALL RISKS PROPERTY",
+   "tipologia": "Servizi",
+   "scadenza": "11/01/2027 12:00",
+   "id": "26158"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -227,6 +218,33 @@
    "id": "26434"
   },
   {
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "24FAR001.92.CUC - Farmaci - EXDENSUR",
+   "tipologia": "Forniture",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26576"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "24FAR001.91.CUC - Farmaci - LINKUET -DPC",
+   "tipologia": "Forniture",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26575"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "24FAR001.90.CUC - Farmaci DAWNZERA - DPC",
+   "tipologia": "Forniture",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26574"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -255,12 +273,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "COMUNITA' RIVIERA FRIULANA",
+   "ente": "SISTEMA SOSTA E MOBILITA' SPA",
    "protocollo": "",
-   "titolo": "COMUNE DI TRIVIGNANO UDINESE - CONCESSIONE DEL SERVIZIO DELL'ASILO NIDO COMUNALE DI TRIVIGNANO UDINESE",
+   "titolo": "Affidamento dei servizi di ritiro, trasporto, lavorazione, contazione, custodia e accredito dei valori derivanti dagli incassi di SSM SpA per un periodo di 48 mesi",
    "tipologia": "Servizi",
-   "scadenza": "22/01/2027 12:00",
-   "id": "26556"
+   "scadenza": "20/01/2027 12:00",
+   "id": "26566"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -272,6 +290,15 @@
    "id": "26369"
   },
   {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "protocollo": "",
+   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE PER L’AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI “ENZO CIVELLI\"",
+   "tipologia": "Servizi",
+   "scadenza": "22/01/2027 12:00",
+   "id": "26525"
+  },
+  {
    "procedura": "Altro",
    "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
@@ -281,13 +308,13 @@
    "id": "26500"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "procedura": "Altro",
+   "ente": "COMUNITA' RIVIERA FRIULANA",
    "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE PER L’AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI “ENZO CIVELLI\"",
+   "titolo": "COMUNE DI TRIVIGNANO UDINESE - CONCESSIONE DEL SERVIZIO DELL'ASILO NIDO COMUNALE DI TRIVIGNANO UDINESE",
    "tipologia": "Servizi",
    "scadenza": "22/01/2027 12:00",
-   "id": "26525"
+   "id": "26556"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -398,6 +425,15 @@
    "id": "26512"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
+   "tipologia": "Forniture",
+   "scadenza": "01/02/2027 12:00",
+   "id": "26552"
+  },
+  {
    "procedura": "Manifestazione di Interesse",
    "ente": "CONSORZIO DI SVILUPPO ECONOMICO LOCALE DELL'AREA GIULIANA",
    "protocollo": "",
@@ -408,12 +444,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
-   "tipologia": "Forniture",
+   "titolo": "Servizi di ingegneria e architettura per interventi sulla viabilità di Passo di Pramollo, finalizzati a garantire l’accesso alle aree di sviluppo turistico",
+   "tipologia": "Servizi",
    "scadenza": "01/02/2027 12:00",
-   "id": "26552"
+   "id": "26562"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -461,6 +497,15 @@
    "id": "26534"
   },
   {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Codice Opera 24093 – Accordo di programma: Riqualificazione a Centro per l'impiego Edificio 117 - Servizio di Direzione dei lavori e Coordinamento della sicurezza - Reindizione",
+   "tipologia": "Servizi",
+   "scadenza": "19/02/2027 12:30",
+   "id": "26572"
+  },
+  {
    "procedura": "Asta di Vendita",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
@@ -468,6 +513,15 @@
    "tipologia": "Vendita/Locazione",
    "scadenza": "22/02/2027 13:00",
    "id": "26478"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "APPALTO INTEGRATO PER LA REALIZZAZIONE DELLE OPERE DI COLLEGAMENTO VIARIO TRA LA COSTA E IL CENTRO DI MUGGIA",
+   "tipologia": "Lavori",
+   "scadenza": "23/02/2027 12:00",
+   "id": "26547"
   },
   {
    "procedura": "UE - Procedura Aperta",

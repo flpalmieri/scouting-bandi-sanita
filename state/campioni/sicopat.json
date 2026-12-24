@@ -1,24 +1,6 @@
 {
- "letti": 54,
+ "letti": 53,
  "voci": [
-  {
-   "idAtto": 7207,
-   "codein": "SA00000015",
-   "stazioneAppaltante": "COMUNE DI COMANO TERME",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-15T07:59:44.082+00:00",
-   "descri": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE Finalizzata all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di accompagnamento anziani nell'ambito dei progetti di occupazione temporanea di soggetti deboli – Opportunità lavorative per persone disabili –  Intervento 3.3.F – Periodo gennaio/maggio 2027."
-  },
-  {
-   "idAtto": 7204,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-10T08:29:24.522+00:00",
-   "descri": "Avviso per manifestazione di interesse con presentazione preventivo per AD per 3 anni del  servizio raccolta/trasporto/recupero carta e cartone prodotti da Ospedale S. Chiara e  Ospedale S.M. del Carmine Rovereto"
-  },
   {
    "idAtto": 7200,
    "codein": "SA00000143",
@@ -83,6 +65,15 @@
    "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
   },
   {
+   "idAtto": 7233,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-24T08:57:18.554+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - materiale consumabile dedicato al sistema mobile automatizzato per la dispensazione e l'infusione di radiofarmaci Karl100 (e relativo iniettore Rad-Inject) e al frazionatore automatico di dose μDDS (Tema Sinergie) - (art. 77, D.Lgs. n. 36/2023)"
+  },
+  {
    "idAtto": 7198,
    "codein": "SA00000328",
    "stazioneAppaltante": "A.P.S.P. SAN GIOVANNI - MEZZOLOMBARDO",
@@ -137,6 +128,15 @@
    "descri": "Asta pubblica per la vendita dell’immobile di Via Budapest n. 20 a Gardolo, identificato catastalmente dalla p.ed. 1390 del C.C. di Gardolo."
   },
   {
+   "idAtto": 7210,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-18T08:32:18.286+00:00",
+   "descri": "Avviso di indagine di mercato per la fornitura di n. 4 (quattro) colonne endoscopiche per la U.O. di Otorinolaringoiatria dell’Ospedale S. Chiara di Trento"
+  },
+  {
    "idAtto": 7232,
    "codein": "SA00000845",
    "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
@@ -153,15 +153,6 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-17T07:39:59.952+00:00",
    "descri": "Avviso di consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023 per la fornitura di una stazione per microtomia a totale automazione da destinare alla U.O. di Anatomia Patologica del Presidio Ospedaliero S. Chiara di Trento."
-  },
-  {
-   "idAtto": 7210,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-18T08:32:18.286+00:00",
-   "descri": "Avviso di indagine di mercato per la fornitura di n. 4 (quattro) colonne endoscopiche per la U.O. di Otorinolaringoiatria dell’Ospedale S. Chiara di Trento"
   },
   {
    "idAtto": 7214,
@@ -200,15 +191,6 @@
    "descri": "de 240/2022 ADESIONE ALLA CONVENZIONE PER LA FORNITURA DI LICENZE GOOGLE WORKSPACE E SERVIZI ACCESSORI, SOTTOSCRITTA DALLA PROVINCIA AUTONOMA DI TRENTO, AGENZIA PROVINCIALE PER GLI APPALTI E CONTRATTI E TELECOM ITALIA S.P.A. - PERIODO 01.12.2022 - 31.03.2027"
   },
   {
-   "idAtto": 662,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-04-29T06:47:07.376+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER I SERVIZI DI ASSISTENZA DOMICILIARE E DI CONTESTO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
-  },
-  {
    "idAtto": 663,
    "codein": "SA00000800",
    "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
@@ -216,6 +198,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
    "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
+  },
+  {
+   "idAtto": 662,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-04-29T06:47:07.376+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER I SERVIZI DI ASSISTENZA DOMICILIARE E DI CONTESTO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 4335,

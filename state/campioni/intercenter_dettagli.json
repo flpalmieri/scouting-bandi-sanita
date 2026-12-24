@@ -76,6 +76,28 @@
   "cig": []
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19655626",
+  "title": "Acquisto ai sensi dell'art.50 comma 1 lett.b) D.Lgs. n.36/2023 del sistema informativo DOC2Res per l'Ente di ricerca dell'AUSL di Reggio Emilia IRCCS. Pos.5/453-2026",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": null,
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": "45.000,00 €",
+  "procedura_gara": "Negoziata",
+  "tipo_bando_gara": "Invito",
+  "criterio": "Prezzo più basso",
+  "scadenza": "2027-01-11T17:30:00+00:00",
+  "pubdate": "2026-12-23T11:32:19+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE77EEE2B9",
+    "lotto": "1",
+    "descrizione": "Sistema informativo DOC2Res per l'Ente di ricerca dell'AUSL di Reggio Emilia IRCCS"
+   }
+  ]
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19507838",
   "title": "RIA n. 1284/2026",
   "type": "BANDO_GARA_PORTALE",
@@ -172,5 +194,21 @@
     "descrizione": "SERVIZIO INFORMATICO DI ASSISTENZA TECNICA, MANUTENZIONE, HELP DESK, PRESIDIO E SUPPORTO SISTEMISTICO"
    }
   ]
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19657113",
+  "title": "MANUTENZIONE E ASSISTENZA SISTEMA INFORMATICO",
+  "type": "BANDO_CONSULTAZIONE_PORTALE",
+  "ente_appaltante": "FONDAZIONE CRESCI@MO SCUOLE D'INFANZIA",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": null,
+  "procedura_gara": null,
+  "tipo_bando_gara": null,
+  "criterio": null,
+  "scadenza": "2027-01-18T11:00:00+00:00",
+  "pubdate": "2026-12-23T15:29:35+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
  }
 ]

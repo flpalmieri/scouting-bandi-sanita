@@ -8,7 +8,7 @@
 <afs:totRecord>11</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=370007&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=370007&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>11/12/2026</pubDate>
 	
@@ -33,7 +33,7 @@ fornitura quadriennale di materiale da destinare alle esigenze della UOC Risorse
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -78,7 +78,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:40:51.197]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T14:36:05.803]]></afs:dataUltimaModifica>
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:40:51]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -383,4 +383,4 @@ Consultazione preliminare di mercato finalizzata alla definizione di indicatori 
 	<pubDate>03/04/2024</pubDate>
 	
 	<description>
-AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER LA FORMAZIONE DELL’ELENCO DI SOGGETTI IN POSSE
+AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER LA FORMAZIONE DELL’ELENCO DI SOGGETTI IN POSSESS

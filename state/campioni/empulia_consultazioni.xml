@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>701</afs:totRecord>
+<afs:totRecord>702</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3018608&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-19T10:00:00]]></link>
@@ -114,6 +114,45 @@ FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA FORN
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-22T17:37:44.077]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T17:37:44]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3049659&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-06T23:59:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>24/12/2026</pubDate>
+	
+	<description>
+AVVISO DI MANIFESTAZIONE DI INTERESSE – INDAGINE DI MERCATO PER L’INDIVIDUAZIONE DI SOGGETTI INTERESSATI ALLA PARTECIPAZIONE DI N. 1 PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. C), DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA DI EDIFICI. 
+“Intervento di recupero funzionale dell&#39;immobile comunale ex area sport &quot;CRAL&quot; con destinazione di Centro Diurno per anziani.” CUP H37G25000250001 – OG1 classifica II
+&lt;strong&gt;Scadenza : 06/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO DI MANIFESTAZIONE DI INTERESSE – INDAGINE DI MERCATO PER L’INDIVIDUAZIONE DI SOGGETTI INTERESSATI ALLA PARTECIPAZIONE DI N. 1 PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50, COMMA 1, LETT. C), DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA DI EDIFICI. 
+“Intervento di recupero funzionale dell'immobile comunale ex area sport "CRAL" con destinazione di Centro Diurno per anziani.” CUP H37G25000250001 – OG1 classifica II
+]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[Comune di Margherita di Savoia]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-06T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3049659]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T13:07:44.453]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-24T13:07:44]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -343,39 +382,4 @@ CUI: F94045260711202600017]]></afs:Oggetto>
 AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL&#39;ART. 77 DEL D.LGS. N.36/2023 FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS DI PROPRIET&#192; DELLA ASL BRINDISI.&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL'ART. 77 DEL D.LGS. N.36/2023 FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS DI PROPRIETÀ DELLA ASL BRINDISI.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ASL BR]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-15T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2986442]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[1]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-22T17:25:05.410]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-26T15:16:49]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2977350&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-11T14:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>20/11/2026</pubDate>
-	
-	<description>
-Avviso di consultazione preliminare di mercato propedeutica all’avvio di una procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’articolo 76, comma 2, lett. b, punto 2) del D.Lgs. 36/2023 e s.m.i. per motivi tecnici, per la fornitura di dispositivi medici CND U con servizio di distribuzione domiciliare occorrente alla ASL BR.&lt;strong&gt;Scadenza : 11/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[Avviso di consultazione preliminare di mercato propedeutica all’avvio di una procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’articolo 76, comma 2, lett. b, punto 2) del D.Lgs. 36/2023 e s.m.i. per motivi tecnici, per la fornitura di dispositivi medici CND U con servizio di distribuzione domiciliare occorrente alla ASL 
+	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL'ART. 77 DEL D.LGS. N.36/2023 FINALIZZATA ALL’ESPLETA

@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>10</afs:totRecord>
+<afs:totRecord>12</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1161645&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T01:00:00]]></link>
@@ -108,7 +108,7 @@ OG3 - LAVORI DI MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIABILIT&#
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T11:59:37.973]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T16:18:51.177]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T08:18:07]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -180,8 +180,43 @@ Avviso esplorativo per l’acquisizione di manifestazioni di interesse finalizza
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T16:30:43.753]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T13:10:11.180]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T14:14:32]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1201270&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-08T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>23/12/2026</pubDate>
+	
+	<description>
+Indagine di mercato finalizzata all&#39;individuazione degli operatori economici da invitare alla procedura negoziata, senza pubblicazione di bando, ai sensi dell&#39;art. 187 del D.Lgs. 31 marzo 2023, n. 36, per l&#39;affidamento in concessione del servizio di accertamento esecutivo e riscossione ordinaria e coattiva delle entrate del Servizio Idrico Integrato (SII) comunale.&lt;strong&gt;Scadenza : 08/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Indagine di mercato finalizzata all'individuazione degli operatori economici da invitare alla procedura negoziata, senza pubblicazione di bando, ai sensi dell'art. 187 del D.Lgs. 31 marzo 2023, n. 36, per l'affidamento in concessione del servizio di accertamento esecutivo e riscossione ordinaria e coattiva delle entrate del Servizio Idrico Integrato (SII) comunale.]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI NUXIS]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-08T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1201270]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-23T14:16:37.083]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T14:16:37]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -219,6 +254,41 @@ CONSULTAZIONE PRELIMINARE DI MERCATO per la fornitura in Service di un sistema p
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-09T17:03:47.810]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T17:03:47]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1202488&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-11T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>23/12/2026</pubDate>
+	
+	<description>
+AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE  E  RELATIVA MODULISTICA PER  LA FORMAZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA INVITARE MEDIANTE RDO SUL MERCATO ELETTRONICO ALL’EVENTUALE AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E REALIZZAZIONE TECNICO/ARTISTICA DELLA RASSEGNA LETTERARIA “LIGGHJENDI”, ANNO 2027, CON POSSIBILITA’ DI RINNOVO PER L’ANNUALITA’ 2028, AI SENSI DELL’ ART. 50 COMMA 1 DEL D.LGS. N. 36/2023. &lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE  E  RELATIVA MODULISTICA PER  LA FORMAZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA INVITARE MEDIANTE RDO SUL MERCATO ELETTRONICO ALL’EVENTUALE AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E REALIZZAZIONE TECNICO/ARTISTICA DELLA RASSEGNA LETTERARIA “LIGGHJENDI”, ANNO 2027, CON POSSIBILITA’ DI RINNOVO PER L’ANNUALITA’ 2028, AI SENSI DELL’ ART. 50 COMMA 1 DEL D.LGS. N. 36/2023. ]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI SANTA TERESA DI GALLURA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T13:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1202488]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T12:30:40.100]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T16:32:12]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -303,62 +373,4 @@ CONSULTAZIONE PRELIMINARE DI MERCATO EX ART. 77 DEL D.LGS. 36/2023 PREORDINATA A
 	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO EX ART. 77 DEL D.LGS. 36/2023 PREORDINATA ALL’AFFIDAMENTO DEL SERVIZIO INTEGRATO FINALIZZATO AL REPERIMENTO SUL MERCATO IMMOBILIARE, ALLA GESTIONE AMMINISTRATIVA E TECNICA, NONCHÉ AL COORDINAMENTO OPERATIVO DI UNITÀ ABITATIVE E POSTI LETTO]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
 	<afs:DenominazioneEnte><![CDATA[Regione Autonoma della Sardegna]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-29T13:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1186174]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Consultazione servizio "Fitto Casa 2.0"]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T10:37:34.873]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T10:37:34]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1186706&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-02-01T09:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>21/12/2026</pubDate>
-	
-	<description>
-AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA CONSULTARE NELL’AMBITO DELLA SUCCESSIVA PROCEDURA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI PIANI PERSONALIZZATI DI SOSTEGNO IN FAVORE DELLE PERSONE CON DISABILIT&#192; GRAVE (LEGGE N. 162/1998) – ANNUALIT&#192; 2027 – VALORE STIMATO DA DEFINIRSI IN SEDE DI AFFIDAMENTO AI SENSI DELL’ART. 14 DEL D.LGS. N. 36/2023 – CIG NON ACQUISITO NELLA FASE DI INDAGINE ESPLORATIVA&lt;strong&gt;Scadenza : 01/02/2027&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA CONSULTARE NELL’AMBITO DELLA SUCCESSIVA PROCEDURA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI PIANI PERSONALIZZATI DI SOSTEGNO IN FAVORE DELLE PERSONE CON DISABILITÀ GRAVE (LEGGE N. 162/1998) – ANNUALITÀ 2027 – VALORE STIMATO DA DEFINIRSI IN SEDE DI AFFIDAMENTO AI SENSI DELL’ART. 14 DEL D.LGS. N. 36/2023 – CIG NON ACQUISITO NELLA FASE DI INDAGINE ESPLORATIVA]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI ATZARA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2027-02-01T09:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1186706]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA CONSULTARE NELL’AMBITO DELLA SUCCESSIVA PROCEDURA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI PIANI PERSONALIZZATI DI SOSTEGNO IN FAVORE DELLE PERSONE CON DISA]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-21T16:09:33.470]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T16:09:33]]></afs:DtPubblicazioneTecnical>
-	
-</item></channel>
-</rss>
+    <afs:Contr
