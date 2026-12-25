@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>72</afs:totRecord>
+<afs:totRecord>73</afs:totRecord>
 <item>
 	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3036232&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-28T10:00:00]]></link>
@@ -379,7 +379,7 @@ Procedura negoziata senza bando ai sensi dell’art. 76 comma 2, lett. b) del D.
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-24T12:36:41]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T13:46:59]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[63000000-9 - Servizi di supporto e ausiliari nel campo dei trasporti; servizi di agenzie di viaggio]]></afs:CPV>
 	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-05T13:28:32]]></afs:DtPubblicazioneTecnical>

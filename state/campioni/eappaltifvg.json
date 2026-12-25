@@ -1,5 +1,5 @@
 {
- "totale_dichiarato": 73,
+ "totale_dichiarato": 74,
  "righe": [
   {
    "procedura": "UE - Procedura Aperta",
@@ -281,6 +281,15 @@
    "id": "26566"
   },
   {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Consultazione preliminare di mercato per la fornitura di materiale di consumo (elettrodi bipolari e relativi accessori) per resettori bipolari urologici marca Richard Wolf, linea SHARK, calibro 22/24 Ch/FR e 24/26 Ch/FR o soluzioni tecnicamente equivalenti",
+   "tipologia": "Forniture",
+   "scadenza": "20/01/2027 12:00",
+   "id": "26578"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -410,19 +419,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
-   "titolo": "Codice opera 26089 Lavori di Ampliamento dell'infrastruttura di banda larga e della videosorveglianza per la sicurezza del territorio di Trieste zona Valmaura e Giarizzole",
-   "tipologia": "Lavori",
+   "titolo": "Progetto SCINTILLE – Redazione del Progetto di Fattibilità Tecnico – Economica (PFTE), comprensivo di prestazioni specialistiche, con opzione di affidamento della progettazione esecutiva per l'intervento di: “Riqualificazione del Giardino Basevi e dello sp",
+   "tipologia": "Servizi",
    "scadenza": "29/01/2027 12:30",
-   "id": "26546"
+   "id": "26512"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
-   "titolo": "Progetto SCINTILLE – Redazione del Progetto di Fattibilità Tecnico – Economica (PFTE), comprensivo di prestazioni specialistiche, con opzione di affidamento della progettazione esecutiva per l'intervento di: “Riqualificazione del Giardino Basevi e dello sp",
-   "tipologia": "Servizi",
+   "titolo": "Codice opera 26089 Lavori di Ampliamento dell'infrastruttura di banda larga e della videosorveglianza per la sicurezza del territorio di Trieste zona Valmaura e Giarizzole",
+   "tipologia": "Lavori",
    "scadenza": "29/01/2027 12:30",
-   "id": "26512"
+   "id": "26546"
   },
   {
    "procedura": "UE - Procedura Aperta",

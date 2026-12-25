@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=49050", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=49150", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -382,6 +382,35 @@
       "scadenza_bando": "2027-02-05T17:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Procedura negoziata per l\u2019affidamento dell\u2019appalto dei lavori di \u201cRiqualificazione energetica palestra comunale Olimpia\u201d", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19655357", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-24T00:00:00+01:00", 
+      "Description": "SERVIZI DI PROGETTAZIONE DI FATTIBILIT\u00c0 TECNICO ECONOMICA ED ESECUTIVA, CORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE, DIREZIONE LAVORI (OPZIONALE) E COORDINAMENTO DELLA SICUREZZA IN FASE DI ESECUZIONE (OPZIO-NALE) RELATIVAMENTE AI LAVORI DI RESTAURO DEL TEATRO SOCIALE DI FINALE EMILIA (MO) \u2013 INTERVENTO DI RIPRISTINO E MIGLIORAMENTO SISMICO \u2013 CUP J75D14000100009", 
+      "Subject": [], 
+      "Title": "SERVIZI DI PROGETTAZIONE DI FATTIBILIT\u00c0  TECNICO ECONOMICA ED ESECUTIVA RELATIVAMENTE AI LAVORI DI RESTAURO DEL TEATRO SOCIALE DI FINALE EMILIA (MO) \u2013 CUP J75D14000100009", 
+      "UID": "4d80a3a18f8a4e79b9c167f20c480757", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "SERVIZI DI PROGETTAZIONE DI FATTIBILIT\u00c0 TECNICO ECONOMICA ED ESECUTIVA, CORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE, DIREZIONE LAVORI (OPZIONALE) E COORDINAMENTO DELLA SICUREZZA IN FASE DI ESECUZIONE (OPZIO-NALE) RELATIVAMENTE AI LAVORI DI RESTAURO DEL TEATRO SOCIALE DI FINALE EMILIA (MO) \u2013 INTERVENTO DI RIPRISTINO E MIGLIORAMENTO SISMICO \u2013 CUP J75D14000100009", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-23T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19655357", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-05T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SERVIZI DI PROGETTAZIONE DI FATTIBILIT\u00c0  TECNICO ECONOMICA ED ESECUTIVA RELATIVAMENTE AI LAVORI DI RESTAURO DEL TEATRO SOCIALE DI FINALE EMILIA (MO) \u2013 CUP J75D14000100009", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -842,43 +871,4 @@
       "image_field": "", 
       "image_scales": null, 
       "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-29T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "mutuo chirografario per un capitale pari Euro 28.600.000,00 per IRCCS AOU di Bologna", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18991752", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-09T00:00:00+01:00", 
-      "Description": "PROCEDURA APERTA SOPRA SOGLIA COMUNITARIA PER L\u2019AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL CANILE E GATTILE DEL COMUNE DI REGGIO EMILIA E SERVIZI CORRELATI", 
-      "Subject": [], 
-      "Title": "SERVIZIO DI GESTIONE DEL CANILE E GATTILE DEL COMUNE DI REGGIO EMILIA E SERVIZI CORRELATI", 
-      "UID": "1b3b7a6be0c34cf2887b2327c7f0199f", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA APERTA SOPRA SOGLIA COMUNITARIA PER L\u2019AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL CANILE E GATTILE DEL COMUNE DI REGGIO EMILIA E SERVIZI CORRELATI", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-08T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18991752", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-29T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "SERVIZIO DI GESTIONE DEL CANILE E GATTILE DEL COMUNE DI REGGIO EMILIA E SERVIZI CORRELATI", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19552467", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-22T00:00:00+01:00", 
-      "Description": "STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI PIACENZA PER CONTO DEL COMU
+      "review

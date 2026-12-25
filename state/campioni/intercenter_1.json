@@ -8,6 +8,35 @@
   }, 
   "items": [
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19506542", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-24T00:00:00+01:00", 
+      "Description": "Procedura aperta per la fornitura di Suture chirurgiche riassorbibili 2", 
+      "Subject": [], 
+      "Title": "Suture chirurgiche riassorbibili 2", 
+      "UID": "fc2dfa910b11452badd759cca4edf662", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Procedura aperta per la fornitura di Suture chirurgiche riassorbibili 2", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-23T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19506542", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-23T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Suture chirurgiche riassorbibili 2", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19484268", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-22T00:00:00+01:00", 
@@ -92,6 +121,35 @@
       "scadenza_bando": "2027-02-03T15:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Servizio integrato di lava-noleggio a ridotto impatto ambientale per l\u2019Azienda USL della Romagna e l\u2019IRCCS/IRST 2", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18335497", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-11-25T00:00:00+01:00", 
+      "Description": "BANDO RETTIFICATO - Appalto specifico (SDA) - Affidamento dei servizi di digitalizzazione e stoccaggio di documentazione sanitaria e amministrativa", 
+      "Subject": [], 
+      "Title": "Appalto specifico (SDA) - Affidamento servizi digitalizzazione e stoccaggio documentazione sanitaria e amministrativa", 
+      "UID": "903ffe42f62b41139219f77395e367e5", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "BANDO RETTIFICATO - Appalto specifico (SDA) - Affidamento dei servizi di digitalizzazione e stoccaggio di documentazione sanitaria e amministrativa", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-11-24T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@18335497", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-28T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Appalto specifico (SDA) - Affidamento servizi digitalizzazione e stoccaggio documentazione sanitaria e amministrativa", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -324,35 +382,6 @@
       "scadenza_bando": "2027-01-15T15:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Medicinali a brevetto scaduto, esclusivi e lotti deserti 2026 - 3", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@18335497", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-25T00:00:00+01:00", 
-      "Description": "Appalto specifico (SDA) - Affidamento dei servizi di digitalizzazione e stoccaggio di documentazione sanitaria e amministrativa", 
-      "Subject": [], 
-      "Title": "Appalto specifico (SDA) - Affidamento servizi digitalizzazione e stoccaggio documentazione sanitaria e amministrativa", 
-      "UID": "903ffe42f62b41139219f77395e367e5", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "Appalto specifico (SDA) - Affidamento dei servizi di digitalizzazione e stoccaggio di documentazione sanitaria e amministrativa", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-24T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18335497", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-01-14T15:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Appalto specifico (SDA) - Affidamento servizi digitalizzazione e stoccaggio documentazione sanitaria e amministrativa", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -1086,33 +1115,4 @@
       "Date": "2026-07-07T23:00:00+01:00", 
       "Description": "Servizio di Valutazione CoPSR 2023-2027.", 
       "Subject": [], 
-      "Title": "Servizio di Valutazione CoPSR 2023-2027", 
-      "UID": "1edde97559f54401ba6d39399d240564", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Servizio di Valutazione CoPSR 2023-2027.", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-07-07T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@15052376", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-09-01T14:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Servizio di Valutazione CoPSR 2023-2027", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@14380540", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-06-30T23:00:00+01:00", 
-      "Description": "Procedura aperta per l'acquisizione di una polizza di assicurazione temporanea caso morte (TCM)", 
-      "Subject": [], 
-      "Title": "Procedura aperta per l'acquisizione di una
+      "Title": "Servizi
