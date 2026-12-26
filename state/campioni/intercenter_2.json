@@ -327,6 +327,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19505147", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-25T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA PER LA FORNITURA DI ALLERGENI, PATCH TEST E ACCESSORI, SUDDIVISA IN 13 LOTTI AGGIUDICABILI SINGOLARMENTE", 
+      "Subject": [], 
+      "Title": "PROCEDURA APERTA PER LA FORNITURA DI ALLERGENI, PATCH TEST E ACCESSORI, SUDDIVISA IN 13 LOTTI AGGIUDICABILI SINGOLARMENTE", 
+      "UID": "bd90b7427bfc425ebb61da142ec50dc4", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA APERTA PER LA FORNITURA DI ALLERGENI, PATCH TEST E ACCESSORI, SUDDIVISA IN 13 LOTTI AGGIUDICABILI SINGOLARMENTE", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-24T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19505147", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-08T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "PROCEDURA APERTA PER LA FORNITURA DI ALLERGENI, PATCH TEST E ACCESSORI, SUDDIVISA IN 13 LOTTI AGGIUDICABILI SINGOLARMENTE", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19157937", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-19T00:00:00+01:00", 
@@ -845,30 +874,4 @@
       "review_state": "published", 
       "scadenza_bando": "2027-01-31T17:00:00+00:00", 
       "tipologia_bando": null, 
-      "title": "AFFIDAMENTO DIRETTO DELLA FORNITURA E POSA DI INFISSI IN PVC IN N. 3 FABBRICATI ERP SITI NEL COMUNE SOCIO DI MONTERENZIO (BO) GESTITI DA SOLARIS SRL (COD. MZ1MN1106101001 - MZ1MN1106101002 - MZ1MN11059010)", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19485546", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-21T00:00:00+01:00", 
-      "Description": "Procedura Aperta per la contrazione di un mutuo  chirografario per un capitale pari Euro 28.600.000,00 per IRCCS AOU di Bologna Policlinico di Sant\u2019Orsola", 
-      "Subject": [], 
-      "Title": "mutuo chirografario per un capitale pari Euro 28.600.000,00 per IRCCS AOU di Bologna", 
-      "UID": "d206af1a0b47423695e4f712bde37080", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "Procedura Aperta per la contrazione di un mutuo  chirografario per un capitale pari Euro 28.600.000,00 per IRCCS AOU di Bologna Policlinico di Sant\u2019Orsola", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-20T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19485546", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review
+      "title":

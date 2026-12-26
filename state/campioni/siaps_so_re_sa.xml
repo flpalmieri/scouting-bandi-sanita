@@ -8,7 +8,7 @@
 <afs:totRecord>56</afs:totRecord>
 <item>
 	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4878563&tipobando=Avviso&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-27T12:00:00]]></link>
+	<link><![CDATA[http://siaps.soresa.it/portale/index.php/bandi?getdettaglio=yes&bando=4878563&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA&xslt=XSLT_BANDO_GARA&scadenzaBando=2026-12-27T12:00:00]]></link>
 	<category>Avviso</category>
 	<pubDate>22/12/2026</pubDate>
 	
@@ -31,7 +31,7 @@ CONSULTAZIONE PRELIMINARE DI MERCATO, AI SENSI DELL&#39; ex art.77 del D.Lgs. n&
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -417,4 +417,4 @@ AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO (ART. 77, DEL D. LGS. 36/2023) PR
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
 	<afs:ambito><![CDATA[]]></afs:ambito>
 	<afs:CPV><![CDATA[]]></afs:CPV>
-	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorso
+	<afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOp

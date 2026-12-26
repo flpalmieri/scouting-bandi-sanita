@@ -1,161 +1,7 @@
 {
- "aggiornato_il": "2026-12-25T11:57:56+00:00",
- "totale": 224,
+ "aggiornato_il": "2026-12-26T11:28:40+00:00",
+ "totale": 217,
  "opportunita": [
-  {
-   "id": "empulia:2973576",
-   "fonti": [
-    "EmPULIA"
-   ],
-   "titolo": "Procedura negoziata, ai sensi dell’art. 76 comma 4 lettera b) del D.lgs. 36/2023, per la centralizzazione dei sistemi di monitoraggio del D.E.U. e della Medicina d’Urgenza del Policlinico di Foggia attraverso l’accorpamento delle centrali di monitoraggio esistenti, con aggiornamenti hardware e software ed implementazione di nuove forniture di centrali ed apparecchiature biomediche d’avanguardia, a valere sul finanziamento PR PUGLIA FESR – FSE 2021–2027 - Azione 8.5 “Rafforzamento della rete territoriale dei servizi sanitari, della rete dell’emergenza urgenza e riduzione delle diseguaglianze nell’accesso ai servizi” CUP G74E25002120006 - RICHIESTA PREVENTIVO DI SPESA.",
-   "ente": "A.O.U. Ospedali Riuniti FOGGIA",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-11-20",
-   "importo": 250000.0,
-   "cpv": [
-    "33195000"
-   ],
-   "cig": [
-    "BDE82B0A6B"
-   ],
-   "tipo": "bando",
-   "link": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio%20Bando%20di%20Gara.aspx?getdettaglio=yes&bando=2973576&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-11-25T12:00:00",
-   "regione": "Puglia",
-   "motivo_match": "Ente sanitario + oggetto IT ('software')",
-   "descrizione": "Centralizzazione sistemi di monitoraggio Medicina d'Urgenza D.E.U.",
-   "primo_rilevamento": "2026-11-20",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "empulia:2939614",
-   "fonti": [
-    "EmPULIA"
-   ],
-   "titolo": "Bando Rettificato - PROCEDURA NEGOZIATA TELEMATICA, AI SENSI DEGLI DELL’ART. 76 COMMA 2, LETT. B), N. 2 del D.LGS. 36/2023 s.m.i. PER L'ACQUISIZIONE DELL'INTEGRAZIONE DI NUOVE SEDI ALL'INTERNO DELLA RETE MPLS INFRATEL, DEDICATA ALLA ASL DI BARI, ATTUALMENTE GESTITA DALL'OPERATORE FASTWEB",
-   "ente": "ASL BA",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-10-29",
-   "importo": 1024430.2,
-   "cpv": [
-    "72720000"
-   ],
-   "cig": [
-    "BD9286C303"
-   ],
-   "tipo": "bando",
-   "link": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio%20Bando%20di%20Gara.aspx?getdettaglio=yes&bando=2939614&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-11-25T12:00:00",
-   "regione": "Puglia",
-   "motivo_match": "Ente sanitario + CPV IT (72720000)",
-   "descrizione": "PROCEDURA NEGOZIATA TELEMATICA, AI SENSI DEGLI DELL’ART. 76 COMMA 2, LETT. B), N. 2 del D.LGS. 36/2023 s.m.i.",
-   "primo_rilevamento": "2026-11-10",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "stella-cons:24387872",
-   "fonti": [
-    "STELLA Lazio"
-   ],
-   "titolo": "Fornitura licenze ArcSight",
-   "ente": "ASL Roma 2",
-   "scadenza": "2026-11-25",
-   "pubblicazione": null,
-   "importo": null,
-   "cpv": [],
-   "cig": [],
-   "tipo": "consultazione di mercato",
-   "link": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_CONSULTAZIONE_PORTALE&id_doc=24387872",
-   "regione": "Lazio",
-   "motivo_match": "Ente sanitario + oggetto IT ('licenze')",
-   "descrizione": "FORNITURA DI LICENZE IN MODALITA’ PERPETUA DEL PRODOTTO SOFTWARE ARCSIGHT LOGGER, MANUTENZIONE DELLE LICENZE GIA’ IN POSSESSO DELLA ASL ROMA 2 E GIORNATE DI SUPPORTO SPECIALISTICO",
-   "primo_rilevamento": "2026-11-20",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "stella:24381034",
-   "fonti": [
-    "STELLA Lazio"
-   ],
-   "titolo": "Procedura negozia, ai sensi dell’art. 50, comma 1, let. e), del D.Lgs. n. 36/2023, per l’affidamento della del servizio per le Migrazioni linee ISDN in VOIP (decommissioning) dell’ASL Roma 6",
-   "ente": "ASL Roma 6",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-11-16",
-   "importo": 255000.0,
-   "cpv": [
-    "72000000"
-   ],
-   "cig": [],
-   "tipo": "bando",
-   "link": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_GARA_PORTALE&id_doc=24381034",
-   "regione": "Lazio",
-   "motivo_match": "Ente sanitario + CPV IT (72000000)",
-   "descrizione": "Procedura negozia, ai sensi dell’art. 50, comma 1, let. e), del D.Lgs. n. 36/2023, per l’affidamento della del servizio per le Migrazioni linee ISDN in VOIP (decommissioning) dell’ASL Roma 6\nProcedura: Negoziata (Invito)",
-   "primo_rilevamento": "2026-11-20",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "sintel:226465183",
-   "fonti": [
-    "Sintel"
-   ],
-   "titolo": "INDAGINE DI MERCATO PER LA FORNITURA IN AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) D.LGS. 36/2023, DA AGGIUDICARSI CON IL CRITERIO DELLA NEGOZIAZIONE, DELL’APPALTO AVENTE AD OGGETTO L’ACQUISIZIONE DI SERVIZI PROFESSIONALI, MEDIANTE RILASCIO DI LICENZE D’USO ANNUALI, COMPRENSIVE DELLA FORMAZIONE, PER IL MANTENIMENTO E L’AMPLIAMENTO DELLA PIATTAFORMA DI BUSINESS INTELLIGENCE AZIENDALE",
-   "ente": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-11-11",
-   "importo": 71000.0,
-   "cpv": [],
-   "cig": [],
-   "tipo": "avviso esplorativo",
-   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226465183",
-   "regione": "Veneto",
-   "motivo_match": "Ente sanitario + oggetto IT ('LICENZE D’USO')",
-   "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
-   "primo_rilevamento": "2026-11-13",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "sintel:226189839",
-   "fonti": [
-    "Sintel"
-   ],
-   "titolo": "CONSULTAZIONE PRELIMINARE DI MERCATO AI FINI DELLA VERIFICA DEI PRESUPPOSTI PER L’ESPLETAMENTO DI UNA PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO AI SENSI DELL’ART. 76, CO. 2, LETT. B), DEL D.LGS. N. 36 DEL 2023, PER L’AFFIDAMENTO DEI SERVIZI DI MANUTENZIONE E ASSISTENZA TECNICA SUI MODULI SOFTWARE “SIO”, “SIA” E “SISTE” IN USO PRESSO L’AZIENDA ULSS N. 9 SCALIGERA PER IL BIENNIO 2027-2028",
-   "ente": "AZIENDA ULSS N. 9 SCALIGERA",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-11-09",
-   "importo": null,
-   "cpv": [],
-   "cig": [],
-   "tipo": "consultazione di mercato",
-   "link": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226189839",
-   "regione": "Veneto",
-   "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
-   "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
-   "primo_rilevamento": "2026-11-13",
-   "ultimo_rilevamento": "2026-11-25"
-  },
-  {
-   "id": "startsan:625247",
-   "fonti": [
-    "START Sanità Toscana"
-   ],
-   "titolo": "PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76 COMMA 2 LETT. B) DEL D. LGS. 36/2023 E SMI, PER LA STIPULA DI UNA CONVENZIONE TRIENNALE, PER LA FORNITURA IN NOLEGGIO DI HW E SW INTEGRATIVI DEL SISTEMA PET-TC DESTINATO ALLA UOC MEDICINA NUCLEARE DEL PRESIDIO OSPEDALIERO DI LIVORNO DELL’AZIENDA USL TOSCANA NORD OVEST",
-   "ente": "ESTAR",
-   "scadenza": "2026-11-25",
-   "pubblicazione": "2026-11-18",
-   "importo": 512500.0,
-   "cpv": [
-    "48000000"
-   ],
-   "cig": [
-    "BDDE905AD9"
-   ],
-   "tipo": "bando",
-   "link": "https://www.sanita.start.toscana.it/portalegare/index.php/bandi?getdettaglio=yes&bando=625247&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-11-25T17:00:00",
-   "regione": "Toscana",
-   "motivo_match": "Ente sanitario + CPV IT (48000000)",
-   "descrizione": "FORNITURA IN NOLEGGIO DI HW E SW INTEGRATIVI DEL SISTEMA PET-TC",
-   "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-11-25"
-  },
   {
    "id": "sintel:226877383",
    "fonti": [
@@ -234,7 +80,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('HW/SW')",
    "descrizione": "CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA IN NOLEGGIO DI SISTEMI HW/SW PER CONVALIDA DEL CONGELAMENTO PLASMA, DEL TRASPOSTO E CONSERVAZIONE DEL SANGUE E DELLA CENTRIFUGAZIONE SACCHE DI SANGUE.",
    "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "intercenter:885228cd3389",
@@ -299,7 +145,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72500000)",
    "descrizione": null,
    "primo_rilevamento": "2026-10-27",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:751690-2026",
@@ -1466,7 +1312,7 @@
    "motivo_match": "Oggetto sanitario ('sanitari') + oggetto IT ('software')",
    "descrizione": "CPM servizi di manutenzione hw/sw Oracle",
    "primo_rilevamento": "2026-11-30",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "empulia:2982122",
@@ -2256,7 +2102,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('ICT')",
    "descrizione": "Pubblicazione: 11.12.2026; Scadenza: 18.12.2026 00:00:00",
    "primo_rilevamento": "2026-12-11",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "stella-cons:26976654",
@@ -2920,7 +2766,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('PIATTAFORMA SOFTWARE')",
    "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228027977",
@@ -2940,7 +2786,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('TELEMEDICIN')",
    "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-14",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "siaps:4869001",
@@ -2962,7 +2808,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72250000)",
    "descrizione": null,
    "primo_rilevamento": "2026-12-14",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "empulia:3027417",
@@ -2986,7 +2832,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('app')",
    "descrizione": "Procedura negoziata telematica (art. 76, comma 2 lett. b del D. lgs. n. 36/2023 e ss.mm.ii, per l'affidamento della fornitura periodica e continuativa di materiale di consumo per la durata di 24 mesi da utilizzare per il funzionamento app. Prismax",
    "primo_rilevamento": "2026-12-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "stella:26976656",
@@ -3010,7 +2856,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72268000)",
    "descrizione": "Procedura negoziata, ex art. 50, comma 1, lett. e) D.Lgs. 36/2023, finalizzata all'affidamento della fornitura di una soluzione software per la gestione dei sistemi ALPI e delle prestazioni aggiuntive\nProcedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-11",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "intercenter:6c8334d43f6f",
@@ -3032,7 +2878,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('software')",
    "descrizione": "IOR - PN ai sensi dell’art. 76 comma 2 lettera b) del D.lgs 36/2023 per all’acquisizione di servizi di manutenzione, assistenza ordinaria e straordinaria dei software e servizi dedicati all’uso dei palmari bordo letto, applicativo web per stampa braccialetti paziente e software controllo somministrazione antiblastici.; Lotti: manutenzione e assistenza software antiblastici; Procedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-17",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "stella-cons:26982329",
@@ -3052,7 +2898,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('CYBER')",
    "descrizione": null,
    "primo_rilevamento": "2026-12-16",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "empulia:3014075",
@@ -3076,7 +2922,7 @@
    "motivo_match": "Oggetto sanitario ('sanitari') + CPV IT (72267100)",
    "descrizione": "PN servizi manutenzione Oracle",
    "primo_rilevamento": "2026-12-14",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228221796",
@@ -3096,7 +2942,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('Software')",
    "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-16",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228347690",
@@ -3116,7 +2962,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Affidamento diretto previa richiesta di preventivi; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-18",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228255666",
@@ -3136,7 +2982,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-17",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228047404",
@@ -3156,7 +3002,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-14",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "intercenter:2c9067b39432",
@@ -3178,7 +3024,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('PACS')",
    "descrizione": "PROCEDURA NEGOZIATA AI SENSI DELL’ART. 76, COMMA 2, LETT. B) DEL D.LGS. 36/2023 PER LA FORNITURA DI UN SERVIZIO TRIENNALE DI MANUTENZIONE SU SW CIS PACS SUITESTENSA IN USO ALL’AZIENDA USL DI FERRARA E ALL’AZIENDA OSPEDALIERO-UNIVERSITARIA DI FERRARA.; Lotti: Servizi di manutenzione su SW CIS PACS SUITESTENSA; Procedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-16",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:811712-2026",
@@ -3220,7 +3066,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228540005",
@@ -3240,7 +3086,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228541130",
@@ -3260,7 +3106,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228542321",
@@ -3280,7 +3126,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('APPLICATIV')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228453341",
@@ -3300,7 +3146,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('software')",
    "descrizione": "Tipo Sintel: Affidamento diretto previa richiesta di preventivi; Ambito: forniture/servizi sanitari",
    "primo_rilevamento": "2026-12-21",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228478950",
@@ -3320,7 +3166,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('Cloud') - da verificare",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228438528",
@@ -3340,7 +3186,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-21",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:227577638",
@@ -3360,7 +3206,7 @@
    "motivo_match": "Oggetto sanitario ('farmac') + oggetto IT ('telemedicin')",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: servizi sociali e altri servizi",
    "primo_rilevamento": "2026-12-04",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "intercenter:9ae3ab3d8b66",
@@ -3382,7 +3228,7 @@
    "motivo_match": "Oggetto sanitario ('AUSL') + oggetto IT ('sistema informativ')",
    "descrizione": "Acquisto ai sensi dell'art.50 comma 1 lett. b) del D.Lgs. n.36/2023 del sistema informativo DOC2Res per l'Ente di ricerca dell'AUSL di Reggio Emilia IRCCS di durata biennale.; Procedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228540106",
@@ -3402,7 +3248,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228207766",
@@ -3422,7 +3268,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-16",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:227030582",
@@ -3442,7 +3288,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('DIGITALIZZAZION')",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-26",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:839971-2026",
@@ -3488,7 +3334,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72261000)",
    "descrizione": "INDAGINE DI MERCATO, AI SENSI DELL’ART. 77 DEL D.LGS N. 36/2023, VOLTA A CONFERMARE L’ESISTENZA DEI PRESUPPOSTI CHE CONSENTANO IL RICORSO ALLA PROCEDURA NEGOZIATA, SENZA PREVIA PUBBLICAZIONE DEL BANDO, AI SENSI DELL’ART. 76, COMMA 2, LETT. B), PUNTO 2) DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE, ASSISTENZA SPECIALISTICA E SUPPORTO APPLICATIVO DEL SISTEMA INFORMATICO SANITARIO IN USO PRESSO L’A.O. COMPLESSO OSPEDALIERO SAN GIOVANNI ADDOLORATA - DURATA 24 MESI",
    "primo_rilevamento": "2026-12-01",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "startsan-cons:644186",
@@ -3508,7 +3354,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('LIS')",
    "descrizione": "CMP MAN SERV TECHNIDATA",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:674254-2026",
@@ -3623,7 +3469,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('piattaforma web')",
    "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-18",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228533210",
@@ -3643,7 +3489,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('software')",
    "descrizione": "Tipo Sintel: Procedura negoziata senza bando; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "startsan-cons:629667",
@@ -3663,7 +3509,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('LICENZE')",
    "descrizione": "CPM PER FORNITURA DI LICENZE MODULI AI PER ELABORAZIONI IMMAGINI",
    "primo_rilevamento": "2026-11-27",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "startsan-cons:641869",
@@ -3683,7 +3529,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('RIS')",
    "descrizione": "3^ CPM RIS PACS PER L’AUSL TOSCANA NORD OVEST, L’AOU PISANA E ISPRO",
    "primo_rilevamento": "2026-12-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228425480",
@@ -3703,7 +3549,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SISTEMA INFORMATIV')",
    "descrizione": "Tipo Sintel: Manifestazione di interesse; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:744682-2026",
@@ -3750,7 +3596,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72000000)",
    "descrizione": null,
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-24"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:861168-2026",
@@ -3798,7 +3644,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72250000)",
    "descrizione": "Richiesta di una proposta tecnico economica per l’erogazione del servizio di assistenza, manutenzione e personalizzazione del Software Applicativo Cartella Clinica Elettronica in uso presso l’Istituto INMI “Lazzaro Spallanzani” per un periodo di 24 mesi\nProcedura: Negoziata (Invito)",
    "primo_rilevamento": "2026-12-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228537318",
@@ -3818,7 +3664,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('digitalizzazion')",
    "descrizione": "Tipo Sintel: Multilotto; Ambito: dispositivi medici",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:801033-2026",
@@ -3880,7 +3726,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('SOFTWARE')",
    "descrizione": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO EX ART. 77 DEL D.LGS. 36/2023 FINALIZZATO ALL’ INDIVIDUAZIONE DI OPERATORI ECONOMICI PRESENTI SUL MERCATO PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE FULL RISK DI N. 2 ACCELERATORI LINEARI E DEL SISTEMA HARDWARE E SOFTWARE ARIA - ECLIPSE, IN USO PRESSO LA U.O.C. RADIOTERAPIA DEL PO DI RIETI.",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228356346",
@@ -3900,7 +3746,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('INFORMATIC')",
    "descrizione": "Tipo Sintel: Indagine di mercato; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:864508-2026",
@@ -3944,7 +3790,7 @@
    "motivo_match": "Oggetto sanitario ('sanitari') + oggetto IT ('digitalizzazion')",
    "descrizione": "BANDO RETTIFICATO - Appalto specifico (SDA) - Affidamento dei servizi di digitalizzazione e stoccaggio di documentazione sanitaria e amministrativa; Procedura: Ristretta (Invito)",
    "primo_rilevamento": "2026-11-26",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "startsan:635671",
@@ -3968,7 +3814,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72416000)",
    "descrizione": "Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l’affidamento della “fornitura in locazione operativa dei servizi in Saas della Piattaforma E-Learning del Laboratorio Regionale per la Formazione Sanitaria FORMAS\"",
    "primo_rilevamento": "2026-12-11",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:863292-2026",
@@ -4010,7 +3856,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('INFORMATIC')",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-16",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:227649545",
@@ -4030,7 +3876,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('Cyber') - da verificare",
    "descrizione": "Tipo Sintel: Multilotto; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-05",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:882640-2026",
@@ -4052,7 +3898,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72300000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-18",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:881469-2026",
@@ -4075,7 +3921,7 @@
    "motivo_match": "Ente sanitario + CPV IT (48771000)",
    "descrizione": null,
    "primo_rilevamento": "2026-12-18",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "giada:371116",
@@ -4099,7 +3945,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('applicativ')",
    "descrizione": null,
    "primo_rilevamento": "2026-12-17",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:893450-2026",
@@ -4121,7 +3967,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72224000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:883863-2026",
@@ -4145,7 +3991,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72253000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-18",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:902232-2026",
@@ -4167,7 +4013,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72260000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "startsan:638623",
@@ -4191,7 +4037,7 @@
    "motivo_match": "Ente sanitario + CPV IT (48600000)",
    "descrizione": "Procedura aperta per l'affidamento della “fornitura in locazione operativa di un sistema di Mobility Indoor” per l’Azienda AOUS",
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:891332-2026",
@@ -4213,7 +4059,7 @@
    "motivo_match": "Ente sanitario + CPV IT (48600000)",
    "descrizione": null,
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228258166",
@@ -4233,7 +4079,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('informatic') - da verificare",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-21",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:228586542",
@@ -4253,7 +4099,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('Sistema Informativ') - da verificare",
    "descrizione": "Tipo Sintel: Procedura Aperta; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:896214-2026",
@@ -4275,7 +4121,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72200000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:892816-2026",
@@ -4298,7 +4144,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (48820000) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sardegnacat:1163895",
@@ -4320,7 +4166,7 @@
    "motivo_match": "Oggetto sanitario ('SANITARI') + oggetto IT ('INFORMATIZZAT')",
    "descrizione": null,
    "primo_rilevamento": "2026-12-23",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:899831-2026",
@@ -4343,7 +4189,7 @@
    "motivo_match": "Soggetto aggregatore + CPV IT (72222100) - da verificare",
    "descrizione": null,
    "primo_rilevamento": "2026-12-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:207615667",
@@ -4363,7 +4209,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('informatic') - da verificare",
    "descrizione": "Tipo Sintel: Sistema Dinamico di Acquisizione - Bando istitutivo; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:217957222",
@@ -4383,7 +4229,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('licenze software') - da verificare",
    "descrizione": "Tipo Sintel: Sistema Dinamico di Acquisizione - Bando istitutivo; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:222659368",
@@ -4403,7 +4249,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('informatic') - da verificare",
    "descrizione": "Tipo Sintel: Sistema Dinamico di Acquisizione - Bando istitutivo; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "sintel:225416241",
@@ -4423,7 +4269,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('licenze software') - da verificare",
    "descrizione": "Tipo Sintel: Sistema Dinamico di Acquisizione - Bando istitutivo; Ambito: forniture/servizi",
    "primo_rilevamento": "2026-11-19",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:560155-2026",
@@ -4549,7 +4395,7 @@
    "motivo_match": "Ente sanitario + CPV IT (72611000)",
    "descrizione": null,
    "primo_rilevamento": "2026-12-01",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "areacom:9b5a3eddcc4f",
@@ -4571,7 +4417,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('Licenze') - da verificare",
    "descrizione": "DATA PUBBLICAZIONE: 24/11/2026\nDATA SCADENZA: \nTIPOLOGIA: Forniture\nIMPORTO: \nCIG: BDF3EBD9A1",
    "primo_rilevamento": "2026-11-24",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "areacom:9e6099fa8db7",
@@ -4593,7 +4439,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('Licenze d’uso') - da verificare",
    "descrizione": "DATA PUBBLICAZIONE: 22/12/2026\nDATA SCADENZA: \nTIPOLOGIA: Forniture\nIMPORTO: \nCIG: BE6F639249",
    "primo_rilevamento": "2026-12-22",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "areacom:df7ee6fe62d3",
@@ -4615,7 +4461,7 @@
    "motivo_match": "Soggetto aggregatore + oggetto IT ('applicativ') - da verificare",
    "descrizione": "DATA PUBBLICAZIONE: 10/12/2026\nDATA SCADENZA: \nTIPOLOGIA: Servizi\nIMPORTO: \nCIG: BE390621C3",
    "primo_rilevamento": "2026-12-10",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "ted:722587-2026",
@@ -4703,7 +4549,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('licenza d’uso')",
    "descrizione": "DATA PUBBLICAZIONE: 12/02/2026",
    "primo_rilevamento": "2026-10-13",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "uslumbria1:546ea13c0804",
@@ -4725,7 +4571,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('cloud')",
    "descrizione": "DATA PUBBLICAZIONE: 07/08/2025",
    "primo_rilevamento": "2026-10-13",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "uslumbria1:6dd9664313c5",
@@ -4765,7 +4611,7 @@
    "motivo_match": "Ente sanitario + oggetto IT ('DIGITALIZZAZION')",
    "descrizione": "DATA PUBBLICAZIONE: 26/06/2025",
    "primo_rilevamento": "2026-10-13",
-   "ultimo_rilevamento": "2026-12-25"
+   "ultimo_rilevamento": "2026-12-26"
   },
   {
    "id": "uslumbria2:5137a51e173c",
