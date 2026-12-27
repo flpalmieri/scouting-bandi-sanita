@@ -3,19 +3,19 @@
   "righe_prima_pagina": 10,
   "elementi_per_pagina": "200",
   "pagine_lette": 2,
-  "righe_lette": 221
+  "righe_lette": 222
  },
  "lombardia_ambito_4": {
-  "righe_prima_pagina": 63,
+  "righe_prima_pagina": 62,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 63
+  "righe_lette": 62
  },
  "lombardia_ambito_5": {
-  "righe_prima_pagina": 31,
+  "righe_prima_pagina": 30,
   "elementi_per_pagina": "200",
   "pagine_lette": 1,
-  "righe_lette": 31
+  "righe_lette": 30
  },
  "lombardia_ambito_7": {
   "righe_prima_pagina": 100,
@@ -42,10 +42,10 @@
   "righe_lette": 17
  },
  "lombardia": {
-  "righe_lette": 485,
+  "righe_lette": 484,
   "enti_sanitari": {
    "AZIENDA REGIONALE PER L'INNOVAZIONE E GLI ACQUISTI S.P.A.": 11,
-   "ASST DEI SETTE LAGHI": 10,
+   "ASST DEI SETTE LAGHI": 9,
    "FONDAZIONE IRCCS POLICLINICO SAN MATTEO PAVIA": 9,
    "ASST OVEST MILANESE": 8,
    "FONDAZIONE IRCCS ISTITUTO NAZIONALE DEI TUMORI": 8,
@@ -61,13 +61,13 @@
    "ASST DELLA VALCAMONICA": 4,
    "ASST DELLA VALLE OLONA": 4,
    "ASST DI LODI": 4,
-   "ASST RHODENSE": 4,
    "ATS DELLA CITTA METROPOLITANA DI MILANO": 4,
    "FONDAZIONE IRCCS CA' GRANDA - OSPEDALE MAGGIORE POLICLINICO": 4,
    "ISTITUTO ZOOPROFILATTICO SPERIMENTALE DELLA LOMBARDIA E DELL'EMILIA ROMAGNA \"BRUNO UBERTINI\"": 4,
    "A.S.P. - ISTITUTI MILANESI MARTINITT E STELLINE E PIO ALBERGO TRIVULZIO": 3,
    "ASST DI BERGAMO OVEST": 3,
    "ASST NORD MILANO": 3,
+   "ASST RHODENSE": 3,
    "ASST CENTRO SPECIALISTICO ORTOPEDICO TRAUMATOLOGICO GAETANO PINI/CTO": 2,
    "ASST DELLA FRANCIACORTA": 2,
    "ASST DELLA VALTELLINA E DELL'ALTO LARIO": 2,
@@ -81,7 +81,7 @@
    "ASST FATEBENEFRATELLI SACCO": 1,
    "ASST SANTI PAOLO E CARLO": 1
   },
-  "procedure_altri_enti": 335,
+  "procedure_altri_enti": 336,
   "altri_enti": {
    "CENTRALE UNICA DI COMMITTENZA AREA VASTA BRESCIA - PROVINCIA DI BRESCIA": 16,
    "COMUNE DI MILANO": 11,
@@ -147,6 +147,7 @@
    "SERVIZI COMUNALI SPA": 2,
    "UNIONE DEI COMUNI CASTELLI MORENICI": 2,
    "YGEA SRL": 2,
+   "ACCADEMIA DI BELLE ARTI DI BRERA": 1,
    "AGENZIA METROPOLITANA PER LA FORMAZIONE, L'ORIENTAMENTO E IL LAVORO": 1,
    "AGENZIA PER IL TRASPORTO PUBBLICO LOCALE DEL BACINO DELLA CITTÀ METROPOLITANA DI MILANO, MONZA E BRIANZA, LODI E PAVIA": 1,
    "AGESP S.P.A.": 1,
