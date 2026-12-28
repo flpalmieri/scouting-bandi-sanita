@@ -1,24 +1,6 @@
 {
- "totale_dichiarato": 74,
+ "totale_dichiarato": 73,
  "righe": [
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Comunità Sile",
-   "protocollo": "",
-   "titolo": "Procedura aperta per l'affidamento, mediante Accordo quadro, del servizio sostitutivo della mensa mediante buoni pasto",
-   "tipologia": "Forniture",
-   "scadenza": "28/12/2026 10:00",
-   "id": "26416"
-  },
-  {
-   "procedura": "UE - Procedura Negoziata previa pubblicazione di avviso",
-   "ente": "Fondazione Teatro Nuovo Giovanni da Udine",
-   "protocollo": "",
-   "titolo": "servizio manutenzione impianti Fondazione Teatro Nuovo Giovanni da Udine",
-   "tipologia": "Servizi",
-   "scadenza": "28/12/2026 12:00",
-   "id": "26476"
-  },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "Comunità Sile",
@@ -83,15 +65,6 @@
    "id": "23508"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
-   "protocollo": "",
-   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24957"
-  },
-  {
    "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -120,6 +93,15 @@
   },
   {
    "procedura": "Manifestazione di Interesse",
+   "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
+   "protocollo": "",
+   "titolo": "servizi di sterilizzazione e di inserimento di microchip a gatti domestici di soggetti residenti presso uno dei Comuni del territorio di ASUGI con ISEE di valore pari o inferiore a € 30.000,00",
+   "tipologia": "Servizi",
+   "scadenza": "31/12/2026 23:59",
+   "id": "24957"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
    "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
    "titolo": "ISTRUTTORIA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA CO-PROGETTAZIONE DEI SERVIZI EDUCATIVI DEL SERVIZIO SOCIALE DEI COMUNI DEL MEDIO FRIULI. INDIZIONE PROCEDURA E APPROVAZIONE ATTI",
@@ -137,15 +119,6 @@
    "id": "26373"
   },
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "CONSORZIO DI SVILUPPO ECONOMICO LOCALE DELL'AREA GIULIANA",
-   "protocollo": "",
-   "titolo": "servizio di consulenza del lavoro",
-   "tipologia": "Servizi",
-   "scadenza": "11/01/2027 12:00",
-   "id": "26527"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -153,6 +126,15 @@
    "tipologia": "Servizi",
    "scadenza": "11/01/2027 12:00",
    "id": "26158"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "CONSORZIO DI SVILUPPO ECONOMICO LOCALE DELL'AREA GIULIANA",
+   "protocollo": "",
+   "titolo": "servizio di consulenza del lavoro",
+   "tipologia": "Servizi",
+   "scadenza": "11/01/2027 12:00",
+   "id": "26527"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -192,21 +174,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "AVVISO PUBBLICO DI RICERCA DI MERCATO PER LA CONCESSIONE DI SPAZI DELL’IMMOBILE DI PROPRIETÀ REGIONALE SITO IN UDINE, VIALE UNGHERIA N. 43 DENOMINATO “CASA DELLO STUDENTE” A GESTORI DI INFRASTRUTTURE DI COMUNICAZIONE ELETTRONICA",
-   "tipologia": "Servizi",
-   "scadenza": "15/01/2027 12:00",
-   "id": "26479"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
    "titolo": "ID 8546 - Servizio di manutenzione ed assistenza tecnica sugli impianti dei Data Center di Trieste e Palmanova",
    "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
    "id": "26259"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "AVVISO PUBBLICO DI RICERCA DI MERCATO PER LA CONCESSIONE DI SPAZI DELL’IMMOBILE DI PROPRIETÀ REGIONALE SITO IN UDINE, VIALE UNGHERIA N. 43 DENOMINATO “CASA DELLO STUDENTE” A GESTORI DI INFRASTRUTTURE DI COMUNICAZIONE ELETTRONICA",
+   "tipologia": "Servizi",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26479"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -230,19 +212,19 @@
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "24FAR001.91.CUC - Farmaci - LINKUET -DPC",
+   "titolo": "24FAR001.90.CUC - Farmaci DAWNZERA - DPC",
    "tipologia": "Forniture",
    "scadenza": "15/01/2027 12:00",
-   "id": "26575"
+   "id": "26574"
   },
   {
    "procedura": "UE - Procedura Negoziata",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "24FAR001.90.CUC - Farmaci DAWNZERA - DPC",
+   "titolo": "24FAR001.91.CUC - Farmaci - LINKUET -DPC",
    "tipologia": "Forniture",
    "scadenza": "15/01/2027 12:00",
-   "id": "26574"
+   "id": "26575"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -329,6 +311,15 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
+   "titolo": "26FAR003.CUC FARMACI E ALTRI PRODOTTI URGENTI NON PREVEDIBILI PER GLI ENTI DEL SSR",
+   "tipologia": "Forniture",
+   "scadenza": "25/01/2027 12:00",
+   "id": "26565"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
    "titolo": "Servizi di organizzazione e gestione dei viaggi di istruzione, ecc. 2^ ed., n. iniziativa 26PGR281",
    "tipologia": "Servizi",
    "scadenza": "25/01/2027 12:00",
@@ -362,15 +353,6 @@
    "id": "26426"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8503 - FORNITURA IN MODALITÀ SAAS DI UNA PIATTAFORMA PER LA GESTIONE DEI BENEFICI ECONOMICI E DEI SERVIZI AGLI STUDENTI UNIVERSITARI E DEGLI ITS DEL FRIULI VENEZIA GIULIA",
-   "tipologia": "Servizi",
-   "scadenza": "26/01/2027 12:00",
-   "id": "26398"
-  },
-  {
    "procedura": "Procedura non europea",
    "ente": "Open Leader S. Cons. a r.l.",
    "protocollo": "",
@@ -378,6 +360,15 @@
    "tipologia": "Servizi",
    "scadenza": "26/01/2027 12:00",
    "id": "26543"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8503 - FORNITURA IN MODALITÀ SAAS DI UNA PIATTAFORMA PER LA GESTIONE DEI BENEFICI ECONOMICI E DEI SERVIZI AGLI STUDENTI UNIVERSITARI E DEGLI ITS DEL FRIULI VENEZIA GIULIA",
+   "tipologia": "Servizi",
+   "scadenza": "26/01/2027 12:00",
+   "id": "26398"
   },
   {
    "procedura": "Procedura non europea",
@@ -419,15 +410,6 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
-   "titolo": "Progetto SCINTILLE – Redazione del Progetto di Fattibilità Tecnico – Economica (PFTE), comprensivo di prestazioni specialistiche, con opzione di affidamento della progettazione esecutiva per l'intervento di: “Riqualificazione del Giardino Basevi e dello sp",
-   "tipologia": "Servizi",
-   "scadenza": "29/01/2027 12:30",
-   "id": "26512"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "COMUNE DI TRIESTE",
-   "protocollo": "",
    "titolo": "Codice opera 26089 Lavori di Ampliamento dell'infrastruttura di banda larga e della videosorveglianza per la sicurezza del territorio di Trieste zona Valmaura e Giarizzole",
    "tipologia": "Lavori",
    "scadenza": "29/01/2027 12:30",
@@ -435,12 +417,12 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "ente": "COMUNE DI TRIESTE",
    "protocollo": "",
-   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
-   "tipologia": "Forniture",
-   "scadenza": "01/02/2027 12:00",
-   "id": "26552"
+   "titolo": "Progetto SCINTILLE – Redazione del Progetto di Fattibilità Tecnico – Economica (PFTE), comprensivo di prestazioni specialistiche, con opzione di affidamento della progettazione esecutiva per l'intervento di: “Riqualificazione del Giardino Basevi e dello sp",
+   "tipologia": "Servizi",
+   "scadenza": "29/01/2027 12:30",
+   "id": "26512"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -450,6 +432,15 @@
    "tipologia": "Lavori",
    "scadenza": "01/02/2027 12:00",
    "id": "26528"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
+   "tipologia": "Forniture",
+   "scadenza": "01/02/2027 12:00",
+   "id": "26552"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -570,21 +561,21 @@
   },
   {
    "procedura": "Altro",
-   "ente": "COMUNE DI REANA DEL ROJALE",
-   "protocollo": "",
-   "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2030 00:00",
-   "id": "23895"
-  },
-  {
-   "procedura": "Altro",
    "ente": "Comune di Muggia",
    "protocollo": "",
    "titolo": "AVVISO ALBO OPERATORI ECONOMICI",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 00:00",
    "id": "23067"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "COMUNE DI REANA DEL ROJALE",
+   "protocollo": "",
+   "titolo": "AVVISO AGLI OPERATORI ECONOMICI - COMUNE DI REANA DEL ROJALE",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2030 00:00",
+   "id": "23895"
   },
   {
    "procedura": "Procedura non europea",
@@ -606,12 +597,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
    "protocollo": "",
-   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
+   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "23766"
+   "id": "20672"
   },
   {
    "procedura": "Altro",
@@ -624,12 +615,12 @@
   },
   {
    "procedura": "Altro",
-   "ente": "CENTRO DI RIFERIMENTO ONCOLOGICO",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
    "protocollo": "",
-   "titolo": "Avviso Pubblico - Modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea.",
+   "titolo": "Avviso pubblico sulle modalità di scelta degli operatori economici nelle procedure di affidamento sotto la soglia di rilevanza europea",
    "tipologia": "Altro",
    "scadenza": "31/12/2030 23:59",
-   "id": "20672"
+   "id": "23766"
   },
   {
    "procedura": "Altro",

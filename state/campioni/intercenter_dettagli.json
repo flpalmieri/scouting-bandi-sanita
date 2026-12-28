@@ -42,7 +42,7 @@
   "title": "PROCEDURA TELEMATICA APERTA SOPRA SOGLIA COMUNITARIA PER L’AFFIDAMENTO DELLA GESTIONE INTEGRATA DEI SOFTWARE UTILIZZATI DAGLI UFFICI COMUNALI",
   "type": "BANDO_GARA_PORTALE",
   "ente_appaltante": "CENTRALE UNICA DI COMMITTENZA DEI COMUNI DI SALSOMAGGIORE TERME E FIDENZA",
-  "stato_procedura": "Pubblicato",
+  "stato_procedura": "Presentazione Offerte/Risposte",
   "importo_appalto": "1.020.199,60 €",
   "procedura_gara": "Aperta",
   "tipo_bando_gara": "Bando",
@@ -152,28 +152,6 @@
   "cig": []
  },
  {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19484391",
-  "title": "IOR - PN ai sensi dell’art. 76 comma 2 lettera b) del D.lgs 36/2023 per all’acquisizione di servizi di manutenzione, assistenza ordinaria e straordinaria dei software controllo somministrazione antiblastici.",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "AZIENDA USL DI BOLOGNA",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "140.000,00 €",
-  "procedura_gara": "Negoziata",
-  "tipo_bando_gara": "Invito",
-  "criterio": "Prezzo più basso",
-  "scadenza": "2026-12-30T11:00:00+00:00",
-  "pubdate": "2026-12-17T08:22:40+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE55146172",
-    "lotto": "1",
-    "descrizione": "manutenzione e assistenza software antiblastici"
-   }
-  ]
- },
- {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18845173",
   "title": "SERVIZIO ASSISTENZA TECNICA-SUPPORTO SISTEMISTICO SERVIZI INFORMATICI",
   "type": "BANDO_GARA_PORTALE",
@@ -207,6 +185,22 @@
   "criterio": null,
   "scadenza": "2027-01-18T11:00:00+00:00",
   "pubdate": "2026-12-23T15:29:35+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": []
+ },
+ {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19746089",
+  "title": "VERIFICA INFUNGIBILITA' - MANUTENZIONE SOFTWARE \"SCWEB\"",
+  "type": "BANDO_CONSULTAZIONE_PORTALE",
+  "ente_appaltante": "AZIENDA OSPEDALIERA-UNIVERSITARIA DI MODENA",
+  "stato_procedura": "Pubblicato",
+  "importo_appalto": null,
+  "procedura_gara": null,
+  "tipo_bando_gara": null,
+  "criterio": null,
+  "scadenza": "2027-01-12T17:00:00+00:00",
+  "pubdate": "2026-12-28T13:10:25+00:00",
   "sospeso": false,
   "in_sospensione": false,
   "cig": []

@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19507436", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-28T00:00:00+01:00", 
+      "Description": "SERVIZIO INERENTE AL \u201cPRESIDIO SOCIO-SANITARIO MOBILE A SUPPORTO DEL SERVIZIO DI PROSSIMIT\u00c0 INSTRADA\u201d NELL\u2019AMBITO DELLA REALIZZAZIONE DI INTERVENTI DI RIGENERAZIONE URBANA E SOCIALE", 
+      "Subject": [], 
+      "Title": "SERVIZIO INERENTE AL \u201cPRESIDIO SOCIO-SANITARIO MOBILE A SUPPORTO DEL SERVIZIO DI PROSSIMIT\u00c0 INSTRADA\u201d NELL\u2019AMBITO DELLA REALIZZAZIONE DI INTERVENTI DI RIGENERAZIONE URBANA E SOCIALE", 
+      "UID": "bb5ef1ff19b5486ba204cff1c49bcfef", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "SERVIZIO INERENTE AL \u201cPRESIDIO SOCIO-SANITARIO MOBILE A SUPPORTO DEL SERVIZIO DI PROSSIMIT\u00c0 INSTRADA\u201d NELL\u2019AMBITO DELLA REALIZZAZIONE DI INTERVENTI DI RIGENERAZIONE URBANA E SOCIALE", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-27T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19507436", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-21T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "SERVIZIO INERENTE AL \u201cPRESIDIO SOCIO-SANITARIO MOBILE A SUPPORTO DEL SERVIZIO DI PROSSIMIT\u00c0 INSTRADA\u201d NELL\u2019AMBITO DELLA REALIZZAZIONE DI INTERVENTI DI RIGENERAZIONE URBANA E SOCIALE", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19656788", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-24T00:00:00+01:00", 
@@ -92,6 +121,35 @@
       "scadenza_bando": "2027-01-12T12:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "AVVISO DI INDAGINE DI MERCATO PER LO SVOLGIMENTO DEL SERVIZIO  DI RITIRO, TRASPORTO E SMALTIMENTO DEI RIFIUTI SPECIALI PERICOLOSI E NON, PRODOTTI DALLA RETE ARPAE  PER LA DURATA DI 36 MESI", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19655414", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-28T00:00:00+01:00", 
+      "Description": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL\u2019ART. 50 COMMA 1, LETT. C), DEL D.LGS 36/2023, PER L'AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE STRADALE DI VIALE DANTE ALIGHIERI.", 
+      "Subject": [], 
+      "Title": "MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE STRADALE DI VIALE DANTE ALIGHIERI.", 
+      "UID": "1c1ca66878d3485da2c3918726972f57", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL\u2019ART. 50 COMMA 1, LETT. C), DEL D.LGS 36/2023, PER L'AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE STRADALE DI VIALE DANTE ALIGHIERI.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-27T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19655414", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-12T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE STRADALE DI VIALE DANTE ALIGHIERI.", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -240,18 +298,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19160136", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@19160136", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-10T00:00:00+01:00", 
       "Description": "MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI RIMOZIONE, CUSTODIA E RESTITUZIONE DEI VEICOLI  AI SENSI DELL\u2019ART. 159 DEL D. LGS. 285/1992 NEL TERRITORIO DEL COMUNE DI FINALE EMILIA", 
       "Subject": [], 
       "Title": "MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI RIMOZIONE, CUSTODIA E RESTITUZIONE DEI VEICOLI AI SENSI DELL\u2019ART. 159 DEL D. LGS. 285/1992 NEL TERRITORIO DEL COMUNE DI FINALE EMILIA", 
-      "UID": "8a9d154f601d46aaadd7920d7a181d6c", 
+      "UID": "9abb857dd1824a8caf30c32f61a5090b", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI RIMOZIONE, CUSTODIA E RESTITUZIONE DEI VEICOLI  AI SENSI DELL\u2019ART. 159 DEL D. LGS. 285/1992 NEL TERRITORIO DEL COMUNE DI FINALE EMILIA", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -755,47 +813,4 @@
       "image_field": "", 
       "image_scales": null, 
       "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-17T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Avviso esplorativo per manifestazione di interesse propedeutico all\u2019affidamento del servizio di conduzione e di manutenzione ordinaria e straordinaria degli impianti di riscaldamento e di condizionamento, nonch\u00e9 gestione degli impianti di trattamento", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@18147319", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-29T00:00:00+01:00", 
-      "Description": "Bando Rettificato -  AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO A TERZI DEL SERVIZIO DI SUPERVISIONE INDIVIDUALE E DI GRUPPO RIVOLTO AD ASSISTENTI SOCIALI IN IMPLEMENTAZIONE DEI LEPS \u201cSUPERVISIONE DEL PERSONALE DEI SERVIZI SOCIALI\u201d NELL'AMBITO DEL PIANO SOCIALE NAZIONALE E DEL FONDO NAZIONALE POLITICHE SOCIALI PER IL PERIODO 01/01/2027-31/12/2028 Scarica Allegati", 
-      "Subject": [], 
-      "Title": "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO A TERZI DEL SERVIZIO DI SUPERVISIONE INDIVIDUALE E DI GRUPPO RIVOLTO AD ASSISTENTI SOCIALI IN IMPLEMENTAZIONE DEI LEPS \u201cSUPERVISIONE DEL PERSONALE DEI SERVIZI SOCIALI\u201d NELL'Senza Titolo", 
-      "UID": "6335ff8945444c73846d3c062a529c67", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Bando Rettificato -  AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO A TERZI DEL SERVIZIO DI SUPERVISIONE INDIVIDUALE E DI GRUPPO RIVOLTO AD ASSISTENTI SOCIALI IN IMPLEMENTAZIONE DEI LEPS \u201cSUPERVISIONE DEL PERSONALE DEI SERVIZI SOCIALI\u201d NELL'AMBITO DEL PIANO SOCIALE NAZIONALE E DEL FONDO NAZIONALE POLITICHE SOCIALI PER IL PERIODO 01/01/2027-31/12/2028 Scarica Allegati", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-10-28T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18147319", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-16T13:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO A TERZI DEL SERVIZIO DI SUPERVISIONE INDIVIDUALE E DI GRUPPO RIVOLTO AD ASSISTENTI SOCIALI IN IMPLEMENTAZIONE DEI LEPS \u201cSUPERVISIONE DEL PERSONALE DEI SERVIZI SOCIALI\u201d NELL'Senza Titolo", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@17476641", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-10-30T00:00:00+01:00", 
-      "Description": "AVVISO DI MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DELL\u2019APPALTO PER LA FORNITURA E LA MANUTENZIONE DI AUSILI PER LA MOVIMENTAZIONE E L\u2019IGIENE DEGLI OSPITI DELLE STRUTTURE RESIDENZIALI E SEMIRESIDENZIALI PER ANZIANI DI ASP CITT\u00c0 DI BOLOGNA.", 
-      "Subject": [], 
-      "Title": "AVVISO DI MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DELL\u2019APPALTO PER LA FORNITURA E LA MANUTENZIONE DI AUSILI", 
-      "UID": "c5fe05e808424f33b0df2a6dd34f61c9", 
-      
+      "review_state":

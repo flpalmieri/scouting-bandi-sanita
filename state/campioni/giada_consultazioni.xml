@@ -5,45 +5,8 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>11</afs:totRecord>
+<afs:totRecord>12</afs:totRecord>
 <item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=370007&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-28T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>11/12/2026</pubDate>
-	
-	<description>
-fornitura quadriennale di materiale da destinare alle esigenze della UOC Risorse Umane (Ufficio Rilevazione Presenze) della ASL di Teramo&lt;strong&gt;Scadenza : 28/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI059211-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE012716]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[fornitura quadriennale di materiale da destinare alle esigenze della UOC Risorse Umane (Ufficio Rilevazione Presenze) della ASL di Teramo]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[ASL 4 - TERAMO]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-28T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[370007]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[l’affidamento della fornitura quadriennale di materiale da destinare alle esigenze della UOC Risorse Umane (Ufficio Rilevazione Presenze) della ASL di Teramo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:22:09.893]]></afs:dataUltimaModifica>
-<afs:DtPubblicazioneTecnical><![CDATA[2026-12-11T09:48:39]]></afs:DtPubblicazioneTecnical>
-</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371326&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -78,7 +41,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T14:36:05.803]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T14:14:00.823]]></afs:dataUltimaModifica>
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:40:51]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -115,7 +78,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-16T09:44:17.963]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:37:03.530]]></afs:dataUltimaModifica>
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:44:17]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -341,28 +304,28 @@ CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA PREDISPOSIZIONE DEL CAPITO
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T09:43:55]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368595&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-02-26T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=374826&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-15T10:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>07/12/2026</pubDate>
+	<pubDate>28/12/2026</pubDate>
 	
 	<description>
-Consultazione preliminare di mercato finalizzata alla definizione di indicatori di qualit&#224; da utilizzare, ai sensi degli artt.87 co.3, 108 co.1-4-6 e allegato II.8 del d.lgs. n.36/2023, nelle iniziative di gara aventi ad oggetto la fornitura di “Farmaci” da destinare alle Aziende Sanitarie della Regione Abruzzo&lt;strong&gt;Scadenza : 26/02/2027&lt;/strong&gt;
+Consultazione preliminare di mercato per la fornitura di materiale di “Stazioni chirurgiche per Faco-Vitrectomo unitamente a dispositivi medici dedicati e materiale vario”, destinato a soddisfare il fabbisogno quinquennale delle UU.OO.CC. Oculistica e l’U.O.S.D. Banca degli Occhi, per l’intera ASL1 Abruzzo.&lt;strong&gt;Scadenza : 15/01/2027&lt;/strong&gt;
 	</description>
 	
-	<afs:RegistroSistema><![CDATA[PI058519-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE012650]]></afs:Fascicolo>
+	<afs:RegistroSistema><![CDATA[PI061786-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE012940]]></afs:Fascicolo>
 	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
 	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato finalizzata alla definizione di indicatori di qualità da utilizzare, ai sensi degli artt.87 co.3, 108 co.1-4-6 e allegato II.8 del d.lgs. n.36/2023, nelle iniziative di gara aventi ad oggetto la fornitura di “Farmaci” da destinare alle Aziende Sanitarie della Regione Abruzzo]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[AreaCom - Agenzia regionale dell'Abruzzo per la Committenza]]></afs:DenominazioneEnte>
+	<afs:Oggetto><![CDATA[Consultazione preliminare di mercato per la fornitura di materiale di “Stazioni chirurgiche per Faco-Vitrectomo unitamente a dispositivi medici dedicati e materiale vario”, destinato a soddisfare il fabbisogno quinquennale delle UU.OO.CC. Oculistica e l’U.O.S.D. Banca degli Occhi, per l’intera ASL1 Abruzzo.]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[ASL 1 -  AVEZZANO-SULMONA-L'AQUILA]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[]]></afs:Contratto>
 	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2027-02-26T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-15T10:00:00]]></afs:DtScadenzaBandoTecnical>
 	
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[368595]]></afs:IdMsg>
+	<afs:IdMsg><![CDATA[374826]]></afs:IdMsg>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
@@ -370,17 +333,56 @@ Consultazione preliminare di mercato finalizzata alla definizione di indicatori 
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Consultazione indicatori qualità gare farmaci]]></afs:TitoloDocumento>
+	<afs:TitoloDocumento><![CDATA[Stazioni chirurgiche per Faco-Vitrectomo unitamente a dispositivi medici dedicati e materiale vario]]></afs:TitoloDocumento>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-07T09:32:37.417]]></afs:dataUltimaModifica>
-<afs:DtPubblicazioneTecnical><![CDATA[2026-12-07T09:32:37]]></afs:DtPubblicazioneTecnical>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T10:48:08.903]]></afs:dataUltimaModifica>
+<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T10:48:08]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=104964&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-04-02T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=374890&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-20T10:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>03/04/2024</pubDate>
+	<pubDate>28/12/2026</pubDate>
 	
 	<description>
-AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER LA FORMAZIONE DELL’ELENCO DI SOGGETTI IN POSSESS
+CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZA ALL’AFFIDAMENTO DELLA FORNITURA IN SERVICE DI SISTEMI AUTOMATICI DI RIEMPIMENTO CON FISSATIVO, FORMALDEIDE E CONSERVAZIONE DEI CAMPIONI ISTOLOGICI. 
+&lt;strong&gt;Scadenza : 20/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI061832-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE012945]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZA ALL’AFFIDAMENTO DELLA FORNITURA IN SERVICE DI SISTEMI AUTOMATICI DI RIEMPIMENTO CON FISSATIVO, FORMALDEIDE E CONSERVAZIONE DEI CAMPIONI ISTOLOGICI. 
+]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[ASL 3 - PESCARA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-20T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[374890]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T13:14:04.940]]></afs:dataUltimaModifica>
+<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T13:14:04]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368595&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-02-26T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>07/12/2026</pubDate>
+	
+	<description>
+Consultazione preliminare di mercato finalizzata alla definizione di indicatori di qualit&#224; da
