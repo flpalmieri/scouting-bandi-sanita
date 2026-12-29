@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>97</afs:totRecord>
+<afs:totRecord>104</afs:totRecord>
 <item>
 	<title><![CDATA[Invito ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=1608646&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=]]></link>
@@ -152,192 +152,6 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3135375&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T08:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>10/12/2026</pubDate>
-	<description>Realizzazione di interventi di arredo urbano e verde - Lotto B - Sistemazione Piazza G.B. Righi e zone adiacenti alla Chiesa di San Tommaso 
-in C.C. Strembo I - INTERVENTO 2: zone adiacenti alla Chiesa di San Tommaso
-Sondaggio informale e/o esperimento di gara ufficiosa per l’affidamento con il sistema del cottimo
-- art. 52 commi 1 - 9 L.P. 10/09/1993 n. 26 e s.m. - Titolo VIII del D.P.G.P. 11/05/2012 n. 9-84/Leg. e s.m. &lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Realizzazione di interventi di arredo urbano e verde - Lotto B - Sistemazione Piazza G.B. Righi e zone adiacenti alla Chiesa di San Tommaso 
-in C.C. Strembo I - INTERVENTO 2: zone adiacenti alla Chiesa di San Tommaso
-Sondaggio informale e/o esperimento di gara ufficiosa per l’affidamento con il sistema del cottimo
-- art. 52 commi 1 - 9 L.P. 10/09/1993 n. 26 e s.m. - Titolo VIII del D.P.G.P. 11/05/2012 n. 9-84/Leg. e s.m. ]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Strembo]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Strembo]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[136.977,67]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T08:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE382262A3]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3135375]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Arredo urbano e verde - Lotto B - INTERVENTO 2: zone adiacenti alla Chiesa di San Tommaso]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T10:28:02]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[34928400-2 - Arredo urbano]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-10T13:16:33]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3071868&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
-	<description>&lt;strong&gt;Bando Revocato - &lt;/strong&gt; RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA&#39; SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS&lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Revocato - </strong> RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA' SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Lavis]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Lavis]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[300.576,66]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE2AC22625]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[Revocato]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3071868]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA' SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-10T08:25:35]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T09:42:56]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3134797&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T10:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>09/12/2026</pubDate>
-	<description>RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA&#39; SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS&lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA' SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Lavis]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Lavis]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[305.789,49]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE33279280]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3134797]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Copia di RISTRUTTURAZIONE EDIFICIO CON AMPLIAMENTO DEL PUNTO DI RISTORO A SERVIZI DELLE ATTIVITA' SPORTIVE E RICREATIVE DEL PARCO URBANO COMUNALE SULLA PED 1444 SUB 2-3 CC LAVIS]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T09:44:15]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-09T16:42:07]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3188432&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>18/12/2026</pubDate>
-	<description>lavori di MANUTENZIONE STRAORDINARIA DELLA P.ED. 306 IN C.C. MALE’ – LOC- REGAZZINI&lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[lavori di MANUTENZIONE STRAORDINARIA DELLA P.ED. 306 IN C.C. MALE’ – LOC- REGAZZINI]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Male']]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Male']]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[98.967,80]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE6287A8CB]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3188432]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[lavori di MANUTENZIONE STRAORDINARIA DELLA P.ED. 306 IN C.C. MALE’ – LOC- REGAZZINI]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:39:48]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45262522-6 - Lavori edili]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T12:11:44]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3201769&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/12/2026</pubDate>
-	<description>Richiesta di preventivo per il servizio di gestione del ghiaccio presso l’impianto sportivo Ice Rink di Baselga di Pin&#233;&lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Richiesta di preventivo per il servizio di gestione del ghiaccio presso l’impianto sportivo Ice Rink di Baselga di Piné]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Baselga di Pine']]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Baselga di Pine']]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[139.832,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE7834143F]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3201769]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Servizio di gestione ghiaccio impianto sportivo Ice Rink Piné]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:15:35]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[92610000-0 - Servizi di gestione di impianti sportivi]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T12:15:35]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3194544&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>21/12/2026</pubDate>
@@ -404,7 +218,7 @@ Sondaggio informale e/o esperimento di gara ufficiosa per l’affidamento con il
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T11:01:47]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T18:26:29]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[31500000-1 - Apparecchi di illuminazione e lampade elettriche]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T09:52:54]]></afs:DtPubblicazioneTecnical>
@@ -414,4 +228,192 @@ Sondaggio informale e/o esperimento di gara ufficiosa per l’affidamento con il
 	<category>Bando</category>
 	<pubDate>23/12/2026</pubDate>
 	<description>FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<
+	<afs:Oggetto><![CDATA[FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[11.500,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE76731BD0]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3200672]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T10:34:47]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[34928400-2 - Arredo urbano]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T12:26:26]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3203110&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>23/12/2026</pubDate>
+	<description>Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA &quot;PERCORSO VITA&quot; AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA "PERCORSO VITA" AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[62.295,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE7A534848]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3203110]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA "PERCORSO VITA" AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T14:17:44]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[31500000-1 - Apparecchi di illuminazione e lampade elettriche]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T16:03:21]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3183860&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-03T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>17/12/2026</pubDate>
+	<description>&lt;strong&gt;Bando Revocato - &lt;/strong&gt; ID 999 - Accordo quadro per la fornitura di materiale idraulico e accessori per la manutenzione degli impianti&lt;strong&gt;Scadenza : 03/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[<strong>Bando Revocato - </strong> ID 999 - Accordo quadro per la fornitura di materiale idraulico e accessori per la manutenzione degli impianti]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[E.S.CO BIM E COMUNI DEL CHIESE S.P.A ]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[E.S.CO BIM E COMUNI DEL CHIESE S.P.A ]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[34.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-03T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE13355403]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[Revocato]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3183860]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI453621-26]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T14:38:22]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[44115210-4 - Materiali per idraulica]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:29:33]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3191417&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-03T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>22/12/2026</pubDate>
+	<description>ID 999 - Accordo quadro per la fornitura di materiale idraulico e accessori per la manutenzione degli impianti&lt;strong&gt;Scadenza : 03/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[ID 999 - Accordo quadro per la fornitura di materiale idraulico e accessori per la manutenzione degli impianti]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[E.S.CO BIM E COMUNI DEL CHIESE S.P.A ]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[E.S.CO BIM E COMUNI DEL CHIESE S.P.A ]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[34.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-03T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE731775A9]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3191417]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[ID 999 - AQ materiale idraulico]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-22T15:43:42]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[44115210-4 - Materiali per idraulica]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T15:43:42]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3067402&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-04T09:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>04/12/2026</pubDate>
+	<description>Lavori di asfaltatura viabilit&#224; comunale - progetto 2026&lt;strong&gt;Scadenza : 04/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Lavori di asfaltatura viabilità comunale - progetto 2026]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Altopiano della Vigolana]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Altopiano della Vigolana]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[425.338,70]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-04T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE26900FCC]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3067402]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Lavori di asfaltatura viabilità comunale - progetto 2026]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-24T10:23:56]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233222-1 - Lavori di lastricatura e asfaltatura]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T12:19:30]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3190776&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-08T11:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>18/12/2026</pubDate>
+	<description>lavori di realizzazione nuovo tratto di acquedotto a servizio del  nuovo chiosco per la  per la distribuzione di bevande, alimenti e prodotti tipici in p.f. 8309/1 C.C. Valfloriana  &lt;strong&gt;Scadenza : 08/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[lavori di realizzazione nuovo tratto di acquedotto a servizio del  nuovo chiosco per la  per la distribuzione di bevande, alimenti e prodotti tipici in p.f. 8309/1 C.C. Valfloriana  ]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Valfloriana]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Valfloriana]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[223.085,55]]></afs:a_base_asta>
+	<afs:DtScade

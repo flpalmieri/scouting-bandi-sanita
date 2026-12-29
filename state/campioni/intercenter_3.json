@@ -182,6 +182,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19633369", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-29T00:00:00+01:00", 
+      "Description": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL\u2019ART. 50 COMMA 1, LETT. C), DEL D.LGS 36/2023, PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI INCROCI STRADALI RIALZATI E NUOVO SPAZIO PUBBLICO ANTISTANTE LA SCUOLA SUPERIORE G.M. COLOMBINI.", 
+      "Subject": [], 
+      "Title": "MANIFESTAZIONE DI INTERESSE ALLA NEGOZIATA PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI INCROCI STRADALI RIALZATI E NUOVO SPAZIO PUBBLICO ANTISTANTE LA SCUOLA SUPERIORE G.M. COLOMBINI.", 
+      "UID": "7421acdcba0e4545829c49b2e6f86a23", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA, AI SENSI DELL\u2019ART. 50 COMMA 1, LETT. C), DEL D.LGS 36/2023, PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI INCROCI STRADALI RIALZATI E NUOVO SPAZIO PUBBLICO ANTISTANTE LA SCUOLA SUPERIORE G.M. COLOMBINI.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-28T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19633369", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-12T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "MANIFESTAZIONE DI INTERESSE ALLA NEGOZIATA PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI INCROCI STRADALI RIALZATI E NUOVO SPAZIO PUBBLICO ANTISTANTE LA SCUOLA SUPERIORE G.M. COLOMBINI.", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19532049", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-22T00:00:00+01:00", 
@@ -788,29 +817,4 @@
       "scadenza_bando": "2026-11-18T08:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI \u201cRIQUALIFICAZIONE ENERGETICA CENTRO POLIFUNZIONALE E STRATEGICO DI PROTEZIONE CIVILE DI PERINO\u201d \u2013 CUP: F54H24004780001", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@18136420", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-02T00:00:00+01:00", 
-      "Description": "Avviso esplorativo per manifestazione di interesse propedeutico all\u2019affidamento del servizio di conduzione e di manutenzione ordinaria e straordinaria degli impianti di riscaldamento e di condizionamento, nonch\u00e9 gestione degli impianti di trattamento dell\u2019acqua sanitaria e tecnica e degli impianti di disinfezione legionella presso le strutture dell\u2019Azienda Servizi alla Persona del Forlivese", 
-      "Subject": [], 
-      "Title": "Avviso esplorativo per manifestazione di interesse propedeutico all\u2019affidamento del servizio di conduzione e di manutenzione ordinaria e straordinaria degli impianti di riscaldamento e di condizionamento, nonch\u00e9 gestione degli impianti di trattamento", 
-      "UID": "fdf31ca58d6d4874a6ab0a8f2f9b3256", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Avviso esplorativo per manifestazione di interesse propedeutico all\u2019affidamento del servizio di conduzione e di manutenzione ordinaria e straordinaria degli impianti di riscaldamento e di condizionamento, nonch\u00e9 gestione degli impianti di trattamento dell\u2019acqua sanitaria e tecnica e degli impianti di disinfezione legionella presso le strutture dell\u2019Azienda Servizi alla Persona del Forlivese", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-01T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18136420", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state":
+      "type_title": "Ba

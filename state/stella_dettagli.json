@@ -44,6 +44,15 @@
   "pubblicazione": "2026-10-28",
   "tipo_bando": "Bando"
  },
+ "24356491": {
+  "cpv": [
+   "33157000"
+  ],
+  "letto_il": "2026-12-29",
+  "procedura": "Negoziata",
+  "pubblicazione": "2026-12-29",
+  "tipo_bando": "Invito"
+ },
  "24357286": {
   "cpv": [
    "33124110"
@@ -209,24 +218,6 @@
   "pubblicazione": "2026-12-19",
   "tipo_bando": "Bando"
  },
- "26459233": {
-  "cpv": [
-   "33190000"
-  ],
-  "letto_il": "2026-12-07",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-07",
-  "tipo_bando": "Invito"
- },
- "26459270": {
-  "cpv": [
-   "33190000"
-  ],
-  "letto_il": "2026-12-07",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-07",
-  "tipo_bando": "Invito"
- },
  "26459369": {
   "cpv": [
    "30120000"
@@ -389,15 +380,6 @@
   "pubblicazione": "2026-12-16",
   "tipo_bando": "Invito"
  },
- "26984415": {
-  "cpv": [
-   "33949000"
-  ],
-  "letto_il": "2026-12-17",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-17",
-  "tipo_bando": "Invito"
- },
  "26984454": {
   "cpv": [
    "79635000"
@@ -480,15 +462,6 @@
   "pubblicazione": "2026-12-24",
   "tipo_bando": "Bando"
  },
- "26990556": {
-  "cpv": [
-   "33184500"
-  ],
-  "letto_il": "2026-12-22",
-  "procedura": "Negoziata",
-  "pubblicazione": "2026-12-22",
-  "tipo_bando": "Invito"
- },
  "26990582": {
   "cpv": [
    "33141900"
@@ -514,15 +487,6 @@
   "letto_il": "2026-12-23",
   "procedura": "Affidamento Diretto",
   "pubblicazione": "2026-12-22",
-  "tipo_bando": "Invito"
- },
- "26992971": {
-  "cpv": [
-   "32322000"
-  ],
-  "letto_il": "2026-12-23",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-23",
   "tipo_bando": "Invito"
  },
  "26993764": {
@@ -649,6 +613,15 @@
   "letto_il": "2026-12-28",
   "procedura": "Negoziata",
   "pubblicazione": "2026-12-28",
+  "tipo_bando": "Invito"
+ },
+ "26998550": {
+  "cpv": [
+   "33184300"
+  ],
+  "letto_il": "2026-12-29",
+  "procedura": "Negoziata",
+  "pubblicazione": "2026-12-29",
   "tipo_bando": "Invito"
  },
  "2862427": {

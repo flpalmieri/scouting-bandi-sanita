@@ -1,15 +1,6 @@
 {
- "letti": 51,
+ "letti": 52,
  "voci": [
-  {
-   "idAtto": 7192,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-07T07:00:00.000+00:00",
-   "descri": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea e Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea), con opzione di ulteriore acquisto nei successivi 24 mesi"
-  },
   {
    "idAtto": 206,
    "codein": "SA00000143",
@@ -29,15 +20,6 @@
    "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
   },
   {
-   "idAtto": 7180,
-   "codein": "SA00000044",
-   "stazioneAppaltante": "COMUNE DI MEZZOLOMBARDO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2026-11-25T09:29:57.556+00:00",
-   "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
-  },
-  {
    "idAtto": 6540,
    "codein": "SA00000619",
    "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
@@ -45,6 +27,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2026-06-03T14:48:44.106+00:00",
    "descri": "AFFIDAMENTO INCARICO PER RISCOSSIONE ORDINARIA TARIFFA RIFIUTI 2025 - SOLLECITI BONARI"
+  },
+  {
+   "idAtto": 7180,
+   "codein": "SA00000044",
+   "stazioneAppaltante": "COMUNE DI MEZZOLOMBARDO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2026-11-25T09:29:57.556+00:00",
+   "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
   },
   {
    "idAtto": 7198,
@@ -56,15 +47,6 @@
    "descri": "Manifestazione di interesse per la partecipazione alla procedura di affidamento dei servizi di gestione degli Interventi 33D ambito servizi ausiliari di tipo sociale ed abbellimento rurale ed urbano per il triennio 2027-2028-2029"
   },
   {
-   "idAtto": 7212,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 101,
-   "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-18T11:39:38.614+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Stent venoso indicato per il trattamento di stenosi od occlusioni nelle vene iliache e femorali -"
-  },
-  {
    "idAtto": 7233,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -72,6 +54,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-24T08:57:18.554+00:00",
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - materiale consumabile dedicato al sistema mobile automatizzato per la dispensazione e l'infusione di radiofarmaci Karl100 (e relativo iniettore Rad-Inject) e al frazionatore automatico di dose μDDS (Tema Sinergie) - (art. 77, D.Lgs. n. 36/2023)"
+  },
+  {
+   "idAtto": 7212,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-18T11:39:38.614+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Stent venoso indicato per il trattamento di stenosi od occlusioni nelle vene iliache e femorali -"
   },
   {
    "idAtto": 7213,
@@ -110,6 +101,15 @@
    "descri": "Asta pubblica per la vendita dell’immobile di Via Budapest n. 20 a Gardolo, identificato catastalmente dalla p.ed. 1390 del C.C. di Gardolo."
   },
   {
+   "idAtto": 7232,
+   "codein": "SA00000845",
+   "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-23T11:56:50.684+00:00",
+   "descri": "Concessione dei servizi di gestione dell’attività idrotermale afferenti i complessi aziendali “Palazzo delle terme di Levico” e “Stabilimento termale di Vetriolo”."
+  },
+  {
    "idAtto": 7209,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -128,15 +128,6 @@
    "descri": "Avviso di indagine di mercato per la fornitura di n. 4 (quattro) colonne endoscopiche per la U.O. di Otorinolaringoiatria dell’Ospedale S. Chiara di Trento"
   },
   {
-   "idAtto": 7232,
-   "codein": "SA00000845",
-   "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-23T11:56:50.684+00:00",
-   "descri": "Concessione dei servizi di gestione dell’attività idrotermale afferenti i complessi aziendali “Palazzo delle terme di Levico” e “Stabilimento termale di Vetriolo”."
-  },
-  {
    "idAtto": 7214,
    "codein": "SA00000396",
    "stazioneAppaltante": "COMUNITA' DELLA VALLAGARINA",
@@ -144,6 +135,24 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2026-12-22T09:07:47.412+00:00",
    "descri": "Consultazione preliminare di mercato ai sensi dell'art. 77 del D.Lgs. n. 36/2023"
+  },
+  {
+   "idAtto": 7234,
+   "codein": "SA00000500",
+   "stazioneAppaltante": "MUSEO CASTELLO DEL BUONCONSIGLIO, MONUMENTI E COLLEZIONI PROVINCIALI",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-29T07:19:55.049+00:00",
+   "descri": "Elenco/Albo di educatori museali qualificati "
+  },
+  {
+   "idAtto": 7235,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-29T09:32:06.870+00:00",
+   "descri": "Fornitura di tavoli operatori integrati con i sistemi per chirurgia robotica Intuitive da destinare ai Blocchi Operatori dei presidi Ospedalieri S. Chiara di Trento e S. Maria del Carmine di Rovereto."
   },
   {
    "idAtto": 480,

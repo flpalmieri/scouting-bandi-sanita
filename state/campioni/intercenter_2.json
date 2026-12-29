@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=49400", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=49700", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -530,6 +530,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18537728", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-29T00:00:00+01:00", 
+      "Description": "PROCEDURA TELEMATICA APERTA SOTTO SOGLIA COMUNITARIA PER L\u2019APPALTO DEGLI INTERVENTI DI MANUTENZIONE STRAORDINARIA DELLE STRADE COMUNALI ANNUALIT\u00c0\u2019 2026 DEL COMUNE DI CENTO (FE)", 
+      "Subject": [], 
+      "Title": "PROCEDURA TELEMATICA APERTA SOTTO SOGLIA COMUNITARIA PER L\u2019APPALTO DEGLI INTERVENTI DI MANUTENZIONE STRAORDINARIA DELLE STRADE COMUNALI ANNUALIT\u00c0\u2019 2026 DEL COMUNE DI CENTO (FE)", 
+      "UID": "921cc22dcd614d609570588fc57bedce", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA TELEMATICA APERTA SOTTO SOGLIA COMUNITARIA PER L\u2019APPALTO DEGLI INTERVENTI DI MANUTENZIONE STRAORDINARIA DELLE STRADE COMUNALI ANNUALIT\u00c0\u2019 2026 DEL COMUNE DI CENTO (FE)", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-28T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@18537728", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-05T16:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "PROCEDURA TELEMATICA APERTA SOTTO SOGLIA COMUNITARIA PER L\u2019APPALTO DEGLI INTERVENTI DI MANUTENZIONE STRAORDINARIA DELLE STRADE COMUNALI ANNUALIT\u00c0\u2019 2026 DEL COMUNE DI CENTO (FE)", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19655357", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-24T00:00:00+01:00", 
@@ -849,59 +878,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19632562", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19465727", 
       "@type": "BandoIntercenter", 
-      "Date": "2026-12-23T00:00:00+01:00", 
-      "Description": "BANDO RETTIFICATO - PROCEDURA APERTA PER L\u2019AFFIDAMENTO DELL\u2019INTERVENTO DI MANUTENZIONE STRAORDINARIA PER RIDISTRIBUZIONE SPAZI PRESSO LA CASERMA DEI CARABINIERI A PARMA CUP D92B26000080003", 
+      "Date": "2026-12-28T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA SU SATER PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON UN SOLO OPERATORE ECONOMICO PER L'AFFIDAMENTO DELLA GESTIONE DEI SERVIZI CULTURALI COMUNALI - PERIODO 16 APRILE 2027 \u2013 15 APRILE 2029, CON POSSIBILITA\u2019 DI RINNOVO PER ULTERIORI 2 ANNI 15 APRILE 2031.", 
       "Subject": [], 
-      "Title": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DELL\u2019INTERVENTO DI MANUTENZIONE STRAORDINARIA PER RIDISTRIBUZIONE SPAZI PRESSO LA CASERMA DEI CARABINIERI A PARMA", 
-      "UID": "354e47a746874863939103135d1c6fd5", 
+      "Title": "PROCEDURA APERTA SU SATER PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON UN SOLO OPERATORE ECONOMICO PER L'AFFIDAMENTO DELLA GESTIONE DEI SERVIZI CULTURALI COMUNALI - 16 APRILE 2027 \u2013 15 APRILE 2029 POSSIBILITA\u2019 DI RINNOVO PER 2 ANNI FINO AL 15/04/31", 
+      "UID": "ee2bf0f2b77646b9a23b04e3cfbf6d9d", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
         "open", 
         "Attivo"
       ], 
-      "description": "BANDO RETTIFICATO - PROCEDURA APERTA PER L\u2019AFFIDAMENTO DELL\u2019INTERVENTO DI MANUTENZIONE STRAORDINARIA PER RIDISTRIBUZIONE SPAZI PRESSO LA CASERMA DEI CARABINIERI A PARMA CUP D92B26000080003", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-22T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19632562", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-02-01T17:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PROCEDURA APERTA PER L\u2019AFFIDAMENTO DELL\u2019INTERVENTO DI MANUTENZIONE STRAORDINARIA PER RIDISTRIBUZIONE SPAZI PRESSO LA CASERMA DEI CARABINIERI A PARMA", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18256217", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-23T00:00:00+01:00", 
-      "Description": "appalto lavori di \"ALLESTIMENTO DEL MUSEO ARCHEOLOGICO DI CESENA NEL COMPLESSO DELLA GRANDE MALATESTIANA\"", 
-      "Subject": [], 
-      "Title": "appalto lavori di \"ALLESTIMENTO DEL MUSEO ARCHEOLOGICO DI CESENA NEL COMPLESSO DELLA GRANDE MALATESTIANA\"", 
-      "UID": "110335f4d7e94aa6bcd9f9c623e6b6a8", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "appalto lavori di \"ALLESTIMENTO DEL MUSEO ARCHEOLOGICO DI CESENA NEL COMPLESSO DELLA GRANDE MALATESTIANA\"", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-22T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18256217", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-02-01T12:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "appalto lavori di \"ALLESTIMENTO DEL MUSEO ARCHEOLOGICO DI CESENA NEL COMPLESSO DELLA GRANDE MALATESTIANA\"", 
-    
+      "description": "PROCEDURA APERTA SU SATER PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON UN SOLO OPERATORE ECONOMICO PER L'AFFIDAMENTO DELLA GESTIONE DEI SERVIZI CULTURALI COMUNALI - PERIODO 16 APRILE 2027 \u2013 15 APRILE 2029, CON POSSIBILITA\u2019 DI RINNOVO PER ULTERIORI 2 ANNI 15 APRILE 2031.", 
+      "desig

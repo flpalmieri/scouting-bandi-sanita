@@ -5,10 +5,10 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>12</afs:totRecord>
+<afs:totRecord>13</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371326&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371326&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>16/12/2026</pubDate>
 	
@@ -33,7 +33,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -45,7 +45,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:40:51]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371327&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=371327&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>16/12/2026</pubDate>
 	
@@ -70,7 +70,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -78,7 +78,7 @@ La presente indagine &#232; necessaria per la pianificazione e l’eventuale suc
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:37:03.530]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T10:37:40.910]]></afs:dataUltimaModifica>
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T09:44:17]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -230,6 +230,43 @@ CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA PREDISPOSIZIONE DEL CAPITO
 <afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T09:27:39]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=374932&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-11T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>28/12/2026</pubDate>
+	
+	<description>
+Avviso di consultazione preliminare di mercato (art. 77 del D. Lgs. 36/2023) per la fornitura del servizio di manutenzione, implementazione ed estensione del sistema software amministrativo-contabile AREAS@AMC in uso presso l’ASL di Teramo&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:RegistroSistema><![CDATA[PI061852-26]]></afs:RegistroSistema>
+	<afs:Fascicolo><![CDATA[FE012948]]></afs:Fascicolo>
+	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:Oggetto><![CDATA[Avviso di consultazione preliminare di mercato (art. 77 del D. Lgs. 36/2023) per la fornitura del servizio di manutenzione, implementazione ed estensione del sistema software amministrativo-contabile AREAS@AMC in uso presso l’ASL di Teramo]]></afs:Oggetto>
+	<afs:DenominazioneEnte><![CDATA[ASL 4 - TERAMO]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T13:00:00]]></afs:DtScadenzaBandoTecnical>
+	
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[374932]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Sistema contabile AREAS]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T17:07:08.607]]></afs:dataUltimaModifica>
+<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T17:07:08]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=373627&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-12T13:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>22/12/2026</pubDate>
@@ -346,43 +383,4 @@ Consultazione preliminare di mercato per la fornitura di materiale di “Stazion
 	<pubDate>28/12/2026</pubDate>
 	
 	<description>
-CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZA ALL’AFFIDAMENTO DELLA FORNITURA IN SERVICE DI SISTEMI AUTOMATICI DI RIEMPIMENTO CON FISSATIVO, FORMALDEIDE E CONSERVAZIONE DEI CAMPIONI ISTOLOGICI. 
-&lt;strong&gt;Scadenza : 20/01/2027&lt;/strong&gt;
-	</description>
-	
-	<afs:RegistroSistema><![CDATA[PI061832-26]]></afs:RegistroSistema>
-	<afs:Fascicolo><![CDATA[FE012945]]></afs:Fascicolo>
-	<afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZA ALL’AFFIDAMENTO DELLA FORNITURA IN SERVICE DI SISTEMI AUTOMATICI DI RIEMPIMENTO CON FISSATIVO, FORMALDEIDE E CONSERVAZIONE DEI CAMPIONI ISTOLOGICI. 
-]]></afs:Oggetto>
-	<afs:DenominazioneEnte><![CDATA[ASL 3 - PESCARA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-20T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[374890]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T13:14:04.940]]></afs:dataUltimaModifica>
-<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T13:14:04]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://giada.areacom.eu/portale/index.php/?getdettaglio=yes&bando=368595&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-02-26T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>07/12/2026</pubDate>
-	
-	<description>
-Consultazione preliminare di mercato finalizzata alla definizione di indicatori di qualit&#224; da
+CONSULTA

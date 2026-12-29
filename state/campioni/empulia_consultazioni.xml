@@ -5,8 +5,43 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>702</afs:totRecord>
+<afs:totRecord>703</afs:totRecord>
 <item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3052432&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-21T10:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>29/12/2026</pubDate>
+	
+	<description>
+AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE DA PARTE DEGLI ENTI DEL TERZO SETTORE (ETS) PER LO SVOLGIMENTO DEL SERVIZIO DI ACCOGLIENZA, ORIENTAMENTO E ACCOMPAGNAMENTO DELL’UTENZA PRESSO I PRESIDI OSPEDALIERI DI BARLETTA, ANDRIA E BISCEGLIE E PRESSO I POLIAMBULATORI DI TRINITAPOLI E SAN FERDINANDO DI PUGLIA&lt;strong&gt;Scadenza : 21/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE DA PARTE DEGLI ENTI DEL TERZO SETTORE (ETS) PER LO SVOLGIMENTO DEL SERVIZIO DI ACCOGLIENZA, ORIENTAMENTO E ACCOMPAGNAMENTO DELL’UTENZA PRESSO I PRESIDI OSPEDALIERI DI BARLETTA, ANDRIA E BISCEGLIE E PRESSO I POLIAMBULATORI DI TRINITAPOLI E SAN FERDINANDO DI PUGLIA]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[ASL BAT]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-21T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3052432]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[SERVIZIO ACCOGLIENZA]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T13:43:54.647]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-29T13:43:54]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3018608&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-19T10:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -151,7 +186,7 @@ AVVISO DI MANIFESTAZIONE DI INTERESSE – INDAGINE DI MERCATO PER L’INDIVIDUAZ
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T09:35:28.390]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T13:16:40.183]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-24T13:07:44]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -347,39 +382,4 @@ CUI: F94045260711202600017]]></afs:Oggetto>
 &lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Consultazione preliminare di mercato per affidamento fornitura strumentario laparoscopico per le esigenze della U.O.C. Ostetricia e Ginecologia del P.O. di San Severo - ASL FOGGIA&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Consultazione preliminare di mercato per affidamento fornitura strumentario laparoscopico per le esigenze della U.O.C. Ostetricia e Ginecologia del P.O. di San Severo - ASL FOGGIA]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ASL FG ]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-17T11:30:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2987620]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Consultazione preliminare di mercato strumentario laparoscopico  - ASL FOGGIA]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T08:50:43.353]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T11:48:36]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2986442&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-15T12:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>26/11/2026</pubDate>
-	
-	<description>
-AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL&#39;ART. 77 DEL D.LGS. N.36/2023 FINALIZZATA ALL’ESPLETAMENTO DI UNA PROCEDURA DI APPALTO PER LA FORNITURA DI KIT DIAGNOSTICI DA UTILIZZARE SUL SISTEMA ANALITICO ELITE INGENIUS MOLECULAR DIAGNOSTICS DI PROPRIET&#192; DELLA ASL BRINDISI.&lt;strong&gt;Scadenza : 15/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL'ART. 77 DEL D.LGS. N.36/2023 FINALIZZATA ALL’ESPLETA
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Consultazione preliminar

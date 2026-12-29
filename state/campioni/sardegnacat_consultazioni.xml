@@ -5,45 +5,10 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>12</afs:totRecord>
+<afs:totRecord>11</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1191379&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-29T10:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>22/12/2026</pubDate>
-	
-	<description>
-OG3 - LAVORI DI MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIABILIT&#192; INTERNA - BANDO 2025 - CUP J95F25000390006. AVVIO INDAGINE ESPLORATIVA DI MERCATO FINALIZZATA AD INDIVIDUARE IDONEI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA AI SENSI DELL&#39;ART. 50 COMMA 1 LETT. C) DEL D.LGS. 36/2023.&lt;strong&gt;Scadenza : 29/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[OG3 - LAVORI DI MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA DELLA VIABILITÀ INTERNA - BANDO 2025 - CUP J95F25000390006. AVVIO INDAGINE ESPLORATIVA DI MERCATO FINALIZZATA AD INDIVIDUARE IDONEI OPERATORI ECONOMICI DA INVITARE ALLA SUCCESSIVA PROCEDURA NEGOZIATA AI SENSI DELL'ART. 50 COMMA 1 LETT. C) DEL D.LGS. 36/2023.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLLASTRA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-29T10:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1191379]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[RDI OG3 Indagine di mercato Viabilità interna Bando 2025 - CUP J95F25000390006]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T10:54:08.780]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T08:18:07]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1175200&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T23:59:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1175200&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-31T23:59:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>17/12/2026</pubDate>
 	
@@ -67,7 +32,7 @@ CUP: I32C25000210004]]></afs:Oggetto>
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -75,12 +40,12 @@ CUP: I32C25000210004]]></afs:Oggetto>
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:29:59.067]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T12:12:44.140]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T11:58:01]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1178337&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T12:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1178337&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-05T12:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
 	<pubDate>18/12/2026</pubDate>
 	
@@ -102,7 +67,7 @@ Avviso esplorativo per l’acquisizione di manifestazioni di interesse finalizza
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -372,4 +337,41 @@ AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONO
 	
 	<afs:Oggetto><![CDATA[AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA CONSULTARE NELL’AMBITO DELLA SUCCESSIVA PROCEDURA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI PIANI PERSONALIZZATI DI SOSTEGNO IN FAVORE DELLE PERSONE CON DISABILITÀ GRAVE (LEGGE N. 162/1998) – ANNUALITÀ 2027 – VALORE STIMATO DA DEFINIRSI IN SEDE DI AFFIDAMENTO AI SENSI DELL’ART. 14 DEL D.LGS. N. 36/2023 – CIG NON ACQUISITO NELLA FASE DI INDAGINE ESPLORATIVA]]></afs:Oggetto>
     <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:Denominazione
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI ATZARA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-02-01T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1186706]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[AVVISO ESPLORATIVO FINALIZZATO ALLA COSTITUZIONE DI UN ELENCO DI OPERATORI ECONOMICI DA CONSULTARE NELL’AMBITO DELLA SUCCESSIVA PROCEDURA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI PIANI PERSONALIZZATI DI SOSTEGNO IN FAVORE DELLE PERSONE CON DISA]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T16:09:33.470]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T16:09:33]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/?getdettaglio=yes&bando=1185672&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2036-12-31T12:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>28/12/2026</pubDate>
+	
+	<description>
+AVVISO DI INDAGINE DI MERCATO TRAMITE RDI PER LA COSTITUZIONE DI UN ELENCO
+PERMANENTE E APERTO DI OPERATORI ECONOMICI DA INVITARE A SUCCESSIVE RDO PER
+L’AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHITETTURA
+(progettazione architettonica, strutturale e impiantistica, direzione dei lavori, direzione operativa e
+coordinamento della sicurezza in fase di progettazione ed esecuzione ex D.Lgs. 81/2008 per gli interventi di
+manutenzione ordinaria e straordinaria da eseguire su immobili in uso/di propriet&#224; dell’Azienda Regionale per
+l’Edilizia Abitativa, relativi a opere ricomprese nelle categorie OG1 o OG2).&lt;strong&gt;Scadenza : 31/12/2036&lt;/strong&gt;
+	</description>
