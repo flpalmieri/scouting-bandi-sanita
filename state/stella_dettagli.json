@@ -8,15 +8,6 @@
   "pubblicazione": "2026-09-28",
   "tipo_bando": "Bando"
  },
- "22762590": {
-  "cpv": [
-   "60100000"
-  ],
-  "letto_il": "2026-12-22",
-  "procedura": "Aperta",
-  "pubblicazione": "2026-10-09",
-  "tipo_bando": "Bando"
- },
  "22762771": {
   "cpv": [
    "33124110"
@@ -79,15 +70,6 @@
   "letto_il": "2026-12-03",
   "procedura": "Aperta",
   "pubblicazione": "2026-12-02",
-  "tipo_bando": "Bando"
- },
- "24371735": {
-  "cpv": [
-   "33190000"
-  ],
-  "letto_il": "2026-11-20",
-  "procedura": "Aperta",
-  "pubblicazione": "2026-11-18",
   "tipo_bando": "Bando"
  },
  "24378877": {
@@ -272,15 +254,6 @@
   "pubblicazione": "2026-12-17",
   "tipo_bando": "Bando"
  },
- "26976656": {
-  "cpv": [
-   "72268000"
-  ],
-  "letto_il": "2026-12-11",
-  "procedura": "Negoziata",
-  "pubblicazione": "2026-12-11",
-  "tipo_bando": "Invito"
- },
  "26977029": {
   "cpv": [
    "33124110"
@@ -335,6 +308,15 @@
   "pubblicazione": "2026-12-15",
   "tipo_bando": "Invito"
  },
+ "26980639": {
+  "cpv": [
+   "35100000"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-29",
+  "tipo_bando": "Bando"
+ },
  "26980718": {
   "cpv": [
    "33190000"
@@ -370,15 +352,6 @@
   "procedura": "Aperta",
   "pubblicazione": "2026-12-23",
   "tipo_bando": "Bando"
- },
- "26984329": {
-  "cpv": [
-   "33198000"
-  ],
-  "letto_il": "2026-12-17",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-16",
-  "tipo_bando": "Invito"
  },
  "26984454": {
   "cpv": [
@@ -435,14 +408,14 @@
   "pubblicazione": "2026-12-18",
   "tipo_bando": "Invito"
  },
- "26988648": {
+ "26988597": {
   "cpv": [
-   "33182100"
+   "33190000"
   ],
-  "letto_il": "2026-12-21",
-  "procedura": "Affidamento Diretto",
-  "pubblicazione": "2026-12-21",
-  "tipo_bando": "Invito"
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-30",
+  "tipo_bando": "Bando"
  },
  "26989323": {
   "cpv": [
@@ -478,6 +451,24 @@
   "letto_il": "2026-12-24",
   "procedura": "Aperta",
   "pubblicazione": "2026-12-24",
+  "tipo_bando": "Bando"
+ },
+ "26992510": {
+  "cpv": [
+   "33182100"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Affidamento Diretto",
+  "pubblicazione": "2026-12-30",
+  "tipo_bando": "Invito"
+ },
+ "26992733": {
+  "cpv": [
+   "63100000"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-30",
   "tipo_bando": "Bando"
  },
  "26992798": {
@@ -516,6 +507,15 @@
   "pubblicazione": "2026-12-24",
   "tipo_bando": "Invito"
  },
+ "26994529": {
+  "cpv": [
+   "33141621"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-30",
+  "tipo_bando": "Bando"
+ },
  "26994605": {
   "cpv": [
    "33190000"
@@ -533,6 +533,15 @@
   "procedura": "Affidamento Diretto",
   "pubblicazione": "2026-12-28",
   "tipo_bando": "Invito"
+ },
+ "26995111": {
+  "cpv": [
+   "33696000"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-30",
+  "tipo_bando": "Bando"
  },
  "26995112": {
   "cpv": [
@@ -588,6 +597,15 @@
   "pubblicazione": "2026-12-28",
   "tipo_bando": "Invito"
  },
+ "26997730": {
+  "cpv": [
+   "50420000"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-30",
+  "tipo_bando": "Bando"
+ },
  "26997731": {
   "cpv": [
    "33190000"
@@ -624,12 +642,30 @@
   "pubblicazione": "2026-12-29",
   "tipo_bando": "Invito"
  },
+ "26998554": {
+  "cpv": [
+   "33141850"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Affidamento Diretto",
+  "pubblicazione": "2026-12-29",
+  "tipo_bando": "Invito"
+ },
  "2862427": {
   "cpv": [],
   "letto_il": "2026-11-20",
   "procedura": "Negoziata",
   "pubblicazione": "2024-04-23",
   "tipo_bando": "Avviso"
+ },
+ "6020618": {
+  "cpv": [
+   "33124110"
+  ],
+  "letto_il": "2026-12-30",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-04-14",
+  "tipo_bando": "Bando"
  },
  "7169877": {
   "cpv": [

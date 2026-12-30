@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>104</afs:totRecord>
+<afs:totRecord>116</afs:totRecord>
 <item>
 	<title><![CDATA[Invito ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=1608646&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=]]></link>
@@ -152,150 +152,6 @@
 	<afs:DtPubblicazioneTecnical><![CDATA[]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3194544&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>21/12/2026</pubDate>
-	<description>RIFACIMENTO MANTO IN ERBA SINTETICA del CAMPO DA CALCETTO COMUNALE AL PASSO DEL TONALE&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[RIFACIMENTO MANTO IN ERBA SINTETICA del CAMPO DA CALCETTO COMUNALE AL PASSO DEL TONALE]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[63.988,50]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE6BFD60AA]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3194544]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[RIFACIMENTO MANTO IN ERBA SINTETICA del CAMPO DA CALCETTO COMUNALE AL PASSO DEL TONALE]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:12:47]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45212290-5 - Riparazione e manutenzione di impianti sportivi]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T15:35:28]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3194928&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>22/12/2026</pubDate>
-	<description>Fornitura di N. 28 PROIETTORI A LED, 28 PALI E RELATIVI ACCESSORI OLTRE AL CAVO DI ALIMENTAZIONE PER LA DOTAZIONE DI APPARATI DI PUBBLICA ILLUMINAZIONE PER LA  STRADA DI ACCESSO AL NUOVO COMPLESSO DENOMINATO “TONALE MOUNTAIN CENTER” AL PASSO DEL TONALE&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Fornitura di N. 28 PROIETTORI A LED, 28 PALI E RELATIVI ACCESSORI OLTRE AL CAVO DI ALIMENTAZIONE PER LA DOTAZIONE DI APPARATI DI PUBBLICA ILLUMINAZIONE PER LA  STRADA DI ACCESSO AL NUOVO COMPLESSO DENOMINATO “TONALE MOUNTAIN CENTER” AL PASSO DEL TONALE]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[43.000,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE6E8712E3]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3194928]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Fornitura di N. 28 PROIETTORI A LED, 28 PALI E RELATIVI ACCESSORI OLTRE AL CAVO DI ALIMENTAZIONE PER LA DOTAZIONE DI APPARATI DI PUBBLICA ILLUMINAZIONE STRADA DI ACCESSO AL “TONALE MOUNTAIN CENTER” AL PASSO DEL TONALE]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-28T18:26:29]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[31500000-1 - Apparecchi di illuminazione e lampade elettriche]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T09:52:54]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3200672&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/12/2026</pubDate>
-	<description>FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[11.500,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE76731BD0]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3200672]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[FORNITURA DI N. 34 FIORIERE IN ACCIAIO CORTEN DA POSIZIONARE PRESSO GLI SPAZI E LE AREE PUBBLICHE COMUNALI]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-24T10:34:47]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[34928400-2 - Arredo urbano]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T12:26:26]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3203110&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T12:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>23/12/2026</pubDate>
-	<description>Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA &quot;PERCORSO VITA&quot; AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA "PERCORSO VITA" AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[Comune di Vermiglio]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[Comune di Vermiglio]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[62.295,00]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE7A534848]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[3203110]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Forniture necessarie al completamento dei lavori di REALIZZAZIONE DI INFRASTRUTTURA DI PUBBLICA ILLUMINAZIONE SULLA STRADA DENOMINATA "PERCORSO VITA" AL PASSO DEL TONALE INSISTENTE SULLA P.F. 5760/1 NEL C.C. VERMIGLIO]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-29T14:17:44]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[31500000-1 - Apparecchi di illuminazione e lampade elettriche]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-23T16:03:21]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3183860&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-03T23:59:00]]></link>
 	<category>Bando</category>
 	<pubDate>17/12/2026</pubDate>
@@ -416,4 +272,147 @@
 	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
 	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
 	<afs:a_base_asta><![CDATA[223.085,55]]></afs:a_base_asta>
-	<afs:DtScade
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-08T11:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE658EC341]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3190776]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[lavori di realizzazione nuovo tratto di acquedotto a servizio del  nuovo chiosco per la  per la distribuzione di bevande, alimenti e prodotti tipici in p.f. 8309/1 C.C. Valfloriana  ]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-18T19:16:26]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45247130-0 - Lavori di costruzione di acquedotti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T19:16:26]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3207028&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-11T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>28/12/2026</pubDate>
+	<description> Richiesta  di  offerta  Lettera  di  invito  per  l&#39;affidamento  diretto  dei  lavori  di  &#171;RECUPERO  PASCOLO SU PP.FF. 887, 888, 902, 903, 904, 907, 908, 910, 913, 924, 930/2 IN C.C. RUFFR&#200;&#187; (Categoria  prevalente OS 24) — CUP F88E25000000001. &lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[ Richiesta  di  offerta  Lettera  di  invito  per  l'affidamento  diretto  dei  lavori  di  «RECUPERO  PASCOLO SU PP.FF. 887, 888, 902, 903, 904, 907, 908, 910, 913, 924, 930/2 IN C.C. RUFFRÈ» (Categoria  prevalente OS 24) — CUP F88E25000000001. ]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Ruffre']]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Ruffre']]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[45.913,39]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE8015E6AB]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3207028]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T12:11:12]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45112700-2 - Lavori di architettura paesaggistica]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T12:11:12]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3207947&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-11T08:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>28/12/2026</pubDate>
+	<description>Richiesta di offerta Lettera di invito per l&#39;affidamento diretto dei lavori di &#171;REALIZZAZIONE DI UNA POZZA DI ABBEVERAGGIO A SERVIZIO DEL PASCOLO IN LOCALIT&#192; POZZONI IN C.C. RUFFR&#200;&#187;  (Categoria prevalente OG 6) nell&#39;ambito del progetto cod. 276 — CUP F88E25000000001.&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Richiesta di offerta Lettera di invito per l'affidamento diretto dei lavori di «REALIZZAZIONE DI UNA POZZA DI ABBEVERAGGIO A SERVIZIO DEL PASCOLO IN LOCALITÀ POZZONI IN C.C. RUFFRÈ»  (Categoria prevalente OG 6) nell'ambito del progetto cod. 276 — CUP F88E25000000001.]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Ruffre']]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Ruffre']]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[45.804,86]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T08:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE81EEDB26]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3207947]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Realizzazione POZZA]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T16:35:17]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45247000-0 - Lavori di costruzione per dighe, canali, reti di irrigazione e acquedotti]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-28T16:35:17]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3038619&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-11T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>04/12/2026</pubDate>
+	<description>Affidamento in economia di Opere di sistemazione della pavimentazione in porfido e cls in loc. Belvedere a Ravina - Opera 165326&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Affidamento in economia di Opere di sistemazione della pavimentazione in porfido e cls in loc. Belvedere a Ravina - Opera 165326]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Comune di Trento]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Comune di Trento]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[210.000,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-11T12:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE256FB10C]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3038619]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Opere di sistemazione della pavimentazione in porfido e cls in loc. Belvedere a Ravina - Opera 165326]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T12:53:04]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45262321-7 - Lavori di pavimentazione]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-04T11:24:09]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://contracta.provincia.tn.it//portale/index.php/bandi?getdettaglio=yes&bando=3146765&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-11T12:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>15/12/2026</pubDate>
+	<description>Lavori di manutenzione ordinaria da eseguirsi in edifici diversi del Distretto Est – Alta Valsugana, Valsugana e Tesino e Primiero – periodo 2026/2028&lt;strong&gt;Scadenza : 11/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Lavori di manutenzione ordinaria da eseguirsi in edifici diversi del Distretto Est – Alta Valsugana, Valsugana e Tesino e Primiero – periodo 2026/2028]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[Azienda sanitaria universitaria integrata del Trentino]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[Azienda sanitaria universitaria integrata del Trentino]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_a

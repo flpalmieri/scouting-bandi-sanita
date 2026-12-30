@@ -22,6 +22,28 @@
   ]
  },
  {
+  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18994175",
+  "title": "PROCEDURA APERTA SOTTOSOGLIA COMUNITARIA EX ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTI DEI LAVORI DI COSTRUZIONE EDIFICIO N. 25 ALLOGGI ERP – SCHEDA NORMA AF1 VICOFERTILE NORD – LOTTO 10",
+  "type": "BANDO_GARA_PORTALE",
+  "ente_appaltante": "COMUNE DI PARMA",
+  "stato_procedura": "Presentazione Offerte/Risposte",
+  "importo_appalto": "5.315.227,15 €",
+  "procedura_gara": "Aperta",
+  "tipo_bando_gara": "Bando",
+  "criterio": "Offerta economicamente più vantaggiosa",
+  "scadenza": "2027-02-01T09:00:00+00:00",
+  "pubdate": "2026-12-30T09:49:07+00:00",
+  "sospeso": false,
+  "in_sospensione": false,
+  "cig": [
+   {
+    "codice": "BE86CC369C",
+    "lotto": "1",
+    "descrizione": "PROCEDURA APERTA SOTTOSOGLIA COMUNITARIA EX ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTI DEI LAVORI DI COSTRUZIONE EDIFICIO N. 25 ALLOGGI ERP – SCHEDA NORMA AF1 VICOFERTILE NORD – LOTTO 10"
+   }
+  ]
+ },
+ {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19482720",
   "title": "AFFIDAMENTO DIRETTO DELLA FORNITURA E POSA DI INFISSI IN PVC IN N. 3 FABBRICATI ERP SITI NEL COMUNE SOCIO DI MONTERENZIO (BO) GESTITI DA SOLARIS SRL (COD. MZ1MN1106101001 - MZ1MN1106101002 - MZ1MN11059010)",
   "type": "BANDO_GARA_PORTALE",
@@ -150,28 +172,6 @@
   "sospeso": false,
   "in_sospensione": false,
   "cig": []
- },
- {
-  "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18845173",
-  "title": "SERVIZIO ASSISTENZA TECNICA-SUPPORTO SISTEMISTICO SERVIZI INFORMATICI",
-  "type": "BANDO_GARA_PORTALE",
-  "ente_appaltante": "NUOVO CIRCONDARIO IMOLESE",
-  "stato_procedura": "Presentazione Offerte/Risposte",
-  "importo_appalto": "468.800,00 €",
-  "procedura_gara": "Aperta",
-  "tipo_bando_gara": "Bando",
-  "criterio": "Offerta economicamente più vantaggiosa",
-  "scadenza": "2026-12-30T08:00:00+00:00",
-  "pubdate": "2026-11-30T10:33:39+00:00",
-  "sospeso": false,
-  "in_sospensione": false,
-  "cig": [
-   {
-    "codice": "BE02513DE8",
-    "lotto": "1",
-    "descrizione": "SERVIZIO INFORMATICO DI ASSISTENZA TECNICA, MANUTENZIONE, HELP DESK, PRESIDIO E SUPPORTO SISTEMISTICO"
-   }
-  ]
  },
  {
   "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19657113",

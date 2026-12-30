@@ -5,7 +5,7 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portale</description>
 <language>IT-it</language>
-<afs:totRecord>703</afs:totRecord>
+<afs:totRecord>704</afs:totRecord>
 <item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3052432&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-21T10:00:00]]></link>
@@ -75,6 +75,41 @@ CONSULTAZIONE PRELIMINARE DI MERCATO” PERL’ACQUISIZIONE A NOLEGGIO DI UN “
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
 	<afs:dataUltimaModifica><![CDATA[2026-12-15T13:50:04.930]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T13:50:04]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=3054119&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-18T23:59:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>30/12/2026</pubDate>
+	
+	<description>
+CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL’ART. 77 DEL D.LGS. 36/2023 PROPEDEUTICA ALL’INDIZIONE DELLA GARA TELEMATICA A PROCEDURA APERTA PER LA CONCLUSIONE DI UNA CONVENZIONE EX ART. 26 DELLA LEGGE 23 DICEMBRE 1999, N. 488 AVENTE AD OGGETTO LA FORNITURA DI GAS MEDICALI E DEL SERVIZIO DI LOGISTICA INTERNA - PER LE AZIENDE SANITARIE E GLI ENTI DELLA REGIONE PUGLIA - AVVISO&lt;strong&gt;Scadenza : 18/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL’ART. 77 DEL D.LGS. 36/2023 PROPEDEUTICA ALL’INDIZIONE DELLA GARA TELEMATICA A PROCEDURA APERTA PER LA CONCLUSIONE DI UNA CONVENZIONE EX ART. 26 DELLA LEGGE 23 DICEMBRE 1999, N. 488 AVENTE AD OGGETTO LA FORNITURA DI GAS MEDICALI E DEL SERVIZIO DI LOGISTICA INTERNA - PER LE AZIENDE SANITARIE E GLI ENTI DELLA REGIONE PUGLIA - AVVISO]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[InnovaPuglia S.p.A.]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-18T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[3054119]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Senza Titolo]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T13:14:15.580]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-30T13:14:15]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
@@ -186,7 +221,7 @@ AVVISO DI MANIFESTAZIONE DI INTERESSE – INDAGINE DI MERCATO PER L’INDIVIDUAZ
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-29T13:16:40.183]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T13:08:02.953]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-24T13:07:44]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -345,41 +380,4 @@ CUP: D75I25000490006
 CUI: F94045260711202600017&lt;strong&gt;Scadenza : 19/12/2026&lt;/strong&gt;
 	</description>
 	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> AVVISO PUBBLICO PER L’AVVIO DI UNA CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ E UNICITÀ SUL MERCATO PER LA FORNITURA DI UNA PIATTAFORMA DI CROMATOGRAFIA LIQUIDA E GAS ASSOCIATA A SPETTROMETRIA DI MASSA AD ALTA RISOLUZIONE AI SENSI DELL’ART. 77 E PER GLI EFFETTI DELL’ART. 76, COMMA 2, LETTERA B DEL DECRETO LEGISLATIVO 36/2023 e S.M.I. DA DESTINARE ALLO STAR*FACILITY CENTRE DELL’UNIVERSITÀ DEGLI STUDI DI FOGGIA – PROGETTO "STAR NEXT" – PR FESR-FSE+ 2021-2027 DELLA REGIONE PUGLIA, AZIONE 1.6 DENOMINATA “QUALIFICAZIONE DELLE INFRASTRUTTURE DI RICERCA DEL SISTEMA REGIONALE”.
-CUP: D75I25000490006
-CUI: F94045260711202600017]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[Università degli Studi di Foggia]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-19T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[2975761]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[1]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[1]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[AVVISO PUBBLICO PER L’AVVIO DI UNA CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ E UNICITÀ SUL MERCATO PER LA FORNITURA DI UNA PIATTAFORMA DI CROMATOGRAFIA LIQUIDA E GAS ASSOCIATA A SPETTROMETRIA DI MASSA ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[1]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-23T12:10:47.930]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-19T12:55:24]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://eproc.empulia.it/portale/index.php/?getdettaglio=yes&bando=2987620&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-17T11:30:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>27/11/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Consultazione preliminare di mercato per affidamento fornitura strumentario laparoscopico per le esigenze della U.O.C. Ostetricia e Ginecologia del P.O. di San Severo - ASL FOGGIA&lt;strong&gt;Scadenza : 17/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Consultazione preliminar
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> AVVISO PUBBLICO PER L’AVVIO DI UNA CONSULTAZIONE PRELIMINARE DI MERCATO FINALIZZATA ALLA VERIFICA DI INFUNGIBILITÀ E UNICITÀ SUL MERCATO PER LA FORNITURA DI UNA PIATTAFORMA DI CROMATOGRAFIA LIQUIDA E GAS ASSOCIATA A SPETTROMETRIA DI MASSA AD ALTA RISOLUZIONE AI SENSI DELL’ART. 77 E PER GLI EFFETTI DELL’ART. 76, COMMA 2, LETTERA B DEL DECRETO LEGISLATIVO 36/2023 e S.M.I. DA DESTINARE ALLO STAR*FACILITY CENTRE DELL’UNIVERSITÀ DEGLI

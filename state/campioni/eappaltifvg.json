@@ -2,15 +2,6 @@
  "totale_dichiarato": 79,
  "righe": [
   {
-   "procedura": "Asta di Vendita",
-   "ente": "COMUNE DI MOSSA",
-   "protocollo": "",
-   "titolo": "ASTA PUBBLICA PER L’ALIENAZIONE DI UNA CENTRALE DI TRATTAMENTO ARIA ALDES EVEREST XH 7000",
-   "tipologia": "Vendita/Locazione",
-   "scadenza": "30/12/2026 12:00",
-   "id": "26365"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "COMUNE DI CODROIPO",
    "protocollo": "",
@@ -38,15 +29,6 @@
    "id": "23508"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
-   "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
-   "scadenza": "31/12/2026 23:59",
-   "id": "24226"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA",
    "protocollo": "",
@@ -54,6 +36,15 @@
    "tipologia": "Servizi",
    "scadenza": "31/12/2026 23:59",
    "id": "24957"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
+   "scadenza": "31/12/2026 23:59",
+   "id": "25341"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -65,13 +56,13 @@
    "id": "26489"
   },
   {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
+   "tipologia": "Altro",
    "scadenza": "31/12/2026 23:59",
-   "id": "25341"
+   "id": "24226"
   },
   {
    "procedura": "Procedura non europea",
@@ -120,21 +111,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "protocollo": "",
-   "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
-   "tipologia": "Forniture",
-   "scadenza": "12/01/2027 12:00",
-   "id": "26431"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
    "protocollo": "",
    "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
    "tipologia": "Lavori",
    "scadenza": "12/01/2027 12:00",
    "id": "26392"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
+   "tipologia": "Forniture",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26431"
   },
   {
    "procedura": "Procedura aziendale",
@@ -155,24 +146,6 @@
    "id": "26413"
   },
   {
-   "procedura": "UE - Procedura Negoziata",
-   "ente": "Centrale unica di committenza FVG",
-   "protocollo": "",
-   "titolo": "24FAR001.90.CUC - Farmaci DAWNZERA - DPC",
-   "tipologia": "Forniture",
-   "scadenza": "15/01/2027 12:00",
-   "id": "26574"
-  },
-  {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
-   "protocollo": "",
-   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
-   "tipologia": "Vendita/Locazione",
-   "scadenza": "15/01/2027 12:00",
-   "id": "26434"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
@@ -182,15 +155,6 @@
    "id": "26259"
   },
   {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Fornitura di copertura monopaziente per apparecchio radiologico portatile ad arco a C, per 36 mesi.",
-   "tipologia": "Forniture",
-   "scadenza": "15/01/2027 12:00",
-   "id": "26592"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -198,6 +162,15 @@
    "tipologia": "Servizi",
    "scadenza": "15/01/2027 12:00",
    "id": "26479"
+  },
+  {
+   "procedura": "UE - Procedura Negoziata",
+   "ente": "Centrale unica di committenza FVG",
+   "protocollo": "",
+   "titolo": "24FAR001.90.CUC - Farmaci DAWNZERA - DPC",
+   "tipologia": "Forniture",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26574"
   },
   {
    "procedura": "UE - Procedura Negoziata",
@@ -218,6 +191,24 @@
    "id": "26576"
   },
   {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Fornitura di copertura monopaziente per apparecchio radiologico portatile ad arco a C, per 36 mesi.",
+   "tipologia": "Forniture",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26592"
+  },
+  {
+   "procedura": "Manifestazione di Interesse",
+   "ente": "INTERPORTO-CENTRO INGROSSO DI PORDENONE SPA",
+   "protocollo": "",
+   "titolo": "C14- Locazione un magazzino di stoccaggio da realizzare in Zona industriale Vallenoncello del Comune di Pordenone",
+   "tipologia": "Vendita/Locazione",
+   "scadenza": "15/01/2027 12:00",
+   "id": "26434"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
@@ -234,6 +225,15 @@
    "tipologia": "Servizi",
    "scadenza": "19/01/2027 12:00",
    "id": "26496"
+  },
+  {
+   "procedura": "Altro",
+   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
+   "protocollo": "",
+   "titolo": "Consultazione preliminare di mercato per la fornitura di materiale di consumo (elettrodi bipolari e relativi accessori) per resettori bipolari urologici marca Richard Wolf, linea SHARK, calibro 22/24 Ch/FR e 24/26 Ch/FR o soluzioni tecnicamente equivalenti",
+   "tipologia": "Forniture",
+   "scadenza": "20/01/2027 12:00",
+   "id": "26578"
   },
   {
    "procedura": "UE - Procedura Ristretta",
@@ -254,15 +254,6 @@
    "id": "26566"
   },
   {
-   "procedura": "Altro",
-   "ente": "AZIENDA SANITARIA FRIULI OCCIDENTALE",
-   "protocollo": "",
-   "titolo": "Consultazione preliminare di mercato per la fornitura di materiale di consumo (elettrodi bipolari e relativi accessori) per resettori bipolari urologici marca Richard Wolf, linea SHARK, calibro 22/24 Ch/FR e 24/26 Ch/FR o soluzioni tecnicamente equivalenti",
-   "tipologia": "Forniture",
-   "scadenza": "20/01/2027 12:00",
-   "id": "26578"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
@@ -272,15 +263,6 @@
    "id": "26369"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
-   "protocollo": "",
-   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE PER L’AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI “ENZO CIVELLI\"",
-   "tipologia": "Servizi",
-   "scadenza": "22/01/2027 12:00",
-   "id": "26525"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
@@ -288,6 +270,15 @@
    "tipologia": "Forniture",
    "scadenza": "22/01/2027 12:00",
    "id": "26414"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI RONCHI DEI LEGIONARI",
+   "protocollo": "",
+   "titolo": "PROCEDURA TELEMATICA DI CONCESSIONE STRUMENTALE PER L’AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO PRIVO DI RILEVANZA ECONOMICA DEL COMUNE DI RONCHI DEI LEGIONARI “ENZO CIVELLI\"",
+   "tipologia": "Servizi",
+   "scadenza": "22/01/2027 12:00",
+   "id": "26525"
   },
   {
    "procedura": "Altro",
@@ -311,19 +302,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "26FAR003.CUC FARMACI E ALTRI PRODOTTI URGENTI NON PREVEDIBILI PER GLI ENTI DEL SSR",
-   "tipologia": "Forniture",
+   "titolo": "Servizi di organizzazione e gestione dei viaggi di istruzione, ecc. 2^ ed., n. iniziativa 26PGR281",
+   "tipologia": "Servizi",
    "scadenza": "25/01/2027 12:00",
-   "id": "26565"
+   "id": "26433"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "Centrale unica di committenza FVG",
    "protocollo": "",
-   "titolo": "Servizi di organizzazione e gestione dei viaggi di istruzione, ecc. 2^ ed., n. iniziativa 26PGR281",
-   "tipologia": "Servizi",
+   "titolo": "26FAR003.CUC FARMACI E ALTRI PRODOTTI URGENTI NON PREVEDIBILI PER GLI ENTI DEL SSR",
+   "tipologia": "Forniture",
    "scadenza": "25/01/2027 12:00",
-   "id": "26433"
+   "id": "26565"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -353,6 +344,15 @@
    "id": "26426"
   },
   {
+   "procedura": "Procedura non europea",
+   "ente": "Open Leader S. Cons. a r.l.",
+   "protocollo": "",
+   "titolo": "Procedura aperta ai sensi degli artt. 48, comma 2, e 71 del D.Lgs. 36/2023 per l’affidamento del servizio di interpretariato italiano-tedesco a supporto dell’attuazione della Strategia CLLD HEurOpen – periodo 2027-2029",
+   "tipologia": "Servizi",
+   "scadenza": "26/01/2027 12:00",
+   "id": "26543"
+  },
+  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
@@ -363,21 +363,30 @@
   },
   {
    "procedura": "Procedura non europea",
-   "ente": "Open Leader S. Cons. a r.l.",
-   "protocollo": "",
-   "titolo": "Procedura aperta ai sensi degli artt. 48, comma 2, e 71 del D.Lgs. 36/2023 per l’affidamento del servizio di interpretariato italiano-tedesco a supporto dell’attuazione della Strategia CLLD HEurOpen – periodo 2027-2029",
-   "tipologia": "Servizi",
-   "scadenza": "26/01/2027 12:00",
-   "id": "26543"
-  },
-  {
-   "procedura": "Procedura non europea",
    "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
    "titolo": "26_16 Procedura ad evidenza pubblica in forma semplificata per l’individuazione di un allocatore in un’operazione di cartolarizzazione di mini bond emessi da PMI e garantiti dal Fondo BB FVG - procedura esclusa.",
    "tipologia": "Servizi",
    "scadenza": "26/01/2027 16:30",
    "id": "26417"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "COMUNE DI TRIESTE",
+   "protocollo": "",
+   "titolo": "Gara a procedura telematica aperta ai sensi dell’art 71 del D.Lgs. 36/2023 e ss.mm.ii. per l’affidamento in concessione del servizio di uso e gestione dell’ala palestre del palazzetto G. Calza (Palachiarbola) dal 01/03/2023",
+   "tipologia": "Servizi",
+   "scadenza": "28/01/2027 10:00",
+   "id": "26593"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Insiel",
+   "protocollo": "",
+   "titolo": "ID 8582 - Servizi specialistici professionali, a consumo, per il supporto utente in soluzioni software del SIIR per un periodo di 48 mesi.",
+   "tipologia": "Servizi",
+   "scadenza": "28/01/2027 12:00",
+   "id": "26461"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -392,28 +401,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "25PRE001.1 - Fornitura di TELI E TAVOLE PER SCORRIMENTO E AUSILI PER PAZIENTI",
+   "titolo": "24PRE003.1 - Materiale per gastroenterologia ed endoscopia digestiva",
    "tipologia": "Forniture",
    "scadenza": "28/01/2027 12:00",
-   "id": "26582"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "Insiel",
-   "protocollo": "",
-   "titolo": "ID 8582 - Servizi specialistici professionali, a consumo, per il supporto utente in soluzioni software del SIIR per un periodo di 48 mesi.",
-   "tipologia": "Servizi",
-   "scadenza": "28/01/2027 12:00",
-   "id": "26461"
+   "id": "26581"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE003.1 - Materiale per gastroenterologia ed endoscopia digestiva",
+   "titolo": "25PRE001.1 - Fornitura di TELI E TAVOLE PER SCORRIMENTO E AUSILI PER PAZIENTI",
    "tipologia": "Forniture",
    "scadenza": "28/01/2027 12:00",
-   "id": "26581"
+   "id": "26582"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -452,15 +452,6 @@
    "id": "26552"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "Servizi di ingegneria e architettura per interventi sulla viabilità di Passo di Pramollo, finalizzati a garantire l’accesso alle aree di sviluppo turistico",
-   "tipologia": "Servizi",
-   "scadenza": "01/02/2027 12:00",
-   "id": "26562"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "CONSORZIO DI SVILUPPO ECONOMICO LOCALE DELL'AREA GIULIANA",
    "protocollo": "",
@@ -468,6 +459,15 @@
    "tipologia": "Lavori",
    "scadenza": "01/02/2027 12:00",
    "id": "26528"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "CENTRALE COMMITTENZA RETE DELLE STAZIONI APPALTANTI DEL FRIULI VENEZIA GIULIA",
+   "protocollo": "",
+   "titolo": "Servizi di ingegneria e architettura per interventi sulla viabilità di Passo di Pramollo, finalizzati a garantire l’accesso alle aree di sviluppo turistico",
+   "tipologia": "Servizi",
+   "scadenza": "01/02/2027 12:00",
+   "id": "26562"
   },
   {
    "procedura": "UE - Procedura Aperta",

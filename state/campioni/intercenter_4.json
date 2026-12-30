@@ -124,6 +124,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19788193", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-30T00:00:00+01:00", 
+      "Description": "Avviso per l'iscrizione o aggiornamento dell\u2019iscrizione all\u2019Elenco di operatori economici da invitare a procedure negoziate per l\u2019affidamento di lavori, anche in appalto integrato, di importo inferiore alla soglia di rilevanza europea, istituito dalla Diocesi di Piacenza-Bobbio, con particolare riferimento al restauro delle superfici decorate e dei dipinti murali", 
+      "Subject": [], 
+      "Title": "Avviso per l'iscrizione o aggiornamento dell\u2019iscrizione all\u2019Elenco di operatori economici", 
+      "UID": "bcf778bdeb0541ca924276b3febb28fe", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Avviso per l'iscrizione o aggiornamento dell\u2019iscrizione all\u2019Elenco di operatori economici da invitare a procedure negoziate per l\u2019affidamento di lavori, anche in appalto integrato, di importo inferiore alla soglia di rilevanza europea, istituito dalla Diocesi di Piacenza-Bobbio, con particolare riferimento al restauro delle superfici decorate e dei dipinti murali", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-29T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19788193", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-22T11:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Avviso per l'iscrizione o aggiornamento dell\u2019iscrizione all\u2019Elenco di operatori economici", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19676566", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-24T00:00:00+01:00", 
@@ -208,6 +237,35 @@
       "scadenza_bando": "2027-01-20T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "FORNITURA DELLA SOLUZIONE INVIVOSCRIBE LEUKOSTRAT FLT3 ITD MRD", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19745506", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-30T00:00:00+01:00", 
+      "Description": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE Finalizzato all'affidamento del servizio di manutenzione e riparazione di elettrodomestici presenti c/o le scuole e i nidi di infanzia gestiti da Fondazione Cresci@Mo", 
+      "Subject": [], 
+      "Title": "MANIFESTAZIONE INTERESSE MANUTENZIONE E RIPARAZIONE ELETTRODOMESTICI", 
+      "UID": "e868c7f0fda944d5b38b5fce859e889e", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE Finalizzato all'affidamento del servizio di manutenzione e riparazione di elettrodomestici presenti c/o le scuole e i nidi di infanzia gestiti da Fondazione Cresci@Mo", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-29T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_CONSULTAZIONE_PORTALE@19745506", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-19T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "MANIFESTAZIONE INTERESSE MANUTENZIONE E RIPARAZIONE ELETTRODOMESTICI", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -820,18 +878,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19039327", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19039327", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-16T00:00:00+01:00", 
       "Description": "Avviso di consultazione preliminare di mercato ai sensi dell\u2019art. 77 del d.lgs. 36/2023 per la verifi-ca di beni infungibili per rinnovo contrattuale del sistema IH 500 composto da tecnologie sanitarie e reagenti oltre al materiale con-sumabile, occorrenti al Laboratorio immuno trasfusionale  dell\u2019AOU di Modena", 
       "Subject": [], 
       "Title": "Avviso Consultazione Preliminare di Mercato per Sistema IH 500 composto da tecnologie sanitarie e reagenti oltre al materiale consumabile", 
-      "UID": "31da8b5e1e4145399e30ced56cecd602", 
+      "UID": "48b4950843d844b5adbe82717a73be95", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Avviso di consultazione preliminare di mercato ai sensi dell\u2019art. 77 del d.lgs. 36/2023 per la verifi-ca di beni infungibili per rinnovo contrattuale del sistema IH 500 composto da tecnologie sanitarie e reagenti oltre al materiale con-sumabile, occorrenti al Laboratorio immuno trasfusionale  dell\u2019AOU di Modena", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -849,18 +907,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19465028", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19465028", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-14T00:00:00+01:00", 
       "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO, AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023, PER LA VERIFICA DI BENI INFUNGIBILI per la fornitura di sistemi diagnostici per elettroforesi e su gel di agarosio per le esigenze dell'Ausl di Modena.", 
       "Subject": [], 
       "Title": "Avviso di consultazione preliminare di mercato per la verifica di beni infungibili per la fornitura di sistemi diagnostici per elettroforesi e su gel agarosio", 
-      "UID": "a33af582aea9421da8ec9a173fb46bc9", 
+      "UID": "77c91a22bc97421f96d4e678fd990398", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO, AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023, PER LA VERIFICA DI BENI INFUNGIBILI per la fornitura di sistemi diagnostici per elettroforesi e su gel di agarosio per le esigenze dell'Ausl di Modena.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -878,18 +936,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@19406104", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19406104", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-11T00:00:00+01:00", 
       "Description": "Avviso consultazione preliminare di mercato, ai sensi dell'art. 77 del d.lgs. 36/2023, finalizzato ad un eventuale affidamento ex art. 50 comma 1 lett. a) del Codice, per il servizio di consulenza giuridico-legale in materia di diritto del lavoro, relazioni sindacali e contrattazione integrativa aziendale, fondi contrattuali e problematiche giuridiche connesse per le esigenze dell'Ausl di Modena.", 
       "Subject": [], 
       "Title": "Avviso consultazione preliminare di mercato per servizio di consulenza giuridico-legale in materia di diritto del lavoro, relazioni sindacali e contrattazione integrativa aziendale, fondi contrattuali e problematiche giuridiche connesse.", 
-      "UID": "e5ec5c54781f41778a3336293830be13", 
+      "UID": "fa2c4b900baf49e1a102bdd16a673597", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Avviso consultazione preliminare di mercato, ai sensi dell'art. 77 del d.lgs. 36/2023, finalizzato ad un eventuale affidamento ex art. 50 comma 1 lett. a) del Codice, per il servizio di consulenza giuridico-legale in materia di diritto del lavoro, relazioni sindacali e contrattazione integrativa aziendale, fondi contrattuali e problematiche giuridiche connesse per le esigenze dell'Ausl di Modena.", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -905,68 +963,4 @@
       "tipologia_bando": null, 
       "title": "Avviso consultazione preliminare di mercato per servizio di consulenza giuridico-legale in materia di diritto del lavoro, relazioni sindacali e contrattazione integrativa aziendale, fondi contrattuali e problematiche giuridiche connesse.", 
       "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19464994", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-14T00:00:00+01:00", 
-      "Description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "Subject": [], 
-      "Title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "UID": "07844bc30bc34f07a37e8a9770175837", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-13T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@19464994", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-29T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELL\u2019ART. 77 DEL D.LGS. 36/2023 \u2013 POS.5/593-2026", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@19159266", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-14T00:00:00+01:00", 
-      "Description": "Servizio annuale di iscrizione a programmi  di certificazione professionale per i laboratori clinici", 
-      "Subject": [], 
-      "Title": "Servizio annuale di iscrizione a programmi  di certificazione professionale per i laboratori clinici", 
-      "UID": "8064780c7e6a433085662fd280b37083", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "Servizio annuale di iscrizione a programmi  di certificazione professionale per i laboratori clinici", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-13T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_CONSULTAZIONE_PORTALE@19159266", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-12-29T11:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Servizio annuale di iscrizione a programmi  di certificazione professionale per i laboratori clinici", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18842252", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-11-24T00:00:00+01:00", 
-      "Description": "AVVISO PUBBLICO PER L\u2019INDIVIDUAZIONE DI SOGGETTI INTERESSATI ALLA RIQUALIFICAZIONE E GESTIONE PLURIENNALE DELLA PISCINA COMUNALE SITA IN LOCALITA\u2019 RAMPINI DI VIGOLZONE ART. 5 D. LGS. 38/2021 A PARTIRE DALLA STAGIONE ESTIVA 2026/2027 E PER UN PERIODO NON INFERIORE A CINQUE E NON SUPERIORE A SETTE STAGIONI", 
-      "Subje
+ 

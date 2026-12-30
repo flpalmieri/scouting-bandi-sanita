@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19607908", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-30T00:00:00+01:00", 
+      "Description": "Gara comunitaria centralizzata a procedura aperta finalizzata all\u2019affidamento del multiservizio di manutenzione degli immobili in uso alle Aziende sanitarie della Regione Emilia\u2013Romagna 3 suddivisa 4 lotti: Lotto 1: AUSL Bologna; Lotto 2: AOU Bologna, AOU Modena e Istituto Ortopedico Rizzoli (IOR); Lotto 3: AUSL Reggio Emilia; Lotto 4: AUSL Ferrara, AUSL Imola e Istituto di Riabilitazione di Montecatone.", 
+      "Subject": [], 
+      "Title": "MULTISERVIZIO DI MANUTENZIONE DEGLI IMMOBILI IN USO ALLE AZIENDE SANITARIE RER 3", 
+      "UID": "697419c5439e465da33e6cf8611d4cde", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Gara comunitaria centralizzata a procedura aperta finalizzata all\u2019affidamento del multiservizio di manutenzione degli immobili in uso alle Aziende sanitarie della Regione Emilia\u2013Romagna 3 suddivisa 4 lotti: Lotto 1: AUSL Bologna; Lotto 2: AOU Bologna, AOU Modena e Istituto Ortopedico Rizzoli (IOR); Lotto 3: AUSL Reggio Emilia; Lotto 4: AUSL Ferrara, AUSL Imola e Istituto di Riabilitazione di Montecatone.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-29T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19607908", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-03-18T15:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "MULTISERVIZIO DI MANUTENZIONE DEGLI IMMOBILI IN USO ALLE AZIENDE SANITARIE RER 3", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-aperti/BANDO_GARA_PORTALE@19506542", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-24T00:00:00+01:00", 
@@ -1078,49 +1107,4 @@
       "scadenza_bando": "2026-09-14T14:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "Procedura negoziata per la fornitura del farmaco BEYFORTUS", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-in-corso/BANDO_GARA_PORTALE@16625124", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-09-02T23:00:00+01:00", 
-      "Description": "Procedura negoziata per la fornitura del farmaco ENFLONSIA", 
-      "Subject": [], 
-      "Title": "Procedura negoziata per la fornitura del farmaco ENFLONSIA", 
-      "UID": "3eb698426af94ee4b5ff7b050e4aa41c", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "inProgress", 
-        "In corso"
-      ], 
-      "description": "Procedura negoziata per la fornitura del farmaco ENFLONSIA", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-09-02T22:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@16625124", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-09-14T14:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "Procedura negoziata per la fornitura del farmaco ENFLONSIA", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-intercenter/bandi-e-procedure-di-gara/bandi-chiusi/BANDO_GARA_PORTALE@16228997", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-08-17T23:00:00+01:00", 
-      "Description": "Appalto specifico per la fornitura di medicinali a brevetto scaduto, esclusivi e biosimilari \u2013 2026-2", 
-      "Subject": [], 
-      "Title": "MEDICINALI A BREVETTO SCADUTO, ESCLUSIVI E BIOSIMILARI \u2013 2026-2", 
-      "UID": "32f6e7dbc39d4589a567077117cedf1f", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description
+     

@@ -37,6 +37,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19745148", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-29T00:00:00+01:00", 
+      "Description": "AVVISO PUBBLICO DI INDAGINE DI MERCATO finalizzato all'individuazione di operatori economici da invitare alla procedura negoziata, ai sensi dell'art. 187 del D.Lgs. 36/2023, per l\u2019affidamento in concessione del servizio di somministrazione bevande calde e fredde e altri generi alimentari a mezzo distributori automatici presso la struttura di ASP Centro Servizi alla Persona.", 
+      "Subject": [], 
+      "Title": "AVVISO PUBBLICO DI INDAGINE DI MERCATO finalizzato all'individuazione di operatori economici da invitare alla procedura negoziata per l\u2019affidamento in concessione del servizio di somministrazione bevande calde e fredde e altri generi alimentari", 
+      "UID": "982410e0492e49339b31e30443cc642b", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "AVVISO PUBBLICO DI INDAGINE DI MERCATO finalizzato all'individuazione di operatori economici da invitare alla procedura negoziata, ai sensi dell'art. 187 del D.Lgs. 36/2023, per l\u2019affidamento in concessione del servizio di somministrazione bevande calde e fredde e altri generi alimentari a mezzo distributori automatici presso la struttura di ASP Centro Servizi alla Persona.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-28T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19745148", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-01-22T08:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "AVVISO PUBBLICO DI INDAGINE DI MERCATO finalizzato all'individuazione di operatori economici da invitare alla procedura negoziata per l\u2019affidamento in concessione del servizio di somministrazione bevande calde e fredde e altri generi alimentari", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19507436", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-28T00:00:00+01:00", 
@@ -298,18 +327,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-aperti/BANDO_GARA_PORTALE@19531419", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@19531419", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-21T00:00:00+01:00", 
       "Description": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA DELLE PRATICHE DI SISMICA, ABITATI DICHIARATI DA CONSOLIDARE E VINCOLO IDROGEOLOGICO DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
       "Subject": [], 
       "Title": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA", 
-      "UID": "afc8852401634bba82e509a0a42fb0b6", 
+      "UID": "d79b8f806298462d9b7442fea8b50964", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "SERVIZIO DI VERIFICA TECNICA GEOLOGICA DELLE PRATICHE DI SISMICA, ABITATI DICHIARATI DA CONSOLIDARE E VINCOLO IDROGEOLOGICO DI COMPETENZA DELL'UNIONE DEI COMUNI DEL FRIGNANO \u2013 ANNO 2027, CON OPZIONE PER L'ANNO 2028", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -794,27 +823,4 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-avvisi-e-indagini-di-mercato/avvisi-altri-enti-chiusi/BANDO_GARA_PORTALE@18256671", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-03T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI \u201cRIQUALIFICAZIONE ENERGETICA CENTRO POLIFUNZIONALE E STRATEGICO DI PROTEZIONE CIVILE DI PERINO\u201d \u2013 CUP: F54H24004780001. INTERVENTO FINANZIATO CON FONDI PR FESR 2021-2027 - PRIORITA' 2 - OBIETTIVO SPECIFICO 2.1 - AZIONE 2.1.1. \u201cRIQUALIFICAZIONE ENERGETICA NEGLI EDIFICI PUBBLICI INCLUSI INTERVENTI DI ILLUMINAZIONE PUBBLICA\u201d - STAMI. CIG DELL\u2019APPALTO DI LAVORI: RILASCIATO DALLA PIATTAFORMA SATER  AVVISO PER INDAGINE DI MERCATO A NORMA DELL\u2019ART. 50, COMMA 1, LETT. C) DEL D.LGS. 31 MARZO 2023, N. 36 E DELL\u2019ALLEGATO II.1", 
-      "Subject": [], 
-      "Title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI \u201cRIQUALIFICAZIONE ENERGETICA CENTRO POLIFUNZIONALE E STRATEGICO DI PROTEZIONE CIVILE DI PERINO\u201d \u2013 CUP: F54H24004780001", 
-      "UID": "f34ffe8608194c80839a70fef0e55966", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "closed", 
-        "Chiuso"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI \u201cRIQUALIFICAZIONE ENERGETICA CENTRO POLIFUNZIONALE E STRATEGICO DI PROTEZIONE CIVILE DI PERINO\u201d \u2013 CUP: F54H24004780001. INTERVENTO FINANZIATO CON FONDI PR FESR 2021-2027 - PRIORITA' 2 - OBIETTIVO SPECIFICO 2.1 - AZIONE 2.1.1. \u201cRIQUALIFICAZIONE ENERGETICA NEGLI EDIFICI PUBBLICI INCLUSI INTERVENTI DI ILLUMINAZIONE PUBBLICA\u201d - STAMI. CIG DELL\u2019APPALTO DI LAVORI: RILASCIATO DALLA PIATTAFORMA SATER  AVVISO PER INDAGINE DI MERCATO A NORMA DELL\u2019ART. 50, COMMA 1, LETT. C) DEL D.LGS. 31 MARZO 2023, N. 36 E DELL\u2019ALLEGATO II.1", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-11-02T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@18256671", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2026-11-18T08:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI DI \u201cRIQUALIFICAZIONE ENERGETICA CENTRO POLIFUNZIONALE E STRATEGICO DI PROTEZIONE CIVILE DI PERINO\u201d \u2013 CUP: F54H24004780001", 
-      "type_title": "Ba
+      "Description": "PROCEDURA NEGOZIAT

@@ -5,8 +5,43 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>973</afs:totRecord>
+<afs:totRecord>974</afs:totRecord>
 <item>
+	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
+	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=647369&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-20T13:00:00]]></link>
+	<category>Consultazione Preliminare di Mercato</category>
+	<pubDate>29/12/2026</pubDate>
+	
+	<description>
+Consultazione Preliminare di Mercato al fine di indire una Procedura Negoziata per l’affidamento in convenzione quadriennale, dei Servizi di Assistenza e Manutenzione del SW Cartella Nefrologica Gepadialweb del Fornitore Coop.va EDP La Traccia” (CUI 2026-023-0012)&lt;strong&gt;Scadenza : 20/01/2027&lt;/strong&gt;
+	</description>
+	
+	<afs:Oggetto><![CDATA[Consultazione Preliminare di Mercato al fine di indire una Procedura Negoziata per l’affidamento in convenzione quadriennale, dei Servizi di Assistenza e Manutenzione del SW Cartella Nefrologica Gepadialweb del Fornitore Coop.va EDP La Traccia” (CUI 2026-023-0012)]]></afs:Oggetto>
+    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
+	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[]]></afs:Contratto>
+	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-20T13:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[647369]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[SW Gepadialweb del Fornitore Coop.va EDP La Traccia]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-29T14:36:38.160]]></afs:dataUltimaModifica>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-29T14:36:38]]></afs:DtPubblicazioneTecnical>
+	
+</item><item>
 	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
 	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=622209&tipobando=Consultazione Preliminare di Mercato&RicQ=YES&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2027-01-15T13:00:00]]></link>
 	<category>Consultazione Preliminare di Mercato</category>
@@ -73,7 +108,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-18T11:58:00.123]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T10:17:43.553]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-27T10:08:15]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -293,7 +328,7 @@ I CPM - SISTEMA PER LA CREAZIONE ENDOVASCOLARE DI FISTOLA ARTERO-VENOSA E SISTEM
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-24T09:40:37.237]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T12:21:58.100]]></afs:dataUltimaModifica>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-16T13:34:39]]></afs:DtPubblicazioneTecnical>
 	
 </item><item>
@@ -386,35 +421,4 @@ AVVISO ESPLORATIVO DI MERCATO per l’affidamento della fornitura di “ACCESSOR
 	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
 	<afs:TipoDocOriginal><![CDATA[]]></afs:TipoDocOriginal>
 	<afs:statoFunzionale><![CDATA[]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[638744]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_CONSULTAZIONE_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_CONSULTAZIONE_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[ACCESSORI PER ETICHETTATRICE MARK ]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-17T15:26:30.427]]></afs:dataUltimaModifica>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T15:26:30]]></afs:DtPubblicazioneTecnical>
-	
-</item><item>
-	<title><![CDATA[Consultazione Preliminare di Mercato ]]></title>
-	<link><![CDATA[https://www.sanita.start.toscana.it/portale/index.php/?getdettaglio=yes&bando=634661&tipobando=Consultazione Preliminare di Mercato&RicQ=NO&VisQ=SI&tipoDoc=BANDO_CONSULTAZIONE_PORTALE&xslt=XSLT_BANDO_CONSULTAZIONE_PORTALE&scadenzaBando=2026-12-21T13:00:00]]></link>
-	<category>Consultazione Preliminare di Mercato</category>
-	<pubDate>04/12/2026</pubDate>
-	
-	<description>
-&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI UNA PIATTAFORMA UHPLC-MS/MS PER LA DETERMINAZIONE QUANTITATIVA DEGLI AMINOACIDI SU PLASMA E URINE, COMPOSTA DA STRUMENTAZIONE IN ACQUISIZIONE E KIT DIAGNOSTICO IN FORNITURA QUINQUENNALE DA DESTINARE AL LABORATORIO SCREENING NEONATALE, BIOCHIMICA E FARMACIA CLINICA DELL’AOU-MEYER.&lt;strong&gt;Scadenza : 21/12/2026&lt;/strong&gt;
-	</description>
-	
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> AVVISO DI CONSULTAZIONE PRELIMINARE DI MERCATO PER LA FORNITURA DI UNA PIATTAFORMA UHPLC-MS/MS PER LA DETERMINAZIONE QUANTITATIVA DEGLI AMINOACIDI SU PLASMA E URINE, COMPOSTA DA STRUMENTAZIONE IN ACQUISIZIONE E KIT DIAGNOSTICO IN FORNITURA QUINQUENNALE DA DESTINARE AL LABORATORIO SCREENING NEONATALE, BIOCHIMICA E FARMACIA CLINICA DELL’AOU-MEYER.]]></afs:Oggetto>
-    <afs:Tipo><![CDATA[Consultazione Preliminare di Mercato]]></afs:Tipo>
-	<afs:DenominazioneEnte><![CDATA[ESTAR - Ente di Supporto Tecnico Amministrativo Regionale]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[]]></afs:Contratto>
-	<afs:a_base_asta><![CDATA[]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-21T13:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CD
+	<afs:IdMsg><![CDATA[638744]]></afs:IdM
