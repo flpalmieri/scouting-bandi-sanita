@@ -1,15 +1,6 @@
 {
- "letti": 52,
+ "letti": 55,
  "voci": [
-  {
-   "idAtto": 206,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
-   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
-  },
   {
    "idAtto": 1063,
    "codein": "SA00000634",
@@ -20,13 +11,13 @@
    "descri": "IMPEGNO DI SPESA PER LA REALIZZAZIONE DI PROGETTI DI ACCOMPAGNAMENTO ALLA OCCUPABILITA', ATTRAVERSO LAVORI SOCIALMENTE UTILI, DENOMINATI \"INTERVENTO 3.3.D\" IN FORMA SOVRACOMUNALE CON IL COMUNE DI SANT'ORSOLA TERME CAPOFILA, PER GLI ANNI 2024-2025-2026."
   },
   {
-   "idAtto": 6540,
-   "codein": "SA00000619",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "idAtto": 206,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2026-06-03T14:48:44.106+00:00",
-   "descri": "AFFIDAMENTO INCARICO PER RISCOSSIONE ORDINARIA TARIFFA RIFIUTI 2025 - SOLLECITI BONARI"
+   "dataPrimaPubb": "2024-02-05T13:32:04.936+00:00",
+   "descri": "AVVISO AGLI OPERATORI ECONOMICI "
   },
   {
    "idAtto": 7180,
@@ -38,13 +29,22 @@
    "descri": "Avviso d'asta pubblica finalizzata alla concessione d’uso di transenne comunali per la gestione del servizio pubblicitario inclusa la manutenzione delle stesse"
   },
   {
-   "idAtto": 7198,
-   "codein": "SA00000328",
-   "stazioneAppaltante": "A.P.S.P. SAN GIOVANNI - MEZZOLOMBARDO",
+   "idAtto": 6540,
+   "codein": "SA00000619",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI SOLE",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2026-06-03T14:48:44.106+00:00",
+   "descri": "AFFIDAMENTO INCARICO PER RISCOSSIONE ORDINARIA TARIFFA RIFIUTI 2025 - SOLLECITI BONARI"
+  },
+  {
+   "idAtto": 7212,
+   "codein": "SA00000143",
+   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
    "tipologia": 101,
    "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-09T08:16:23.881+00:00",
-   "descri": "Manifestazione di interesse per la partecipazione alla procedura di affidamento dei servizi di gestione degli Interventi 33D ambito servizi ausiliari di tipo sociale ed abbellimento rurale ed urbano per il triennio 2027-2028-2029"
+   "dataPrimaPubb": "2026-12-18T11:39:38.614+00:00",
+   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Stent venoso indicato per il trattamento di stenosi od occlusioni nelle vene iliache e femorali -"
   },
   {
    "idAtto": 7233,
@@ -56,13 +56,13 @@
    "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - materiale consumabile dedicato al sistema mobile automatizzato per la dispensazione e l'infusione di radiofarmaci Karl100 (e relativo iniettore Rad-Inject) e al frazionatore automatico di dose μDDS (Tema Sinergie) - (art. 77, D.Lgs. n. 36/2023)"
   },
   {
-   "idAtto": 7212,
-   "codein": "SA00000143",
-   "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "idAtto": 7198,
+   "codein": "SA00000328",
+   "stazioneAppaltante": "A.P.S.P. SAN GIOVANNI - MEZZOLOMBARDO",
    "tipologia": 101,
    "tipologiaDesc": "Manifestazioni di interesse ",
-   "dataPrimaPubb": "2026-12-18T11:39:38.614+00:00",
-   "descri": "AVVISO ESPLORATIVO PER MANIFESTAZIONE DI INTERESSE - Stent venoso indicato per il trattamento di stenosi od occlusioni nelle vene iliache e femorali -"
+   "dataPrimaPubb": "2026-12-09T08:16:23.881+00:00",
+   "descri": "Manifestazione di interesse per la partecipazione alla procedura di affidamento dei servizi di gestione degli Interventi 33D ambito servizi ausiliari di tipo sociale ed abbellimento rurale ed urbano per il triennio 2027-2028-2029"
   },
   {
    "idAtto": 7213,
@@ -83,6 +83,15 @@
    "descri": "Avviso di indagine di mercato Allegato II.1 art. 2  del D. Lgs. 36/2023 relativa al servizio di gestione degli archivi di ITEA S.p.A. "
   },
   {
+   "idAtto": 7237,
+   "codein": "SA00000623",
+   "stazioneAppaltante": "COMUNE DI LEDRO",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-30T14:27:59.835+00:00",
+   "descri": "SERVIZIO DI APERTURA, PULIZIA, SANIFICAZIONE E CHIUSURA DEI SERVIZI IGIENICI PUBBLICI"
+  },
+  {
    "idAtto": 7208,
    "codein": "SA00000103",
    "stazioneAppaltante": "FONDAZIONE EDMUND MACH - FEM",
@@ -90,6 +99,15 @@
    "tipologiaDesc": "Preinformazione",
    "dataPrimaPubb": "2026-12-16T12:49:07.972+00:00",
    "descri": "AFFIDAMENTO DEL SERVIZIO DI TRASFERIMENTO DEL MAGNETE E DELLA FORNITURA, INSTALLAZIONE ED AVVIO AL FUNZIONAMENTO DI UNA NUOVA CONSOLE E DI UN AUTOCAMPIONATORE PER LO SPETTROMETRO NMR A SUPPORTO DELL'ATTIVITÀ DI RICERCA E DELLE ANALISI DI SERVIZIO E CONTO TERZI DELLA FONDAZIONE EDMUND MACH (FEM)"
+  },
+  {
+   "idAtto": 7236,
+   "codein": "SA00000645",
+   "stazioneAppaltante": "COMUNE DI MALE'",
+   "tipologia": 101,
+   "tipologiaDesc": "Manifestazioni di interesse ",
+   "dataPrimaPubb": "2026-12-30T13:01:35.825+00:00",
+   "descri": "Avviso esplorativo per manifestazione di interesse finalizzata all’affidamento del servizio di gestione dell’Intervento 3.3.D - Progetto per l’accompagnamento all’occupabilità attraverso lavori socialmente utili - Comune di Malé, Comune di Caldes e Comune di Rabbi."
   },
   {
    "idAtto": 7053,
@@ -101,15 +119,6 @@
    "descri": "Asta pubblica per la vendita dell’immobile di Via Budapest n. 20 a Gardolo, identificato catastalmente dalla p.ed. 1390 del C.C. di Gardolo."
   },
   {
-   "idAtto": 7232,
-   "codein": "SA00000845",
-   "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
-   "tipologia": 105,
-   "tipologiaDesc": "Indagine di mercato",
-   "dataPrimaPubb": "2026-12-23T11:56:50.684+00:00",
-   "descri": "Concessione dei servizi di gestione dell’attività idrotermale afferenti i complessi aziendali “Palazzo delle terme di Levico” e “Stabilimento termale di Vetriolo”."
-  },
-  {
    "idAtto": 7209,
    "codein": "SA00000143",
    "stazioneAppaltante": "ASUIT - AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
@@ -117,6 +126,15 @@
    "tipologiaDesc": "Manifestazioni di interesse ",
    "dataPrimaPubb": "2026-12-17T07:39:59.952+00:00",
    "descri": "Avviso di consultazione preliminare di mercato ex art. 77 del D.lgs. 36/2023 per la fornitura di una stazione per microtomia a totale automazione da destinare alla U.O. di Anatomia Patologica del Presidio Ospedaliero S. Chiara di Trento."
+  },
+  {
+   "idAtto": 7232,
+   "codein": "SA00000845",
+   "stazioneAppaltante": "PROVINCIA AUTONOMA DI TRENTO",
+   "tipologia": 105,
+   "tipologiaDesc": "Indagine di mercato",
+   "dataPrimaPubb": "2026-12-23T11:56:50.684+00:00",
+   "descri": "Concessione dei servizi di gestione dell’attività idrotermale afferenti i complessi aziendali “Palazzo delle terme di Levico” e “Stabilimento termale di Vetriolo”."
   },
   {
    "idAtto": 7210,
@@ -155,6 +173,15 @@
    "descri": "Fornitura di tavoli operatori integrati con i sistemi per chirurgia robotica Intuitive da destinare ai Blocchi Operatori dei presidi Ospedalieri S. Chiara di Trento e S. Maria del Carmine di Rovereto."
   },
   {
+   "idAtto": 7238,
+   "codein": "SA00000823",
+   "stazioneAppaltante": "COMUNITA' VALSUGANA E TESINO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2026-12-31T11:25:21.803+00:00",
+   "descri": "AVVISO DI AVVIO DELLA PROCURA DI GARA Per l’affidamento dei “Lavori di sistemazione della viabilità nell’abitato di Roncegno Terme lungo il torrente Larganza. Opera S-796” Procedura svolta su delega del COMUNE DI RONCEGNO TERME"
+  },
+  {
    "idAtto": 480,
    "codein": "SA00000131",
    "stazioneAppaltante": "COMUNE DI MORI",
@@ -182,15 +209,6 @@
    "descri": "de 240/2022 ADESIONE ALLA CONVENZIONE PER LA FORNITURA DI LICENZE GOOGLE WORKSPACE E SERVIZI ACCESSORI, SOTTOSCRITTA DALLA PROVINCIA AUTONOMA DI TRENTO, AGENZIA PROVINCIALE PER GLI APPALTI E CONTRATTI E TELECOM ITALIA S.P.A. - PERIODO 01.12.2022 - 31.03.2027"
   },
   {
-   "idAtto": 663,
-   "codein": "SA00000800",
-   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
-  },
-  {
    "idAtto": 662,
    "codein": "SA00000800",
    "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
@@ -198,6 +216,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2024-04-29T06:47:07.376+00:00",
    "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER I SERVIZI DI ASSISTENZA DOMICILIARE E DI CONTESTO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
+  },
+  {
+   "idAtto": 663,
+   "codein": "SA00000800",
+   "stazioneAppaltante": "COMUNITA' TERRITORIALE DELLA VAL DI FIEMME",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2024-04-29T06:51:10.030+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI PRESTATORI ACCREDITATI CON I QUALI STIPULARE CONVENZIONI PER IL SERVIZIO DI PASTI A DOMICILIO PREVISTI DAL CATALOGO DEI SERVIZI SOCIO ASSISTENZIALI PER ADULTI E ANZIANI RESIDENTI NEL TERRITORIO DELLA COMUNITA’  TERRITORIALE DELLA VAL DI FIEMME.\nai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B) della L.P. 27 luglio 2007 n. 13"
   },
   {
    "idAtto": 4335,
@@ -209,13 +236,13 @@
    "descri": "Adesione alla convenzione A.P.A.C. sul portale Mercurio, per la fornitura di servizi di desktop outsourcing e la locazione operativa di apparecchiature hardware, stipulata fra la Provincia Autonoma di Trento tramite A.P.A.C. e la capogruppo Dedagroup S.p.A. e Dexit S.r.l.: affidamento dei servizi tramite il soggetto gestore Trentino Digitale S.p.A. di Trento (Sistema Informativo Elettronico Trentino SINET). CIG convenzione quadro APAC 95643027B0"
   },
   {
-   "idAtto": 4133,
-   "codein": "SA00000624",
-   "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
+   "idAtto": 5513,
+   "codein": "SA00000180",
+   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI CEMBRA",
    "tipologia": 106,
    "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-12-07T11:33:42.128+00:00",
-   "descri": "Avviso pubblico per l'iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi socio assistenziali residenziali e semiresidenziali per persone con disabilità e interventi di accompagnamento al lavoro. "
+   "dataPrimaPubb": "2022-11-16T15:16:11.319+00:00",
+   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NELLA COMUNITA’ DELLA VALLE DI CEMBRA "
   },
   {
    "idAtto": 5583,
@@ -254,15 +281,6 @@
    "descri": "ACCREDITAMENTO DI SECONDO LIVELLO PER SERVIZI SOCIALI - AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NELLA COMUNITA’ DELLA VALLE DEI LAGHI ai sensi degli art. 19, 20, 21 e art. 22 co. 3, lett. B)della L.P.  27 luglio 2007 n. 13"
   },
   {
-   "idAtto": 5513,
-   "codein": "SA00000180",
-   "stazioneAppaltante": "COMUNITA' DELLA VALLE DI CEMBRA",
-   "tipologia": 106,
-   "tipologiaDesc": "Altri avvisi a scadenza",
-   "dataPrimaPubb": "2022-11-16T15:16:11.319+00:00",
-   "descri": "AVVISO PUBBLICO PER L’ISCRIZIONE AD ELENCHI APERTI DI SOGGETTI ACCREDITATI PER LA GESTIONE DI INTERVENTI EDUCATIVI DOMICILIARI PER MINORI, ADULTI, PERSONE CON DISABILITA’ E INTERVENTI DI SPAZIO NEUTRO A FAVORE DI RESIDENTI NELLA COMUNITA’ DELLA VALLE DI CEMBRA "
-  },
-  {
    "idAtto": 5507,
    "codein": "SA00000624",
    "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
@@ -270,6 +288,15 @@
    "tipologiaDesc": "Altri avvisi a scadenza",
    "dataPrimaPubb": "2022-11-14T12:14:05.904+00:00",
    "descri": "Avviso pubblico per  l’iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi di Intervento educativo domiciliare per minori, adulti, persone con disabilità e di Spazio Neutro a favore di cittadini residenti nei Comuni della Comunità Alto Garda e Ledro."
+  },
+  {
+   "idAtto": 4133,
+   "codein": "SA00000624",
+   "stazioneAppaltante": "COMUNITA' ALTO GARDA E LEDRO",
+   "tipologia": 106,
+   "tipologiaDesc": "Altri avvisi a scadenza",
+   "dataPrimaPubb": "2022-12-07T11:33:42.128+00:00",
+   "descri": "Avviso pubblico per l'iscrizione ad Elenchi Aperti di Soggetti prestatori con i quali stipulare convenzioni per la gestione dei servizi socio assistenziali residenziali e semiresidenziali per persone con disabilità e interventi di accompagnamento al lavoro. "
   },
   {
    "idAtto": 4128,

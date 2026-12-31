@@ -5,158 +5,14 @@
 <ttl>15</ttl>
 <description>Bandi pubblici portalegare</description>
 <language>IT-it</language>
-<afs:totRecord>114</afs:totRecord>
+<afs:totRecord>128</afs:totRecord>
 <item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1203529&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T15:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>24/12/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; Riqualificazione della palestra della scuola di via Europa&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> Riqualificazione della palestra della scuola di via Europa]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI USSASSAI]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI USSASSAI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[254.974,86]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T15:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE7BA72FDA]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1203529]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Avviso pubblico “Interventi di riqualificazione e messa in sicurezza delle palestre scolastiche]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T10:55:52]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-24T10:46:13]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1165223&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T18:00:00]]></link>
-	<category>Bando</category>
-	<pubDate>15/12/2026</pubDate>
-	<description>PROCEDURA NEGOZIATA, AI SENSI DELL’ART. 50 COMMA 1 LETT. C) DEL D. LGS. 36/2023 PER L’AFFIDAMENTO DEI “LAVORI DI COSTRUZIONE DELLA STRADA DI COLLEGAMENTO FRA LA VIA SAN GEMILIANO E LA VIA COSTA CON TOPONIMO VIA ALMIRANTE - 1&#176; STRALCIO” .&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[PROCEDURA NEGOZIATA, AI SENSI DELL’ART. 50 COMMA 1 LETT. C) DEL D. LGS. 36/2023 PER L’AFFIDAMENTO DEI “LAVORI DI COSTRUZIONE DELLA STRADA DI COLLEGAMENTO FRA LA VIA SAN GEMILIANO E LA VIA COSTA CON TOPONIMO VIA ALMIRANTE - 1° STRALCIO” .]]>  </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[COMUNE DI SESTU]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI SESTU]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[706.485,84]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T18:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BDB272CEF6]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1165223]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI386413-26_Affidamento lavori di costruzione della strada di via G. Almirante]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T12:01:15]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45233120-6 - Lavori di costruzione di strade]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T17:28:49]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1112194&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-30T23:59:00]]></link>
-	<category>Bando</category>
-	<pubDate>30/11/2026</pubDate>
-	<description>Servizio legale in convenzione per il Comune di Golfo Aranci&lt;strong&gt;Scadenza : 30/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Servizio legale in convenzione per il Comune di Golfo Aranci]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1112194" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI GOLFO ARANCI]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[415.778,88]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-30T23:59:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE0B02A5BE]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1112194]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[Copia di Senza Titolo]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T13:28:46]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[79110000-8 - Servizi di consulenza giuridica e di rappresentanza]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-11-30T12:30:38]]></afs:DtPubblicazioneTecnical>
-</item><item>
-	<title><![CDATA[Avviso ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1172731&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-31T12:00:00]]></link>
-	<category>Avviso</category>
-	<pubDate>17/12/2026</pubDate>
-	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; “PROGRAMMA REGIONALE SARDEGNA FESR 2021-2027. PRIORIT&#192; 5 - SARDEGNA PI&#217; SOCIALE E INCLUSIVA. AZIONE 5.3.2 &quot;POTENZIAMENTO DI SERVIZI SOCIOSANITARI E DI ASSISTENZA A LUNGO TERMINE&quot;. SERVIZIO DI ACCOGLIENZA IN EMERGENZA PER DONNE VITTIME DI VIOLENZA E LORO FIGLIE E FIGLI. INTERVENTI DI RISTRUTTURAZIONE, ADATTAMENTO E DOTAZIONE DI ARREDI E ATTREZZATURE FINALIZZATI ALL&#39;ATTIVAZIONE DI CENTRI DI ACCOGLIENZA IN EMERGENZA.”&lt;strong&gt;Scadenza : 31/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> “PROGRAMMA REGIONALE SARDEGNA FESR 2021-2027. PRIORITÀ 5 - SARDEGNA PIÙ SOCIALE E INCLUSIVA. AZIONE 5.3.2 "POTENZIAMENTO DI SERVIZI SOCIOSANITARI E DI ASSISTENZA A LUNGO TERMINE". SERVIZIO DI ACCOGLIENZA IN EMERGENZA PER DONNE VITTIME DI VIOLENZA E LORO FIGLIE E FIGLI. INTERVENTI DI RISTRUTTURAZIONE, ADATTAMENTO E DOTAZIONE DI ARREDI E ATTREZZATURE FINALIZZATI ALL'ATTIVAZIONE DI CENTRI DI ACCOGLIENZA IN EMERGENZA.”]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1172731" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
-    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
-	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
-	<afs:DenominazioneEnte><![CDATA[COMUNE DI OLBIA]]></afs:DenominazioneEnte>
-    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
-	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
-	<afs:a_base_asta><![CDATA[349.426,82]]></afs:a_base_asta>
-	<afs:DtScadenzaBandoTecnical><![CDATA[2026-12-31T12:00:00]]></afs:DtScadenzaBandoTecnical>
-	<afs:CIG><![CDATA[BE575D3B13]]></afs:CIG>
-	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
-    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
-	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
-	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
-	<afs:IdMsg><![CDATA[1172731]]></afs:IdMsg>
-	<afs:OpenDettaglio>1</afs:OpenDettaglio>
-	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
-	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
-	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
-	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
-	<afs:bEsito><![CDATA[0]]></afs:bEsito>
-	<afs:TitoloDocumento><![CDATA[INTERVENTI DI RISTRUTTURAZIONE, ADATTAMENTO E DOTAZIONE DI ARREDI E ATTREZZATURE FINALIZZATI ALL'ATTIVAZIONE DI CENTRI DI ACCOGLIENZA IN EMERGENZA.”]]></afs:TitoloDocumento>
-	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
-	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
-	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T12:10:16]]></afs:dataUltimaModifica>
-	<afs:CPV><![CDATA[45450000-6 - Altri lavori di completamento di edifici]]></afs:CPV>
-    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
-	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-17T08:59:59]]></afs:DtPubblicazioneTecnical>
-</item><item>
 	<title><![CDATA[Bando ]]></title>
 	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1111249&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-31T23:59:00]]></link>
 	<category>Bando</category>
 	<pubDate>01/12/2026</pubDate>
 	<description>PROCEDURA APERTA (art 71 del D.Lgs. 36/2023) per l’aggiudicazione dei lavori di “Interventi di manutenzione strade montane nei Comuni di Siliqua e Vallermosa&quot; – Finanziati con il fondo per lo sviluppo delle montagne italiane, legge n. 234/2021, art. 1, comma 593 e delibera G.R. 09/04/2025 N. 19/28 - annualit&#224; 2024.&lt;strong&gt;Scadenza : 31/12/2026&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[PROCEDURA APERTA (art 71 del D.Lgs. 36/2023) per l’aggiudicazione dei lavori di “Interventi di manutenzione strade montane nei Comuni di Siliqua e Vallermosa" – Finanziati con il fondo per lo sviluppo delle montagne italiane, legge n. 234/2021, art. 1, comma 593 e delibera G.R. 09/04/2025 N. 19/28 - annualità 2024.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1111249" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[PROCEDURA APERTA (art 71 del D.Lgs. 36/2023) per l’aggiudicazione dei lavori di “Interventi di manutenzione strade montane nei Comuni di Siliqua e Vallermosa" – Finanziati con il fondo per lo sviluppo delle montagne italiane, legge n. 234/2021, art. 1, comma 593 e delibera G.R. 09/04/2025 N. 19/28 - annualità 2024.]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1111249" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[UNIONE DEI COMUNI I NURAGHI DI MONTE IDDA E FANARIS]]></afs:DenominazioneEnte>
@@ -182,7 +38,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T12:58:18]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-31T11:57:29]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45233141-9 - Lavori di manutenzione stradale]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-01T17:42:50]]></afs:DtPubblicazioneTecnical>
@@ -192,7 +48,7 @@
 	<category>Avviso</category>
 	<pubDate>18/12/2026</pubDate>
 	<description>Avviso indagine mercato - Lavori di completamento del secondo livello nel primo lotto (Settore B) afferente al progetto di ampliamento del Cimitero comunale tramite Accordo Quadro con un unico operatore economico&lt;strong&gt;Scadenza : 03/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[Avviso indagine mercato - Lavori di completamento del secondo livello nel primo lotto (Settore B) afferente al progetto di ampliamento del Cimitero comunale tramite Accordo Quadro con un unico operatore economico]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1167765" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[Avviso indagine mercato - Lavori di completamento del secondo livello nel primo lotto (Settore B) afferente al progetto di ampliamento del Cimitero comunale tramite Accordo Quadro con un unico operatore economico]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1167765" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI QUARTU SANT'ELENA]]></afs:DenominazioneEnte>
@@ -218,7 +74,7 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T13:22:18]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-31T13:14:49]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45215400-1 - Cimitero]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-18T09:34:34]]></afs:DtPubblicazioneTecnical>
@@ -228,7 +84,7 @@
 	<category>Avviso</category>
 	<pubDate>15/12/2026</pubDate>
 	<description>&lt;strong&gt;Bando Rettificato - &lt;/strong&gt; “Lavori di riqualificazione ex asilo ESMAS CUP: H43C24001040006”&lt;strong&gt;Scadenza : 04/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> “Lavori di riqualificazione ex asilo ESMAS CUP: H43C24001040006”]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1153075" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[<strong>Bando Rettificato - </strong> “Lavori di riqualificazione ex asilo ESMAS CUP: H43C24001040006”]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1153075" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[COMUNE DI GESTURI]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI GESTURI]]></afs:DenominazioneEnte>
@@ -254,17 +110,17 @@
 	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
 	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
 	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
-	<afs:dataUltimaModifica><![CDATA[2026-12-30T13:13:41]]></afs:dataUltimaModifica>
+	<afs:dataUltimaModifica><![CDATA[2026-12-31T10:27:31]]></afs:dataUltimaModifica>
 	<afs:CPV><![CDATA[45000000-7 - Lavori di costruzione]]></afs:CPV>
     <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
 	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-15T16:06:28]]></afs:DtPubblicazioneTecnical>
 </item><item>
 	<title><![CDATA[Bando ]]></title>
-	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1125886&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-04T10:00:00]]></link>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1125886&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-04T10:00:00]]></link>
 	<category>Bando</category>
 	<pubDate>09/12/2026</pubDate>
 	<description>GARA EUROPEA A PROCEDURA TELEMATICA AI SENSI DELL’ARTICOLO 71 DEL D.LGS. 36/2023 PER L’APPALTO DEL SERVIZIO DI TRATTAMENTO DELLE FRAZIONI ORGANICHE UMIDO COD. EER 200108 PROVENIENTI DALLA RACCOLTA DIFFERENZIATA DI RIFIUTI URBANI DEL COMUNE DI SINNAI DELLA DURATA DI 24 MESI, DA AGGIUDICARE CON IL CRITERIO DEL MINOR PREZZO&lt;strong&gt;Scadenza : 04/01/2027&lt;/strong&gt;</description>
-	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA TELEMATICA AI SENSI DELL’ARTICOLO 71 DEL D.LGS. 36/2023 PER L’APPALTO DEL SERVIZIO DI TRATTAMENTO DELLE FRAZIONI ORGANICHE UMIDO COD. EER 200108 PROVENIENTI DALLA RACCOLTA DIFFERENZIATA DI RIFIUTI URBANI DEL COMUNE DI SINNAI DELLA DURATA DI 24 MESI, DA AGGIUDICARE CON IL CRITERIO DEL MINOR PREZZO]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-30%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1125886" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+	<afs:Oggetto><![CDATA[GARA EUROPEA A PROCEDURA TELEMATICA AI SENSI DELL’ARTICOLO 71 DEL D.LGS. 36/2023 PER L’APPALTO DEL SERVIZIO DI TRATTAMENTO DELLE FRAZIONI ORGANICHE UMIDO COD. EER 200108 PROVENIENTI DALLA RACCOLTA DIFFERENZIATA DI RIFIUTI URBANI DEL COMUNE DI SINNAI DELLA DURATA DI 24 MESI, DA AGGIUDICARE CON IL CRITERIO DEL MINOR PREZZO]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1125886" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
     <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
 	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[COMUNE DI SINNAI]]></afs:DenominazioneEnte>
@@ -282,7 +138,7 @@
 	<afs:OpenDettaglio>1</afs:OpenDettaglio>
 	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
 	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
-	<afs:RichiestaQuesito><![CDATA[YES]]></afs:RichiestaQuesito>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
 	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
 	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
 	<afs:bEsito><![CDATA[0]]></afs:bEsito>
@@ -345,4 +201,125 @@ Lotto 1 – CUP G45F25000680002 – Lotto 2 – CUP G45F25000700002]]>  </afs:Og
 	<afs:EnteProponente><![CDATA[COMUNE DI MORES]]></afs:EnteProponente>
 	<afs:DenominazioneEnte><![CDATA[UNIONE DEI COMUNI DEL LOGUDORO]]></afs:DenominazioneEnte>
     <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
-	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[910.444,79]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-04T22:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1185044]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[CUC - Lavori di manutenzione e sistemazione straordinaria e messa in sicurezza della strada “Mores – Su Sassu”, in nome e per conto del Comune di Mores (SS)]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-21T18:36:00]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233142-6 - Lavori di riparazione stradale]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-21T18:36:00]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1114056&tipobando=Bando&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-04T23:59:00]]></link>
+	<category>Bando</category>
+	<pubDate>03/12/2026</pubDate>
+	<description>Procedura di gara europea aperta multi-lotto per l’affidamento della “fornitura di arredi didattici innovativi per la fascia 0-3 anni relativamente all’intervento “MIM - PN SCUOLA 2021-2027 - Azione RSO4.2.A5 - Sotto-azione RSO4.2.A5.A. - Avviso prot. n. 22870 del 3 febbraio 2026. Acquisto di forniture per arredi didattici innovativi per la fascia di et&#224; 0 - 6 anni per gli asili nido comunali di Via Pacinotti, Iglesias - Via Giacomo Parodo 21, Carloforte - Piazza IV Novembre 1, Musei - Via Amendola, Gonnesa - Via Aldo Moro, Perdaxius”, di importo pari o superiore alle soglie di rilevanza europea, con il criterio dell’offerta economicamente pi&#249; vantaggiosa sulla base del miglior rapporto qualit&#224;/prezzo - finanziato nell’ambito del Programma Nazionale “PN Scuola e competenze” 2021-2027” a valere sul Fondo Europeo di Sviluppo Regionale (FESR). Codice progetto: RSO4.2.A5.A-FESRPN-SA-2026-4 CUP E24D25003850007
+&lt;strong&gt;Scadenza : 04/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[Procedura di gara europea aperta multi-lotto per l’affidamento della “fornitura di arredi didattici innovativi per la fascia 0-3 anni relativamente all’intervento “MIM - PN SCUOLA 2021-2027 - Azione RSO4.2.A5 - Sotto-azione RSO4.2.A5.A. - Avviso prot. n. 22870 del 3 febbraio 2026. Acquisto di forniture per arredi didattici innovativi per la fascia di età 0 - 6 anni per gli asili nido comunali di Via Pacinotti, Iglesias - Via Giacomo Parodo 21, Carloforte - Piazza IV Novembre 1, Musei - Via Amendola, Gonnesa - Via Aldo Moro, Perdaxius”, di importo pari o superiore alle soglie di rilevanza europea, con il criterio dell’offerta economicamente più vantaggiosa sulla base del miglior rapporto qualità/prezzo - finanziato nell’ambito del Programma Nazionale “PN Scuola e competenze” 2021-2027” a valere sul Fondo Europeo di Sviluppo Regionale (FESR). Codice progetto: RSO4.2.A5.A-FESRPN-SA-2026-4 CUP E24D25003850007
+]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?HIDECOL=ValoreImportoLotto%26MODEL=MODELLI_LOTTI_Import_MOD_BASE_BENI_PERCENTUALE_1_1_1114056_MOD_OffertaINPUT%26TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/CSV_Lotti.asp,../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1114056" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI IGLESIAS]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Forniture]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[no]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[446.629,21]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-04T23:59:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Aperta]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1114056]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[SI]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[fornitura di arredi didattici innovativi per la fascia 0-3 anni relativamente all’intervento “MIM - PN SCUOLA 2021-2027 - Azione RSO4.2.A5 - Sotto-azione RSO4.2.A5.A]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-30T11:20:27]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[39160000-1 - Arredo scolastico]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-03T23:09:37]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Bando ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1178457&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-05T09:00:00]]></link>
+	<category>Bando</category>
+	<pubDate>22/12/2026</pubDate>
+	<description>LAVORI DI “MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA STRADA COMUNALE IS BENAS&quot;, MEDIANTE PROCEDURA NEGOZIATA AI SENSI DELL’ART.50, COMMA 1, LETT.C), DEL D.LGS N.36/2023.&lt;strong&gt;Scadenza : 05/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[LAVORI DI “MANUTENZIONE STRAORDINARIA E MESSA IN SICUREZZA STRADA COMUNALE IS BENAS", MEDIANTE PROCEDURA NEGOZIATA AI SENSI DELL’ART.50, COMMA 1, LETT.C), DEL D.LGS N.36/2023.]]>  </afs:Oggetto>
+    <afs:Tipo><![CDATA[Bando]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[COMUNE DI MORGONGIORI]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[COMUNE DI MORGONGIORI]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Lavori]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[230.217,00]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-05T09:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BD8B674636]]></afs:CIG>
+	<afs:ProtocolloBando><![CDATA[]]></afs:ProtocolloBando>
+    <afs:TipoProcedura><![CDATA[Negoziata]]></afs:TipoProcedura>
+	<afs:TipoDocOriginal><![CDATA[BANDO_GARA]]></afs:TipoDocOriginal>
+	<afs:statoFunzionale><![CDATA[PresOfferte]]></afs:statoFunzionale>
+	<afs:IdMsg><![CDATA[1178457]]></afs:IdMsg>
+	<afs:OpenDettaglio>1</afs:OpenDettaglio>
+	<afs:TipoDoc><![CDATA[BANDO_GARA_PORTALE]]></afs:TipoDoc>
+	<afs:xslt><![CDATA[XSLT_BANDO_GARA_PORTALE]]></afs:xslt>
+	<afs:RichiestaQuesito><![CDATA[NO]]></afs:RichiestaQuesito>
+	<afs:VisualizzaQuesiti><![CDATA[NO]]></afs:VisualizzaQuesiti>
+	<afs:bconcluso><![CDATA[0]]></afs:bconcluso>
+	<afs:bEsito><![CDATA[0]]></afs:bEsito>
+	<afs:TitoloDocumento><![CDATA[Invito dall' Avviso PI370946-26]]></afs:TitoloDocumento>
+	<afs:bScaduto><![CDATA[0]]></afs:bScaduto>
+	<afs:DataChiusuraTecnical><![CDATA[]]></afs:DataChiusuraTecnical>
+	<afs:paginaDiDettaglio><![CDATA[bandi]]></afs:paginaDiDettaglio>
+	<afs:dataUltimaModifica><![CDATA[2026-12-28T13:03:48]]></afs:dataUltimaModifica>
+	<afs:CPV><![CDATA[45233140-2 - Lavori stradali]]></afs:CPV>
+    <afs:VariantiCorsoOpera><![CDATA[]]></afs:VariantiCorsoOpera>
+	<afs:DtPubblicazioneTecnical><![CDATA[2026-12-22T15:26:32]]></afs:DtPubblicazioneTecnical>
+</item><item>
+	<title><![CDATA[Avviso ]]></title>
+	<link><![CDATA[https://sardegnacat.regione.sardegna.it/portale/index.php/bandi?getdettaglio=yes&bando=1177672&tipobando=Avviso&RicQ=NO&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-05T10:00:00]]></link>
+	<category>Avviso</category>
+	<pubDate>18/12/2026</pubDate>
+	<description>STAZIONE UNICA APPALTANTE DELL’UNIONE DI COMUNI “MARMILLA” A FAVORE DEL COMUNE DI SAMATZAI PER L’AFFIDAMENTO IN CONCESSIONE DEI SERVIZI DI GESTIONE E FUNZIONAMENTO DELLA COMUNIT&#192; ALLOGGIO PER ANZIANI TOTALMENTE AUTOSUFFICIENTI &#171;CATERINA ECCA&#187; DI SAMATZAI, COMPRENSIVI DEL SERVIZIO DI SOMMINISTRAZIONE PASTI A UTENTI ESTERNI A BASSO IMPATTO AMBIENTALE - Avviso pubblico di manifestazione di interesse per l’espletamento di procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 187, comma 1 del D.Lgs. n. 36/2023 s.m.i., mediante formulazione di RdO sulla piattaforma elettronica certificata Sardegna Cat
+(art. 187, comma 1, del D.Lgs. n. 36/2023 s.m.i.)
+
+&lt;strong&gt;Scadenza : 05/01/2027&lt;/strong&gt;</description>
+	<afs:Oggetto><![CDATA[STAZIONE UNICA APPALTANTE DELL’UNIONE DI COMUNI “MARMILLA” A FAVORE DEL COMUNE DI SAMATZAI PER L’AFFIDAMENTO IN CONCESSIONE DEI SERVIZI DI GESTIONE E FUNZIONAMENTO DELLA COMUNITÀ ALLOGGIO PER ANZIANI TOTALMENTE AUTOSUFFICIENTI «CATERINA ECCA» DI SAMATZAI, COMPRENSIVI DEL SERVIZIO DI SOMMINISTRAZIONE PASTI A UTENTI ESTERNI A BASSO IMPATTO AMBIENTALE - Avviso pubblico di manifestazione di interesse per l’espletamento di procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 187, comma 1 del D.Lgs. n. 36/2023 s.m.i., mediante formulazione di RdO sulla piattaforma elettronica certificata Sardegna Cat
+(art. 187, comma 1, del D.Lgs. n. 36/2023 s.m.i.)
+
+]]> <a href="https://sardegnacat.regione.sardegna.it/application/backoffice/loginportale.asp?URL=../CTL_LIBRARY/DOCUMENT/DownloadAttach.asp?TMP_DIFF=2026-12-31%26DOCUMENT=BANDO_GARA%26OPERATION=DOWNLOAD%26URL_EXTRA_ATTACH=../../Report/avvisi_di_revoca.asp,../../Report/avvisi_di_proroga.asp,../../Report/avvisi_di_rettifica.asp%26IDDOC=1177672" title="Scarica Allegati">Scarica Allegati</a> </afs:Oggetto>
+    <afs:Tipo><![CDATA[Avviso]]></afs:Tipo>
+	<afs:EnteProponente><![CDATA[UNIONE COMUNI MARMILLA]]></afs:EnteProponente>
+	<afs:DenominazioneEnte><![CDATA[UNIONE COMUNI MARMILLA]]></afs:DenominazioneEnte>
+    <afs:Contratto><![CDATA[Servizi]]></afs:Contratto>
+	<afs:AppaltoPNRR><![CDATA[no]]></afs:AppaltoPNRR>
+	<afs:AppaltoPNC><![CDATA[]]></afs:AppaltoPNC>
+	<afs:a_base_asta><![CDATA[5.285.327,02]]></afs:a_base_asta>
+	<afs:DtScadenzaBandoTecnical><![CDATA[2027-01-05T10:00:00]]></afs:DtScadenzaBandoTecnical>
+	<afs:CIG><![CDATA[BE5DCE8BF7]]></afs:CIG>
+	<afs:ProtocolloBa

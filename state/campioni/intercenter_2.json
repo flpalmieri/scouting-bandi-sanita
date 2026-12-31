@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50000", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50300", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -34,6 +34,35 @@
       "scadenza_bando": "2027-05-31T11:00:00+00:00", 
       "tipologia_bando": null, 
       "title": "AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL\u2019AMBITO TERRITORIALE \u201cMODENA 2 -SUD\"", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@10486485", 
+      "@type": "BandoIntercenter", 
+      "Date": "2025-04-02T23:00:00+01:00", 
+      "Description": "BANDO IN RETTIFICA -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
+      "Subject": [], 
+      "Title": "S.U.A. PROVINCIA DI VICENZA: AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\"", 
+      "UID": "5c0607024bee46ae80678b4a09642294", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "BANDO IN RETTIFICA -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2025-04-02T22:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@10486485", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-04-15T10:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "S.U.A. PROVINCIA DI VICENZA: AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\"", 
       "type_title": "Bando Intercenter"
     }, 
     {
@@ -385,6 +414,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19788244", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-31T00:00:00+01:00", 
+      "Description": "Fornitura di somministrazione periodica di parti di ricambio strumenti: Agilent,  Supelco e  Restek", 
+      "Subject": [], 
+      "Title": "Fornitura di somministrazione periodica di parti di ricambio strumenti: Agilent,  Supelco e  Restek", 
+      "UID": "eb5696b474a04eb6b566e48fc8eba4cb", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "Fornitura di somministrazione periodica di parti di ricambio strumenti: Agilent,  Supelco e  Restek", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-30T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19788244", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-09T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "Fornitura di somministrazione periodica di parti di ricambio strumenti: Agilent,  Supelco e  Restek", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19768733", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-30T00:00:00+01:00", 
@@ -646,6 +704,35 @@
       "type_title": "Bando Intercenter"
     }, 
     {
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19484108", 
+      "@type": "BandoIntercenter", 
+      "Date": "2026-12-31T00:00:00+01:00", 
+      "Description": "PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI UN PARCHEGGIO E DI UN PARCO NELL\u2019AREA EX ACNA", 
+      "Subject": [], 
+      "Title": "LAVORI DI REALIZZAZIONE DI UN PARCHEGGIO E DI UN PARCO NELL\u2019AREA EX ACNA", 
+      "UID": "8adf6321fcc747c2bfdd03f30892618e", 
+      "[elevated]": null, 
+      "apertura_bando": "1960-01-01", 
+      "bando_state": [
+        "open", 
+        "Attivo"
+      ], 
+      "description": "PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 36/2023 PER L'AFFIDAMENTO DEI LAVORI DI REALIZZAZIONE DI UN PARCHEGGIO E DI UN PARCO NELL\u2019AREA EX ACNA", 
+      "design_italia_meta_type": "Bando Intercenter", 
+      "effective": "2026-12-30T23:00:00+00:00", 
+      "enhanced_links_enabled": null, 
+      "getObjSize": "0 KB", 
+      "id": "BANDO_GARA_PORTALE@19484108", 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "review_state": "published", 
+      "scadenza_bando": "2027-02-05T12:00:00+00:00", 
+      "tipologia_bando": null, 
+      "title": "LAVORI DI REALIZZAZIONE DI UN PARCHEGGIO E DI UN PARCO NELL\u2019AREA EX ACNA", 
+      "type_title": "Bando Intercenter"
+    }, 
+    {
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19655357", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-24T00:00:00+01:00", 
@@ -823,73 +910,4 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19094478", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-21T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI RELATIVI ALL\u2019INTERVENTO BO2.2.7.2.A.9 - RIQUALIFICAZIONE DELLO SPAZIO PUBBLICO ALL\u2019INTERNO DEL VILLAGGIO DUE MADONNE NELL\u2019AMBITO DEL PROGRAMMA NAZIONALE PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021-2027 - IMPRONTA VERDE E NEUTRALIT\u00c0 CLIMATICA", 
-      "Subject": [], 
-      "Title": "PN Metro Plus 2021-2027 BO2.2.7.2.A.9 - RIQUALIFICAZIONE DELLO SPAZIO PUBBLICO ALL\u2019INTERNO DEL VILLAGGIO DUE MADONNE", 
-      "UID": "013414febd794f1e9eba3937f19deb1b", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEI LAVORI RELATIVI ALL\u2019INTERVENTO BO2.2.7.2.A.9 - RIQUALIFICAZIONE DELLO SPAZIO PUBBLICO ALL\u2019INTERNO DEL VILLAGGIO DUE MADONNE NELL\u2019AMBITO DEL PROGRAMMA NAZIONALE PN METRO PLUS E CITT\u00c0 MEDIE SUD 2021-2027 - IMPRONTA VERDE E NEUTRALIT\u00c0 CLIMATICA", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-20T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19094478", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-02-03T12:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PN Metro Plus 2021-2027 BO2.2.7.2.A.9 - RIQUALIFICAZIONE DELLO SPAZIO PUBBLICO ALL\u2019INTERNO DEL VILLAGGIO DUE MADONNE", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19485836", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-28T00:00:00+01:00", 
-      "Description": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEL SERVIZIO DI DISTRIBUZIONE BEVANDE CALDE, FREDDE ED ALIMENTI MEDIANTE DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DELLA PROVINCIA DI PARMA. PERIODO 01/07/2027-30/06/2032", 
-      "Subject": [], 
-      "Title": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE BEVANDE CALDE, FREDDE ED ALIMENTI MEDIANTE DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DELLA PROVINCIA DI PARMA. PERIODO 01/07/2027-30/06/2032", 
-      "UID": "2d78820486c645ec9ab3a69361835bd7", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE, AI SENSI DELL\u2019ART. 176 DEL D.LGS. N.36/2023, DEL SERVIZIO DI DISTRIBUZIONE BEVANDE CALDE, FREDDE ED ALIMENTI MEDIANTE DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DELLA PROVINCIA DI PARMA. PERIODO 01/07/2027-30/06/2032", 
-      "design_italia_meta_type": "Bando Intercenter", 
-      "effective": "2026-12-27T23:00:00+00:00", 
-      "enhanced_links_enabled": null, 
-      "getObjSize": "0 KB", 
-      "id": "BANDO_GARA_PORTALE@19485836", 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "review_state": "published", 
-      "scadenza_bando": "2027-02-02T17:00:00+00:00", 
-      "tipologia_bando": null, 
-      "title": "PROCEDURA APERTA PER L'AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE BEVANDE CALDE, FREDDE ED ALIMENTI MEDIANTE DISTRIBUTORI AUTOMATICI PRESSO LA SEDE DELLA PROVINCIA DI PARMA. PERIODO 01/07/2027-30/06/2032", 
-      "type_title": "Bando Intercenter"
-    }, 
-    {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19463436", 
-      "@type": "BandoIntercenter", 
-      "Date": "2026-12-18T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
-      "Subject": [], 
-      "Title": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
-      "UID": "f6617c0630e9492ebd7fe2c3d4b655fb", 
-      "[elevated]": null, 
-      "apertura_bando": "1960-01-01", 
-      "bando_state": [
-        "open", 
-        "Attivo"
-      ], 
-      "description": "PROCEDURA NEGOZIATA PER L\u2019AFFIDAMENTO DEL SEGUENTE INTERVENTO: \u201cCOMPLETAMENTO CON FINITURE AL TERZO PIANO DELLA CASA DELLA COMUNIT\u00c0 DI VIA FAENZA N. 4\u201d \u2013 COD. INT. 6748", 
-      "design_italia_meta_type": "Band
+      "Description": "PROCEDURA NEGOZIATA PER

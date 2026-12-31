@@ -1,32 +1,14 @@
 {
- "totale_dichiarato": 79,
+ "totale_dichiarato": 78,
  "righe": [
   {
-   "procedura": "Manifestazione di Interesse",
-   "ente": "COMUNE DI CODROIPO",
+   "procedura": "Procedura non europea",
+   "ente": "COMUNE DI ARTA TERME",
    "protocollo": "",
-   "titolo": "SERVIZIO DI BROKERAGGIO ASSICURATIVO",
-   "tipologia": "Servizi",
-   "scadenza": "31/12/2026 10:00",
-   "id": "26390"
-  },
-  {
-   "procedura": "Avviso di preinformazione",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "AVVISO DI PREINFORMAZIONE per acquisti della Direzione centrale patrimonio, demanio, servizi generali e sistemi informativi, sotto la soglia di rilevanza europea mediante l'Albo Operatori Economici della Regione FVG",
+   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
    "tipologia": "Altro",
-   "scadenza": "31/12/2026 12:00",
-   "id": "20343"
-  },
-  {
-   "procedura": "Avviso di preinformazione",
-   "ente": "ITS per le Tecnologie dell’Informazione e della Comunicazione Alto Adriatico",
-   "protocollo": "",
-   "titolo": "AVVISO PUBBLICO PER LA MODALITA DI SCELTA DEGLI OPERATORI ECONOMICI SOTTO LA SOGLIA DI RILEVANZA EUROPEA",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 12:00",
-   "id": "23508"
+   "scadenza": "31/12/2026 23:59",
+   "id": "24226"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -38,15 +20,6 @@
    "id": "24957"
   },
   {
-   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "protocollo": "",
-   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
-   "tipologia": "Lavori",
-   "scadenza": "31/12/2026 23:59",
-   "id": "25341"
-  },
-  {
    "procedura": "Manifestazione di Interesse",
    "ente": "ASP \"Daniele Moro\"",
    "protocollo": "",
@@ -56,13 +29,13 @@
    "id": "26489"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "COMUNE DI ARTA TERME",
+   "procedura": "UE - Procedura Negoziata senza previa indizione di gara",
+   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
    "protocollo": "",
-   "titolo": "FORMAZIONE ELENCO DEGLI OPERATORI ECONOMICI E INDAGINE DI MERCATO PER L’AFFIDAMENTO DI CONTRATTI PUBBLICI (LAVORI, SERVIZI E FORNITURE) DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA EUROPEA",
-   "tipologia": "Altro",
+   "titolo": "42/2026_TZ_\"Lavori di sistemazione idraulico-forestale su corsi d'acqua 3° classe - VAL AUPA in comune di Moggio Udinese\" CUP: D48H23001800002",
+   "tipologia": "Lavori",
    "scadenza": "31/12/2026 23:59",
-   "id": "24226"
+   "id": "25341"
   },
   {
    "procedura": "Procedura non europea",
@@ -111,21 +84,21 @@
   },
   {
    "procedura": "UE - Procedura Aperta",
-   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
-   "protocollo": "",
-   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
-   "tipologia": "Lavori",
-   "scadenza": "12/01/2027 12:00",
-   "id": "26392"
-  },
-  {
-   "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
    "titolo": "26INV012- SOLUZIONI PER LA MASTERIZZAZIONE DI CD E DVD",
    "tipologia": "Forniture",
    "scadenza": "12/01/2027 12:00",
    "id": "26431"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
+   "protocollo": "",
+   "titolo": "Progetto n. 1898: Lavori di rinnovamento e adeguamento funzionale del raccordo ferroviario Aquilinia – ex Aquila - Lotto A.",
+   "tipologia": "Lavori",
+   "scadenza": "12/01/2027 12:00",
+   "id": "26392"
   },
   {
    "procedura": "Procedura aziendale",
@@ -344,15 +317,6 @@
    "id": "26426"
   },
   {
-   "procedura": "Procedura non europea",
-   "ente": "Open Leader S. Cons. a r.l.",
-   "protocollo": "",
-   "titolo": "Procedura aperta ai sensi degli artt. 48, comma 2, e 71 del D.Lgs. 36/2023 per l’affidamento del servizio di interpretariato italiano-tedesco a supporto dell’attuazione della Strategia CLLD HEurOpen – periodo 2027-2029",
-   "tipologia": "Servizi",
-   "scadenza": "26/01/2027 12:00",
-   "id": "26543"
-  },
-  {
    "procedura": "UE - Procedura Aperta",
    "ente": "Insiel",
    "protocollo": "",
@@ -360,6 +324,15 @@
    "tipologia": "Servizi",
    "scadenza": "26/01/2027 12:00",
    "id": "26398"
+  },
+  {
+   "procedura": "Procedura non europea",
+   "ente": "Open Leader S. Cons. a r.l.",
+   "protocollo": "",
+   "titolo": "Procedura aperta ai sensi degli artt. 48, comma 2, e 71 del D.Lgs. 36/2023 per l’affidamento del servizio di interpretariato italiano-tedesco a supporto dell’attuazione della Strategia CLLD HEurOpen – periodo 2027-2029",
+   "tipologia": "Servizi",
+   "scadenza": "26/01/2027 12:00",
+   "id": "26543"
   },
   {
    "procedura": "Procedura non europea",
@@ -401,19 +374,19 @@
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "24PRE003.1 - Materiale per gastroenterologia ed endoscopia digestiva",
+   "titolo": "25PRE001.1 - Fornitura di TELI E TAVOLE PER SCORRIMENTO E AUSILI PER PAZIENTI",
    "tipologia": "Forniture",
    "scadenza": "28/01/2027 12:00",
-   "id": "26581"
+   "id": "26582"
   },
   {
    "procedura": "UE - Procedura Aperta",
    "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
    "protocollo": "",
-   "titolo": "25PRE001.1 - Fornitura di TELI E TAVOLE PER SCORRIMENTO E AUSILI PER PAZIENTI",
+   "titolo": "24PRE003.1 - Materiale per gastroenterologia ed endoscopia digestiva",
    "tipologia": "Forniture",
    "scadenza": "28/01/2027 12:00",
-   "id": "26582"
+   "id": "26581"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -443,13 +416,13 @@
    "id": "26546"
   },
   {
-   "procedura": "UE - Procedura Aperta",
-   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "procedura": "Procedura non europea",
+   "ente": "CENTRALE DI COMMITTENZA MONFALCONESE",
    "protocollo": "",
-   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
-   "tipologia": "Forniture",
-   "scadenza": "01/02/2027 12:00",
-   "id": "26552"
+   "titolo": "Affidamento in concessione del servizio avente ad oggetto la gestione dell’impianto sportivo comunale del tennis, sito in via Cosulich n. 8, nel Comune di Monfalcone.",
+   "tipologia": "Servizi",
+   "scadenza": "01/02/2027 10:00",
+   "id": "26596"
   },
   {
    "procedura": "Manifestazione di Interesse",
@@ -468,6 +441,15 @@
    "tipologia": "Servizi",
    "scadenza": "01/02/2027 12:00",
    "id": "26562"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ARCS - AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
+   "protocollo": "",
+   "titolo": "26IST074 FORNITURA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE PER PIANO PANDEMICO REGIONALE REGIONE FRIULI VENEZIA GIULIA",
+   "tipologia": "Forniture",
+   "scadenza": "01/02/2027 12:00",
+   "id": "26552"
   },
   {
    "procedura": "UE - Procedura Aperta",
@@ -576,6 +558,15 @@
    "tipologia": "Lavori",
    "scadenza": "23/02/2027 12:00",
    "id": "26547"
+  },
+  {
+   "procedura": "UE - Procedura Aperta",
+   "ente": "ENTE DI DECENTRAMENTO REGIONALE DI UDINE",
+   "protocollo": "",
+   "titolo": "OPERA 0160 – ISIS “MAGRINI MARCHETTI” DI GEMONA DEL FRIULI – INTERVENTO DI NUOVA COSTRUZIONE OVVERO DI DEMOLIZIONE E RICOSTRUZIONE, 2° LOTTO. CUP C65E25000270002 -",
+   "tipologia": "Servizi",
+   "scadenza": "01/03/2027 12:00",
+   "id": "26584"
   },
   {
    "procedura": "UE - Procedura Aperta",
