@@ -3,7 +3,7 @@
   "batching": {
     "@id": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search", 
     "first": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=0", 
-    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50300", 
+    "last": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50400", 
     "next": "https://intercenter.regione.emilia-romagna.it/++api++/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/@querystring-search?b_start=50"
   }, 
   "items": [
@@ -40,7 +40,7 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@10486485", 
       "@type": "BandoIntercenter", 
       "Date": "2025-04-02T23:00:00+01:00", 
-      "Description": "BANDO IN RETTIFICA -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
+      "Description": "BANDO RETTIFICATO -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
       "Subject": [], 
       "Title": "S.U.A. PROVINCIA DI VICENZA: AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\"", 
       "UID": "5c0607024bee46ae80678b4a09642294", 
@@ -50,7 +50,7 @@
         "open", 
         "Attivo"
       ], 
-      "description": "BANDO IN RETTIFICA -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
+      "description": "BANDO RETTIFICATO -  S.U.A. PROVINCIA DI VICENZA: PROCEDURA TELEMATICA APERTA PER L' AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL'AMBITO TERRITORIALE \"VICENZA 2 NORD-EST\" PER LA DURATA DI ANNI 12.", 
       "design_italia_meta_type": "Bando Intercenter", 
       "effective": "2025-04-02T22:00:00+00:00", 
       "enhanced_links_enabled": null, 
@@ -910,4 +910,4 @@
       "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@19094478", 
       "@type": "BandoIntercenter", 
       "Date": "2026-12-21T00:00:00+01:00", 
-      "Description": "PROCEDURA NEGOZIATA PER
+      "Description": "PROCEDURA NEGOZIATA PER L

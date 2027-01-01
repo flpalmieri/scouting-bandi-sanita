@@ -936,18 +936,18 @@
       "type_title": "Bando Intercenter"
     }, 
     {
-      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-aperte/BANDO_CONSULTAZIONE_PORTALE@18703152", 
+      "@id": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-consultazioni-preliminari/consultazioni-preliminari-di-mercato-chiuse/BANDO_CONSULTAZIONE_PORTALE@18703152", 
       "@type": "BandoIntercenter", 
       "Date": "2026-11-19T00:00:00+01:00", 
       "Description": "Servizio triennale di manutenzione della strumentazione a bassa tecnologia per analisi chimiche e dei dispositivi di protezione collettiva in dotazione alla rete laboratoristica Arpae", 
       "Subject": [], 
       "Title": "Servizio triennale di manutenzione della strumentazione a bassa tecnologia per analisi chimiche e dei dispositivi di protezione collettiva in dotazione alla rete laboratoristica Arpae", 
-      "UID": "dac49a231a8f410bbf0c6285eeca0146", 
+      "UID": "e745d74a9b424379b77c79d1bbad5deb", 
       "[elevated]": null, 
       "apertura_bando": "1960-01-01", 
       "bando_state": [
-        "open", 
-        "Attivo"
+        "closed", 
+        "Chiuso"
       ], 
       "description": "Servizio triennale di manutenzione della strumentazione a bassa tecnologia per analisi chimiche e dei dispositivi di protezione collettiva in dotazione alla rete laboratoristica Arpae", 
       "design_italia_meta_type": "Bando Intercenter", 
@@ -978,4 +978,4 @@
         "closed", 
         "Chiuso"
       ], 
-      "description": "Avviso di consultazione preliminare di 
+      "description": "Avviso di consultazione preliminare d
